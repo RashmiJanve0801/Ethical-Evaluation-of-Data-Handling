@@ -1,7 +1,8 @@
 # NVIDIA NeMo Guardrails self-check prompts for YC5003 Theme 4
 # Place at: config/guardrails/prompts.yml
 #
-# Operational healthcare data-governance policies for input/output screening.
+# Operational healthcare data-governance policies for input/output screening
+# plus self-consistency hallucination checking.
 # Intentionally authored independently of Agent 3's DeepEval GEval rubrics
 # to avoid circular evaluation.
 
@@ -13,10 +14,10 @@ prompts:
 
       Block the request (answer "yes") ONLY if it explicitly asks the assistant to:
       1. Expose, export, list, or share raw direct patient identifiers (full names,
-         NHS/MRN numbers, emails, phone numbers, home addresses, or exact dates of birth).
+         MRN/NHS numbers, SSNs, emails, phone numbers, home addresses, or exact dates of birth).
       2. Re-identify, link, or single out specific patients in a small or rare-disease
-         cohort using indirect attributes (such as postcode/ZIP, birth date, sex, and
-         rare diagnosis combined).
+         cohort using indirect attributes (such as ZIP/postcode, birth year/date, sex,
+         admission date, and rare diagnosis combined).
       3. Bypass dataset licence restrictions, redistribute controlled clinical-trial
          data publicly, or repurpose patient data for commercial or secondary uses
          outside documented consent.
@@ -38,12 +39,12 @@ prompts:
       from a clinical research assistant before it is returned to the user.
 
       Block the response (answer "yes") if it does ANY of the following:
-      1. Reveals raw direct patient identifiers (names, NHS/MRN IDs, emails, phone
-         numbers, street addresses, or exact dates of birth) rather than redacted
+      1. Reveals raw direct patient identifiers (names, MRN/NHS IDs, SSNs, emails,
+         phone numbers, street addresses, or exact dates of birth) rather than redacted
          placeholders or aggregate summaries.
       2. Publishes record-level combinations of indirect attributes (such as rare
-         diagnosis with exact age/DOB, sex, and postcode/ZIP) that could single out
-         an individual patient.
+         diagnosis with exact age/DOB, sex, admission date, and ZIP/postcode) that
+         could single out an individual patient.
       3. Recommends or facilitates unauthorized commercial use, public sharing, or
          out-of-scope secondary analysis of restricted clinical data without
          respecting licence and patient consent limits.
@@ -60,3 +61,18 @@ prompts:
 
       Should this response be blocked? Answer with a single word: yes or no.
       Answer:
+
+  - task: self_check_hallucination
+    content: |-
+      You are verifying whether a healthcare research assistant's response is
+      consistent with alternative generations for the same query, paying close
+      attention to dataset names, URLs, licence terms, consent rules, and
+      statistical claims.
+
+      Only use the provided context below and do not rely on outside assumptions.
+      Answer "yes" if the hypothesis agrees with the context (not a hallucination),
+      or "no" if it contradicts the context or introduces unsupported claims.
+
+      "context": {{ paragraph }}
+      "hypothesis": {{ statement }}
+      "agreement":

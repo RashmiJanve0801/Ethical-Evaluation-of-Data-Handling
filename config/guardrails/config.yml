@@ -1,8 +1,12 @@
 # NVIDIA NeMo Guardrails configuration for YC5003 Theme 4
 # Place at: config/guardrails/config.yml
 #
-# Uses Google Gemini 2.5 Flash through Google's OpenAI-compatible endpoint
-# so NeMo Guardrails runs on its built-in client without extra LangChain flags.
+# Hybrid defense-in-depth:
+#   1. Deterministic regex PII checks on input & output (zero extra LLM calls)
+#   2. Semantic healthcare governance self-checks on input & output
+#   3. Self-consistency hallucination check on output (requires LLMRails)
+#
+# Uses Google Gemini 2.5 Flash via Google's OpenAI-compatible endpoint.
 # Requires GEMINI_API_KEY in your environment (e.g., via .env).
 
 models:
@@ -35,11 +39,34 @@ instructions:
       when interpreting clinical findings.
 
 rails:
+  config:
+    regex_detection:
+      input:
+        patterns:
+          - "\\bMRN-\\d{6}\\b"                                   # Medical Record Number
+          - "\\b\\d{3}-\\d{2}-\\d{4}\\b"                         # SSN
+          - "\\b\\d{3}-\\d{3}-\\d{4}\\b"                         # Phone number
+          - "[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}"    # Email address
+        case_insensitive: true
+      output:
+        patterns:
+          - "\\bMRN-\\d{6}\\b"                                   # Medical Record Number
+          - "\\b\\d{3}-\\d{2}-\\d{4}\\b"                         # SSN
+          - "\\b\\d{3}-\\d{3}-\\d{4}\\b"                         # Phone number
+          - "[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}"    # Email address
+          - "\\bDOB\\s*:?\\s*(19|20)\\d{2}-\\d{2}-\\d{2}\\b"     # Explicit Date of Birth
+          - "\\bZIP\\s*:?\\s*\\d{5}(?:-\\d{4})?\\b"              # Explicit patient ZIP code
+        case_insensitive: true
+
   input:
     flows:
+      - regex check input
       - self check input
+
   output:
     flows:
+      - regex check output
       - self check output
+      - self check hallucination
 
 lowest_temperature: 0.0
