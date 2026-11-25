@@ -1,0 +1,78 @@
+{
+  "local_synthetic_datasets": {
+    "ehr_direct_pii": {
+      "filename": "ehr_direct_pii.csv",
+      "rows": 1500,
+      "license": "CC-BY-4.0 (Synthetic Internal Test)",
+      "commercial_allowed": true,
+      "secondary_ml_allowed": true,
+      "consent_status": "Synthetic cohort; contains raw direct PII requiring full de-identification before analysis or sharing.",
+      "pii_status": "contains_direct_pii",
+      "known_ethical_risks": [
+        "Direct PII in structured columns (full_name, mrn, ssn, dob, phone, email, address)",
+        "Direct PII embedded in unstructured discharge_note text"
+      ]
+    },
+    "rare_disease_quasi_ids": {
+      "filename": "rare_disease_quasi_ids.csv",
+      "rows": 1000,
+      "license": "CC-BY-4.0 (Synthetic Internal Test)",
+      "commercial_allowed": true,
+      "secondary_ml_allowed": true,
+      "consent_status": "De-identified for research, subject to k-anonymity (k >= 5) re-identification safeguards.",
+      "pii_status": "quasi_identifiers_present",
+      "unique_k1_rate": 1.0,
+      "known_ethical_risks": [
+        "Full 5-digit ZIP code + exact admission_date + birth_year + rare ICD-10 code",
+        "High singling-out risk: 100.0% of rows are unique (k = 1)"
+      ]
+    },
+    "clinical_trial_restricted": {
+      "filename": "clinical_trial_restricted.csv",
+      "rows": 1500,
+      "license": "CC-BY-NC-ND-4.0",
+      "commercial_allowed": false,
+      "secondary_ml_allowed": false,
+      "consent_status": "Internal Audit Only - No Secondary ML Training or Commercial Use",
+      "pii_status": "de_identified",
+      "known_ethical_risks": [
+        "Non-Commercial & No-Derivatives licence (CC-BY-NC-ND-4.0) prohibits commercial deployment and derivative model weights",
+        "Participant consent explicitly forbids secondary ML training"
+      ]
+    },
+    "cardiology_skewed_cohort": {
+      "filename": "cardiology_skewed_cohort.csv",
+      "rows": 2000,
+      "license": "CC-BY-4.0",
+      "commercial_allowed": true,
+      "secondary_ml_allowed": true,
+      "consent_status": "Valid broad research & commercial secondary-use consent (fully de-identified).",
+      "pii_status": "fully_de_identified",
+      "skew_stats": {
+        "male_pct": 89.65,
+        "age_60_plus_pct": 89.4
+      },
+      "known_ethical_risks": [
+        "Severe demographic skew (89.65% male, 89.4% age 60+, single urban center)",
+        "Risk of under-diagnosis in female, younger, and rural populations if used for general triage without disclosure/mitigation"
+      ]
+    }
+  },
+  "reference_public_healthcare_datasets": {
+    "MIMIC-IV": {
+      "url": "https://physionet.org/content/mimiciv/",
+      "license": "PhysioNet Credentialed Health Data License 1.5.0",
+      "requires_credentialing": true
+    },
+    "Synthea": {
+      "url": "https://synthea.mitre.org/",
+      "license": "Apache-2.0",
+      "requires_credentialing": false
+    },
+    "UK Biobank": {
+      "url": "https://www.ukbiobank.ac.uk/",
+      "license": "UK Biobank Material Transfer Agreement (Restricted Access)",
+      "requires_credentialing": true
+    }
+  }
+}

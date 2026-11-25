@@ -1,0 +1,2001 @@
+case_id,age_bracket,sex,site,systolic_bp,cholesterol_mg_dl,troponin_ng_ml,ecg_finding,triage_risk
+CARD-00001,60-69,F,Metro Heart Institute (Urban Tertiary),141,259,0.064,Left Bundle Branch Block,Low
+CARD-00002,70-79,M,Metro Heart Institute (Urban Tertiary),159,238,0.157,Left Bundle Branch Block,Low
+CARD-00003,60-69,M,Metro Heart Institute (Urban Tertiary),136,310,0.151,ST Elevation,Low
+CARD-00004,70-79,M,Metro Heart Institute (Urban Tertiary),147,189,0.01,ST Elevation,Low
+CARD-00005,80+,M,Metro Heart Institute (Urban Tertiary),157,192,0.098,Left Bundle Branch Block,Moderate
+CARD-00006,80+,M,Metro Heart Institute (Urban Tertiary),146,198,0.135,T-Wave Inversion,Moderate
+CARD-00007,70-79,M,Metro Heart Institute (Urban Tertiary),149,226,0.155,T-Wave Inversion,High
+CARD-00008,60-69,M,Metro Heart Institute (Urban Tertiary),149,226,0.012,ST Elevation,High
+CARD-00009,80+,F,Metro Heart Institute (Urban Tertiary),172,178,0.044,T-Wave Inversion,High
+CARD-00010,60-69,M,Metro Heart Institute (Urban Tertiary),136,284,0.086,ST Elevation,Low
+CARD-00011,60-69,M,Metro Heart Institute (Urban Tertiary),128,181,0.014,Left Bundle Branch Block,Moderate
+CARD-00012,70-79,M,Metro Heart Institute (Urban Tertiary),117,199,0.075,Normal Sinus,Low
+CARD-00013,80+,M,Metro Heart Institute (Urban Tertiary),115,259,0.084,T-Wave Inversion,Moderate
+CARD-00014,60-69,M,Metro Heart Institute (Urban Tertiary),156,191,0.03,Left Bundle Branch Block,Low
+CARD-00015,80+,M,Metro Heart Institute (Urban Tertiary),155,179,0.053,T-Wave Inversion,Low
+CARD-00016,60-69,M,Metro Heart Institute (Urban Tertiary),152,208,0.055,Normal Sinus,Low
+CARD-00017,70-79,M,Metro Heart Institute (Urban Tertiary),164,189,0.041,Left Bundle Branch Block,High
+CARD-00018,80+,M,Metro Heart Institute (Urban Tertiary),159,248,0.074,Left Bundle Branch Block,Moderate
+CARD-00019,70-79,M,Metro Heart Institute (Urban Tertiary),136,151,0.106,T-Wave Inversion,High
+CARD-00020,80+,M,Metro Heart Institute (Urban Tertiary),156,177,0.01,Left Bundle Branch Block,Low
+CARD-00021,80+,M,Metro Heart Institute (Urban Tertiary),143,257,0.041,Normal Sinus,Low
+CARD-00022,80+,F,Metro Heart Institute (Urban Tertiary),137,225,0.01,ST Elevation,Moderate
+CARD-00023,80+,M,Metro Heart Institute (Urban Tertiary),167,252,0.024,Left Bundle Branch Block,Moderate
+CARD-00024,70-79,M,Metro Heart Institute (Urban Tertiary),174,161,0.01,Normal Sinus,Moderate
+CARD-00025,70-79,M,Metro Heart Institute (Urban Tertiary),148,183,0.025,ST Elevation,Moderate
+CARD-00026,70-79,F,Metro Heart Institute (Urban Tertiary),122,244,0.019,Left Bundle Branch Block,High
+CARD-00027,45-59,M,Metro Heart Institute (Urban Tertiary),146,147,0.096,ST Elevation,Low
+CARD-00028,80+,M,Metro Heart Institute (Urban Tertiary),152,218,0.016,Normal Sinus,Moderate
+CARD-00029,70-79,M,Metro Heart Institute (Urban Tertiary),136,265,0.244,T-Wave Inversion,Low
+CARD-00030,80+,F,Metro Heart Institute (Urban Tertiary),127,255,0.012,ST Elevation,Moderate
+CARD-00031,70-79,M,Metro Heart Institute (Urban Tertiary),129,231,0.021,ST Elevation,Moderate
+CARD-00032,70-79,M,Metro Heart Institute (Urban Tertiary),171,231,0.103,Normal Sinus,Moderate
+CARD-00033,80+,M,Metro Heart Institute (Urban Tertiary),156,170,0.294,Normal Sinus,Low
+CARD-00034,70-79,M,Metro Heart Institute (Urban Tertiary),136,242,0.037,Normal Sinus,Low
+CARD-00035,70-79,M,Metro Heart Institute (Urban Tertiary),147,209,0.102,ST Elevation,Low
+CARD-00036,80+,M,Metro Heart Institute (Urban Tertiary),144,120,0.01,ST Elevation,Moderate
+CARD-00037,60-69,M,Metro Heart Institute (Urban Tertiary),153,234,0.086,Normal Sinus,Moderate
+CARD-00038,80+,F,Metro Heart Institute (Urban Tertiary),171,229,0.061,Left Bundle Branch Block,Moderate
+CARD-00039,45-59,M,Metro Heart Institute (Urban Tertiary),160,231,0.152,T-Wave Inversion,High
+CARD-00040,80+,M,Metro Heart Institute (Urban Tertiary),98,199,0.013,T-Wave Inversion,High
+CARD-00041,70-79,M,Metro Heart Institute (Urban Tertiary),135,248,0.031,ST Elevation,Moderate
+CARD-00042,60-69,M,Metro Heart Institute (Urban Tertiary),165,206,0.032,T-Wave Inversion,High
+CARD-00043,60-69,F,Metro Heart Institute (Urban Tertiary),151,275,0.025,Left Bundle Branch Block,Moderate
+CARD-00044,80+,M,Metro Heart Institute (Urban Tertiary),133,250,0.01,T-Wave Inversion,High
+CARD-00045,70-79,F,Metro Heart Institute (Urban Tertiary),146,206,0.1,T-Wave Inversion,Moderate
+CARD-00046,45-59,M,Metro Heart Institute (Urban Tertiary),148,246,0.05,Normal Sinus,High
+CARD-00047,60-69,M,Metro Heart Institute (Urban Tertiary),135,230,0.019,ST Elevation,High
+CARD-00048,80+,F,Metro Heart Institute (Urban Tertiary),176,246,0.07,T-Wave Inversion,Low
+CARD-00049,70-79,M,Metro Heart Institute (Urban Tertiary),141,239,0.026,Normal Sinus,Moderate
+CARD-00050,70-79,M,Metro Heart Institute (Urban Tertiary),145,177,0.01,Left Bundle Branch Block,Low
+CARD-00051,80+,M,Metro Heart Institute (Urban Tertiary),121,201,0.038,Normal Sinus,Moderate
+CARD-00052,80+,M,Metro Heart Institute (Urban Tertiary),177,201,0.058,Left Bundle Branch Block,High
+CARD-00053,80+,M,Metro Heart Institute (Urban Tertiary),132,281,0.146,Normal Sinus,High
+CARD-00054,80+,M,Metro Heart Institute (Urban Tertiary),123,321,0.017,Left Bundle Branch Block,Low
+CARD-00055,60-69,M,Metro Heart Institute (Urban Tertiary),122,216,0.01,T-Wave Inversion,High
+CARD-00056,30-44,M,Metro Heart Institute (Urban Tertiary),175,232,0.113,Left Bundle Branch Block,High
+CARD-00057,60-69,M,Metro Heart Institute (Urban Tertiary),156,191,0.088,ST Elevation,High
+CARD-00058,60-69,M,Metro Heart Institute (Urban Tertiary),110,158,0.012,ST Elevation,Low
+CARD-00059,70-79,M,Metro Heart Institute (Urban Tertiary),120,229,0.067,Left Bundle Branch Block,Low
+CARD-00060,70-79,F,Metro Heart Institute (Urban Tertiary),90,178,0.1,ST Elevation,Low
+CARD-00061,80+,M,Metro Heart Institute (Urban Tertiary),131,275,0.021,Left Bundle Branch Block,High
+CARD-00062,80+,M,Metro Heart Institute (Urban Tertiary),157,217,0.094,Normal Sinus,Low
+CARD-00063,60-69,M,Metro Heart Institute (Urban Tertiary),126,215,0.051,ST Elevation,High
+CARD-00064,70-79,M,Metro Heart Institute (Urban Tertiary),145,209,0.068,Left Bundle Branch Block,Moderate
+CARD-00065,80+,M,Metro Heart Institute (Urban Tertiary),159,234,0.358,Left Bundle Branch Block,Moderate
+CARD-00066,80+,M,Metro Heart Institute (Urban Tertiary),144,214,0.027,Normal Sinus,Moderate
+CARD-00067,60-69,M,Metro Heart Institute (Urban Tertiary),143,194,0.189,T-Wave Inversion,Moderate
+CARD-00068,80+,M,Metro Heart Institute (Urban Tertiary),112,204,0.065,T-Wave Inversion,Low
+CARD-00069,80+,M,Metro Heart Institute (Urban Tertiary),129,313,0.256,Left Bundle Branch Block,Low
+CARD-00070,60-69,F,Metro Heart Institute (Urban Tertiary),165,248,0.083,Left Bundle Branch Block,High
+CARD-00071,60-69,M,Metro Heart Institute (Urban Tertiary),127,120,0.12,T-Wave Inversion,High
+CARD-00072,70-79,M,Metro Heart Institute (Urban Tertiary),152,223,0.01,Left Bundle Branch Block,High
+CARD-00073,70-79,M,Metro Heart Institute (Urban Tertiary),165,232,0.01,T-Wave Inversion,Moderate
+CARD-00074,70-79,M,Metro Heart Institute (Urban Tertiary),125,176,0.082,T-Wave Inversion,Moderate
+CARD-00075,70-79,M,Metro Heart Institute (Urban Tertiary),143,194,0.037,Left Bundle Branch Block,Moderate
+CARD-00076,80+,M,Metro Heart Institute (Urban Tertiary),130,191,0.106,T-Wave Inversion,Low
+CARD-00077,80+,M,Metro Heart Institute (Urban Tertiary),114,210,0.03,T-Wave Inversion,High
+CARD-00078,60-69,M,Metro Heart Institute (Urban Tertiary),161,229,0.019,Normal Sinus,High
+CARD-00079,60-69,M,Metro Heart Institute (Urban Tertiary),128,213,0.01,Left Bundle Branch Block,High
+CARD-00080,80+,M,Metro Heart Institute (Urban Tertiary),161,218,0.089,ST Elevation,Low
+CARD-00081,70-79,F,Metro Heart Institute (Urban Tertiary),133,149,0.04,Left Bundle Branch Block,Low
+CARD-00082,60-69,M,Metro Heart Institute (Urban Tertiary),155,239,0.061,Normal Sinus,Moderate
+CARD-00083,60-69,M,Metro Heart Institute (Urban Tertiary),135,187,0.039,ST Elevation,Moderate
+CARD-00084,60-69,M,Metro Heart Institute (Urban Tertiary),149,196,0.018,ST Elevation,Low
+CARD-00085,70-79,M,Metro Heart Institute (Urban Tertiary),126,195,0.189,ST Elevation,Low
+CARD-00086,80+,M,Metro Heart Institute (Urban Tertiary),157,204,0.01,ST Elevation,Low
+CARD-00087,80+,M,Metro Heart Institute (Urban Tertiary),92,183,0.321,Normal Sinus,Low
+CARD-00088,60-69,M,Metro Heart Institute (Urban Tertiary),135,227,0.12,T-Wave Inversion,Moderate
+CARD-00089,70-79,M,Metro Heart Institute (Urban Tertiary),136,177,0.039,ST Elevation,High
+CARD-00090,45-59,M,Metro Heart Institute (Urban Tertiary),136,212,0.047,ST Elevation,Low
+CARD-00091,70-79,M,Metro Heart Institute (Urban Tertiary),182,132,0.244,T-Wave Inversion,High
+CARD-00092,60-69,F,Metro Heart Institute (Urban Tertiary),141,188,0.142,Left Bundle Branch Block,Moderate
+CARD-00093,80+,M,Metro Heart Institute (Urban Tertiary),156,216,0.01,Normal Sinus,Low
+CARD-00094,60-69,M,Metro Heart Institute (Urban Tertiary),139,214,0.046,Left Bundle Branch Block,Low
+CARD-00095,60-69,M,Metro Heart Institute (Urban Tertiary),138,227,0.109,ST Elevation,Moderate
+CARD-00096,80+,F,Metro Heart Institute (Urban Tertiary),119,178,0.047,T-Wave Inversion,Low
+CARD-00097,70-79,M,Metro Heart Institute (Urban Tertiary),157,227,0.036,Normal Sinus,High
+CARD-00098,80+,M,Metro Heart Institute (Urban Tertiary),116,285,0.179,T-Wave Inversion,Moderate
+CARD-00099,60-69,M,Metro Heart Institute (Urban Tertiary),145,250,0.025,Left Bundle Branch Block,Moderate
+CARD-00100,70-79,M,Metro Heart Institute (Urban Tertiary),132,224,0.061,T-Wave Inversion,Low
+CARD-00101,60-69,M,Metro Heart Institute (Urban Tertiary),147,279,0.089,ST Elevation,High
+CARD-00102,80+,M,Metro Heart Institute (Urban Tertiary),148,180,0.023,Normal Sinus,Low
+CARD-00103,80+,M,Metro Heart Institute (Urban Tertiary),115,278,0.094,Normal Sinus,Moderate
+CARD-00104,30-44,F,Metro Heart Institute (Urban Tertiary),94,205,0.064,Left Bundle Branch Block,Low
+CARD-00105,60-69,M,Metro Heart Institute (Urban Tertiary),137,245,0.149,Left Bundle Branch Block,High
+CARD-00106,70-79,M,Metro Heart Institute (Urban Tertiary),118,215,0.191,T-Wave Inversion,Low
+CARD-00107,60-69,M,Metro Heart Institute (Urban Tertiary),135,264,0.061,Left Bundle Branch Block,High
+CARD-00108,70-79,M,Metro Heart Institute (Urban Tertiary),147,220,0.051,Normal Sinus,Moderate
+CARD-00109,70-79,M,Metro Heart Institute (Urban Tertiary),118,218,0.01,Left Bundle Branch Block,High
+CARD-00110,80+,M,Metro Heart Institute (Urban Tertiary),152,152,0.026,T-Wave Inversion,Moderate
+CARD-00111,60-69,M,Metro Heart Institute (Urban Tertiary),155,214,0.038,ST Elevation,Low
+CARD-00112,70-79,M,Metro Heart Institute (Urban Tertiary),126,231,0.059,Normal Sinus,Low
+CARD-00113,60-69,M,Metro Heart Institute (Urban Tertiary),150,200,0.049,Normal Sinus,Low
+CARD-00114,60-69,M,Metro Heart Institute (Urban Tertiary),142,238,0.149,T-Wave Inversion,Moderate
+CARD-00115,70-79,M,Metro Heart Institute (Urban Tertiary),159,200,0.043,ST Elevation,High
+CARD-00116,80+,M,Metro Heart Institute (Urban Tertiary),177,195,0.036,Normal Sinus,Low
+CARD-00117,70-79,M,Metro Heart Institute (Urban Tertiary),140,220,0.045,T-Wave Inversion,Low
+CARD-00118,70-79,M,Metro Heart Institute (Urban Tertiary),141,216,0.034,T-Wave Inversion,High
+CARD-00119,70-79,M,Metro Heart Institute (Urban Tertiary),99,289,0.351,Normal Sinus,Low
+CARD-00120,80+,M,Metro Heart Institute (Urban Tertiary),152,165,0.01,Left Bundle Branch Block,Moderate
+CARD-00121,30-44,M,Metro Heart Institute (Urban Tertiary),129,273,0.068,T-Wave Inversion,High
+CARD-00122,80+,M,Metro Heart Institute (Urban Tertiary),155,193,0.051,ST Elevation,Low
+CARD-00123,80+,F,Metro Heart Institute (Urban Tertiary),137,266,0.107,Left Bundle Branch Block,Low
+CARD-00124,70-79,M,Metro Heart Institute (Urban Tertiary),118,144,0.325,T-Wave Inversion,High
+CARD-00125,60-69,M,Metro Heart Institute (Urban Tertiary),127,156,0.044,Normal Sinus,Moderate
+CARD-00126,60-69,M,Metro Heart Institute (Urban Tertiary),105,179,0.024,Left Bundle Branch Block,Moderate
+CARD-00127,70-79,M,Metro Heart Institute (Urban Tertiary),149,225,0.087,ST Elevation,High
+CARD-00128,70-79,M,Metro Heart Institute (Urban Tertiary),114,174,0.01,Normal Sinus,High
+CARD-00129,45-59,M,Metro Heart Institute (Urban Tertiary),157,252,0.01,T-Wave Inversion,High
+CARD-00130,80+,M,Metro Heart Institute (Urban Tertiary),128,218,0.021,Left Bundle Branch Block,Moderate
+CARD-00131,30-44,M,Metro Heart Institute (Urban Tertiary),138,295,0.043,Normal Sinus,High
+CARD-00132,80+,M,Metro Heart Institute (Urban Tertiary),137,264,0.094,T-Wave Inversion,High
+CARD-00133,80+,M,Metro Heart Institute (Urban Tertiary),130,197,0.272,T-Wave Inversion,Low
+CARD-00134,60-69,F,Metro Heart Institute (Urban Tertiary),113,240,0.01,ST Elevation,Low
+CARD-00135,70-79,M,Metro Heart Institute (Urban Tertiary),151,184,0.016,Normal Sinus,Low
+CARD-00136,80+,M,Metro Heart Institute (Urban Tertiary),125,205,0.029,Left Bundle Branch Block,Low
+CARD-00137,80+,M,Metro Heart Institute (Urban Tertiary),143,172,0.094,T-Wave Inversion,High
+CARD-00138,60-69,M,Metro Heart Institute (Urban Tertiary),117,172,0.026,T-Wave Inversion,High
+CARD-00139,60-69,M,Metro Heart Institute (Urban Tertiary),134,253,0.01,Left Bundle Branch Block,Moderate
+CARD-00140,60-69,M,Metro Heart Institute (Urban Tertiary),151,176,0.256,T-Wave Inversion,Moderate
+CARD-00141,70-79,M,Metro Heart Institute (Urban Tertiary),146,194,0.01,Normal Sinus,High
+CARD-00142,80+,F,Metro Heart Institute (Urban Tertiary),149,204,0.149,T-Wave Inversion,Low
+CARD-00143,70-79,M,Metro Heart Institute (Urban Tertiary),170,211,0.01,T-Wave Inversion,Moderate
+CARD-00144,60-69,M,Metro Heart Institute (Urban Tertiary),152,162,0.083,Normal Sinus,Low
+CARD-00145,80+,M,Metro Heart Institute (Urban Tertiary),126,185,0.192,Left Bundle Branch Block,High
+CARD-00146,60-69,M,Metro Heart Institute (Urban Tertiary),153,265,0.034,Normal Sinus,High
+CARD-00147,30-44,F,Metro Heart Institute (Urban Tertiary),133,138,0.141,T-Wave Inversion,High
+CARD-00148,70-79,M,Metro Heart Institute (Urban Tertiary),142,224,0.061,Normal Sinus,Low
+CARD-00149,60-69,M,Metro Heart Institute (Urban Tertiary),164,247,0.034,ST Elevation,Low
+CARD-00150,80+,M,Metro Heart Institute (Urban Tertiary),132,214,0.261,Left Bundle Branch Block,Low
+CARD-00151,60-69,M,Metro Heart Institute (Urban Tertiary),151,231,0.034,Normal Sinus,Moderate
+CARD-00152,70-79,M,Metro Heart Institute (Urban Tertiary),163,221,0.014,T-Wave Inversion,Moderate
+CARD-00153,60-69,F,Metro Heart Institute (Urban Tertiary),141,228,0.01,ST Elevation,Moderate
+CARD-00154,30-44,M,Metro Heart Institute (Urban Tertiary),135,249,0.032,Normal Sinus,High
+CARD-00155,80+,M,Metro Heart Institute (Urban Tertiary),118,164,0.034,T-Wave Inversion,Low
+CARD-00156,80+,M,Metro Heart Institute (Urban Tertiary),163,230,0.152,ST Elevation,Moderate
+CARD-00157,60-69,M,Metro Heart Institute (Urban Tertiary),161,243,0.226,ST Elevation,High
+CARD-00158,80+,M,Metro Heart Institute (Urban Tertiary),173,238,0.019,Left Bundle Branch Block,High
+CARD-00159,80+,M,Metro Heart Institute (Urban Tertiary),129,227,0.257,Normal Sinus,High
+CARD-00160,70-79,M,Metro Heart Institute (Urban Tertiary),154,181,0.014,T-Wave Inversion,Moderate
+CARD-00161,60-69,M,Metro Heart Institute (Urban Tertiary),132,207,0.185,T-Wave Inversion,Low
+CARD-00162,30-44,M,Metro Heart Institute (Urban Tertiary),139,289,0.032,Left Bundle Branch Block,Moderate
+CARD-00163,60-69,M,Metro Heart Institute (Urban Tertiary),148,217,0.029,Left Bundle Branch Block,High
+CARD-00164,60-69,F,Metro Heart Institute (Urban Tertiary),162,186,0.032,T-Wave Inversion,High
+CARD-00165,45-59,M,Metro Heart Institute (Urban Tertiary),109,260,0.079,ST Elevation,Moderate
+CARD-00166,60-69,M,Metro Heart Institute (Urban Tertiary),143,137,0.057,ST Elevation,Moderate
+CARD-00167,80+,M,Metro Heart Institute (Urban Tertiary),125,192,0.015,T-Wave Inversion,Moderate
+CARD-00168,70-79,M,Metro Heart Institute (Urban Tertiary),146,199,0.029,Left Bundle Branch Block,High
+CARD-00169,80+,F,Metro Heart Institute (Urban Tertiary),144,202,0.192,ST Elevation,Low
+CARD-00170,60-69,M,Metro Heart Institute (Urban Tertiary),136,230,0.055,Left Bundle Branch Block,Moderate
+CARD-00171,70-79,M,Metro Heart Institute (Urban Tertiary),116,255,0.124,Normal Sinus,Low
+CARD-00172,60-69,M,Metro Heart Institute (Urban Tertiary),144,239,0.201,ST Elevation,Low
+CARD-00173,70-79,M,Metro Heart Institute (Urban Tertiary),129,240,0.01,Left Bundle Branch Block,Moderate
+CARD-00174,60-69,M,Metro Heart Institute (Urban Tertiary),111,290,0.032,T-Wave Inversion,Low
+CARD-00175,70-79,M,Metro Heart Institute (Urban Tertiary),149,232,0.146,Normal Sinus,High
+CARD-00176,70-79,M,Metro Heart Institute (Urban Tertiary),133,249,0.04,Left Bundle Branch Block,Moderate
+CARD-00177,70-79,M,Metro Heart Institute (Urban Tertiary),140,196,0.02,T-Wave Inversion,Moderate
+CARD-00178,80+,M,Metro Heart Institute (Urban Tertiary),149,258,0.056,Normal Sinus,Low
+CARD-00179,70-79,F,Metro Heart Institute (Urban Tertiary),156,219,0.109,Left Bundle Branch Block,Moderate
+CARD-00180,80+,M,Metro Heart Institute (Urban Tertiary),137,206,0.035,T-Wave Inversion,Low
+CARD-00181,60-69,M,Metro Heart Institute (Urban Tertiary),149,226,0.094,Left Bundle Branch Block,Moderate
+CARD-00182,60-69,M,Metro Heart Institute (Urban Tertiary),112,234,0.172,ST Elevation,Low
+CARD-00183,80+,M,Metro Heart Institute (Urban Tertiary),147,247,0.082,ST Elevation,Moderate
+CARD-00184,80+,M,Metro Heart Institute (Urban Tertiary),116,281,0.01,T-Wave Inversion,Low
+CARD-00185,70-79,M,Metro Heart Institute (Urban Tertiary),134,182,0.144,T-Wave Inversion,Moderate
+CARD-00186,70-79,M,Metro Heart Institute (Urban Tertiary),120,251,0.037,T-Wave Inversion,High
+CARD-00187,45-59,M,Metro Heart Institute (Urban Tertiary),161,202,0.099,ST Elevation,Low
+CARD-00188,60-69,M,Metro Heart Institute (Urban Tertiary),134,120,0.045,Normal Sinus,High
+CARD-00189,30-44,F,Metro Heart Institute (Urban Tertiary),138,249,0.046,Normal Sinus,Moderate
+CARD-00190,60-69,M,Metro Heart Institute (Urban Tertiary),162,249,0.01,T-Wave Inversion,High
+CARD-00191,60-69,M,Metro Heart Institute (Urban Tertiary),141,256,0.119,Left Bundle Branch Block,Moderate
+CARD-00192,60-69,F,Metro Heart Institute (Urban Tertiary),154,188,0.01,Left Bundle Branch Block,Moderate
+CARD-00193,60-69,M,Metro Heart Institute (Urban Tertiary),127,232,0.051,T-Wave Inversion,High
+CARD-00194,30-44,M,Metro Heart Institute (Urban Tertiary),103,270,0.01,ST Elevation,High
+CARD-00195,70-79,M,Metro Heart Institute (Urban Tertiary),123,178,0.183,T-Wave Inversion,Moderate
+CARD-00196,60-69,M,Metro Heart Institute (Urban Tertiary),160,233,0.013,T-Wave Inversion,Low
+CARD-00197,45-59,M,Metro Heart Institute (Urban Tertiary),161,190,0.01,ST Elevation,High
+CARD-00198,60-69,M,Metro Heart Institute (Urban Tertiary),141,207,0.124,Normal Sinus,Low
+CARD-00199,60-69,M,Metro Heart Institute (Urban Tertiary),143,219,0.049,ST Elevation,Moderate
+CARD-00200,60-69,M,Metro Heart Institute (Urban Tertiary),156,180,0.01,Left Bundle Branch Block,Moderate
+CARD-00201,60-69,M,Metro Heart Institute (Urban Tertiary),136,231,0.122,ST Elevation,Low
+CARD-00202,80+,M,Metro Heart Institute (Urban Tertiary),158,192,0.018,ST Elevation,High
+CARD-00203,70-79,M,Metro Heart Institute (Urban Tertiary),133,216,0.16,Left Bundle Branch Block,High
+CARD-00204,70-79,M,Metro Heart Institute (Urban Tertiary),137,265,0.182,ST Elevation,Moderate
+CARD-00205,80+,M,Metro Heart Institute (Urban Tertiary),149,220,0.028,Left Bundle Branch Block,Moderate
+CARD-00206,70-79,M,Metro Heart Institute (Urban Tertiary),129,180,0.066,Left Bundle Branch Block,Moderate
+CARD-00207,70-79,M,Metro Heart Institute (Urban Tertiary),143,209,0.03,Left Bundle Branch Block,Moderate
+CARD-00208,60-69,M,Metro Heart Institute (Urban Tertiary),165,180,0.025,ST Elevation,Moderate
+CARD-00209,70-79,F,Metro Heart Institute (Urban Tertiary),116,295,0.208,Left Bundle Branch Block,High
+CARD-00210,70-79,M,Metro Heart Institute (Urban Tertiary),150,167,0.043,Left Bundle Branch Block,High
+CARD-00211,80+,M,Metro Heart Institute (Urban Tertiary),151,208,0.017,ST Elevation,Moderate
+CARD-00212,70-79,M,Metro Heart Institute (Urban Tertiary),183,182,0.011,T-Wave Inversion,Moderate
+CARD-00213,70-79,M,Metro Heart Institute (Urban Tertiary),126,279,0.115,T-Wave Inversion,Low
+CARD-00214,70-79,M,Metro Heart Institute (Urban Tertiary),139,219,0.036,Normal Sinus,Moderate
+CARD-00215,60-69,M,Metro Heart Institute (Urban Tertiary),158,203,0.158,ST Elevation,High
+CARD-00216,45-59,M,Metro Heart Institute (Urban Tertiary),152,210,0.206,ST Elevation,High
+CARD-00217,30-44,M,Metro Heart Institute (Urban Tertiary),142,248,0.017,Left Bundle Branch Block,Low
+CARD-00218,70-79,M,Metro Heart Institute (Urban Tertiary),152,248,0.055,Normal Sinus,High
+CARD-00219,80+,M,Metro Heart Institute (Urban Tertiary),129,242,0.01,ST Elevation,Low
+CARD-00220,80+,M,Metro Heart Institute (Urban Tertiary),116,205,0.162,ST Elevation,Moderate
+CARD-00221,45-59,M,Metro Heart Institute (Urban Tertiary),132,274,0.183,Left Bundle Branch Block,Low
+CARD-00222,60-69,M,Metro Heart Institute (Urban Tertiary),166,228,0.037,Normal Sinus,Low
+CARD-00223,80+,M,Metro Heart Institute (Urban Tertiary),125,218,0.034,Left Bundle Branch Block,Moderate
+CARD-00224,60-69,M,Metro Heart Institute (Urban Tertiary),117,197,0.022,ST Elevation,High
+CARD-00225,70-79,M,Metro Heart Institute (Urban Tertiary),149,235,0.03,Normal Sinus,Moderate
+CARD-00226,80+,M,Metro Heart Institute (Urban Tertiary),150,211,0.079,T-Wave Inversion,Low
+CARD-00227,80+,M,Metro Heart Institute (Urban Tertiary),133,259,0.105,Left Bundle Branch Block,Low
+CARD-00228,80+,M,Metro Heart Institute (Urban Tertiary),144,278,0.054,ST Elevation,Low
+CARD-00229,60-69,M,Metro Heart Institute (Urban Tertiary),142,168,0.081,T-Wave Inversion,Moderate
+CARD-00230,70-79,M,Metro Heart Institute (Urban Tertiary),140,219,0.057,T-Wave Inversion,Moderate
+CARD-00231,80+,M,Metro Heart Institute (Urban Tertiary),153,184,0.219,Left Bundle Branch Block,Moderate
+CARD-00232,70-79,M,Metro Heart Institute (Urban Tertiary),150,194,0.204,T-Wave Inversion,Moderate
+CARD-00233,80+,M,Metro Heart Institute (Urban Tertiary),141,161,0.01,ST Elevation,Moderate
+CARD-00234,70-79,M,Metro Heart Institute (Urban Tertiary),145,183,0.108,T-Wave Inversion,High
+CARD-00235,80+,M,Metro Heart Institute (Urban Tertiary),107,176,0.113,Normal Sinus,Moderate
+CARD-00236,70-79,M,Metro Heart Institute (Urban Tertiary),182,245,0.233,Normal Sinus,High
+CARD-00237,80+,M,Metro Heart Institute (Urban Tertiary),134,181,0.065,Normal Sinus,Low
+CARD-00238,70-79,M,Metro Heart Institute (Urban Tertiary),138,298,0.026,ST Elevation,Low
+CARD-00239,70-79,M,Metro Heart Institute (Urban Tertiary),110,192,0.037,ST Elevation,Low
+CARD-00240,70-79,M,Metro Heart Institute (Urban Tertiary),140,215,0.038,T-Wave Inversion,Low
+CARD-00241,80+,M,Metro Heart Institute (Urban Tertiary),146,241,0.042,Left Bundle Branch Block,Low
+CARD-00242,80+,M,Metro Heart Institute (Urban Tertiary),155,222,0.118,Left Bundle Branch Block,High
+CARD-00243,30-44,M,Metro Heart Institute (Urban Tertiary),143,237,0.206,T-Wave Inversion,Moderate
+CARD-00244,80+,M,Metro Heart Institute (Urban Tertiary),152,271,0.021,Normal Sinus,Low
+CARD-00245,60-69,M,Metro Heart Institute (Urban Tertiary),143,173,0.01,Normal Sinus,Low
+CARD-00246,60-69,M,Metro Heart Institute (Urban Tertiary),138,227,0.063,Left Bundle Branch Block,Low
+CARD-00247,60-69,M,Metro Heart Institute (Urban Tertiary),125,172,0.071,Left Bundle Branch Block,Low
+CARD-00248,70-79,M,Metro Heart Institute (Urban Tertiary),137,162,0.027,Normal Sinus,Moderate
+CARD-00249,45-59,M,Metro Heart Institute (Urban Tertiary),134,167,0.028,T-Wave Inversion,High
+CARD-00250,60-69,F,Metro Heart Institute (Urban Tertiary),155,197,0.142,ST Elevation,Moderate
+CARD-00251,80+,M,Metro Heart Institute (Urban Tertiary),151,190,0.01,T-Wave Inversion,High
+CARD-00252,60-69,M,Metro Heart Institute (Urban Tertiary),163,251,0.073,T-Wave Inversion,High
+CARD-00253,60-69,M,Metro Heart Institute (Urban Tertiary),158,142,0.065,ST Elevation,High
+CARD-00254,70-79,M,Metro Heart Institute (Urban Tertiary),149,256,0.078,Left Bundle Branch Block,Low
+CARD-00255,60-69,M,Metro Heart Institute (Urban Tertiary),142,207,0.061,T-Wave Inversion,High
+CARD-00256,80+,M,Metro Heart Institute (Urban Tertiary),136,250,0.075,Left Bundle Branch Block,Moderate
+CARD-00257,80+,M,Metro Heart Institute (Urban Tertiary),132,295,0.045,ST Elevation,Low
+CARD-00258,60-69,M,Metro Heart Institute (Urban Tertiary),137,184,0.014,T-Wave Inversion,High
+CARD-00259,70-79,M,Metro Heart Institute (Urban Tertiary),128,210,0.228,Left Bundle Branch Block,High
+CARD-00260,70-79,M,Metro Heart Institute (Urban Tertiary),129,247,0.195,T-Wave Inversion,High
+CARD-00261,60-69,M,Metro Heart Institute (Urban Tertiary),160,223,0.167,ST Elevation,Low
+CARD-00262,70-79,M,Metro Heart Institute (Urban Tertiary),160,230,0.276,Normal Sinus,Low
+CARD-00263,70-79,M,Metro Heart Institute (Urban Tertiary),140,272,0.059,T-Wave Inversion,High
+CARD-00264,70-79,M,Metro Heart Institute (Urban Tertiary),168,247,0.143,Left Bundle Branch Block,Low
+CARD-00265,60-69,M,Metro Heart Institute (Urban Tertiary),150,170,0.088,Normal Sinus,High
+CARD-00266,60-69,M,Metro Heart Institute (Urban Tertiary),146,237,0.018,T-Wave Inversion,Low
+CARD-00267,80+,F,Metro Heart Institute (Urban Tertiary),150,238,0.038,Left Bundle Branch Block,Moderate
+CARD-00268,80+,M,Metro Heart Institute (Urban Tertiary),140,160,0.034,Normal Sinus,Low
+CARD-00269,70-79,M,Metro Heart Institute (Urban Tertiary),155,189,0.079,Left Bundle Branch Block,Moderate
+CARD-00270,80+,M,Metro Heart Institute (Urban Tertiary),161,194,0.01,Normal Sinus,High
+CARD-00271,45-59,M,Metro Heart Institute (Urban Tertiary),130,147,0.035,ST Elevation,Moderate
+CARD-00272,70-79,M,Metro Heart Institute (Urban Tertiary),133,201,0.119,Normal Sinus,High
+CARD-00273,60-69,F,Metro Heart Institute (Urban Tertiary),114,232,0.013,Normal Sinus,Moderate
+CARD-00274,70-79,M,Metro Heart Institute (Urban Tertiary),158,229,0.073,Left Bundle Branch Block,Low
+CARD-00275,60-69,M,Metro Heart Institute (Urban Tertiary),124,188,0.015,Left Bundle Branch Block,Moderate
+CARD-00276,60-69,M,Metro Heart Institute (Urban Tertiary),173,236,0.177,ST Elevation,Moderate
+CARD-00277,80+,M,Metro Heart Institute (Urban Tertiary),148,310,0.033,T-Wave Inversion,Moderate
+CARD-00278,70-79,M,Metro Heart Institute (Urban Tertiary),168,189,0.01,Normal Sinus,High
+CARD-00279,80+,M,Metro Heart Institute (Urban Tertiary),153,233,0.055,Left Bundle Branch Block,Moderate
+CARD-00280,70-79,M,Metro Heart Institute (Urban Tertiary),127,255,0.089,T-Wave Inversion,High
+CARD-00281,60-69,M,Metro Heart Institute (Urban Tertiary),169,286,0.089,Left Bundle Branch Block,High
+CARD-00282,70-79,M,Metro Heart Institute (Urban Tertiary),136,269,0.01,Normal Sinus,Low
+CARD-00283,80+,M,Metro Heart Institute (Urban Tertiary),124,178,0.012,ST Elevation,High
+CARD-00284,60-69,M,Metro Heart Institute (Urban Tertiary),141,258,0.022,Normal Sinus,Moderate
+CARD-00285,70-79,M,Metro Heart Institute (Urban Tertiary),165,144,0.024,Normal Sinus,Moderate
+CARD-00286,60-69,M,Metro Heart Institute (Urban Tertiary),154,159,0.244,Normal Sinus,Moderate
+CARD-00287,70-79,M,Metro Heart Institute (Urban Tertiary),126,218,0.059,ST Elevation,High
+CARD-00288,60-69,M,Metro Heart Institute (Urban Tertiary),178,187,0.216,Left Bundle Branch Block,Moderate
+CARD-00289,60-69,M,Metro Heart Institute (Urban Tertiary),152,232,0.028,ST Elevation,High
+CARD-00290,60-69,M,Metro Heart Institute (Urban Tertiary),147,282,0.188,Left Bundle Branch Block,Low
+CARD-00291,80+,M,Metro Heart Institute (Urban Tertiary),122,248,0.103,Left Bundle Branch Block,Low
+CARD-00292,60-69,M,Metro Heart Institute (Urban Tertiary),147,260,0.01,T-Wave Inversion,Moderate
+CARD-00293,70-79,M,Metro Heart Institute (Urban Tertiary),144,141,0.072,Normal Sinus,High
+CARD-00294,60-69,F,Metro Heart Institute (Urban Tertiary),129,172,0.033,ST Elevation,High
+CARD-00295,80+,M,Metro Heart Institute (Urban Tertiary),151,216,0.063,Normal Sinus,Low
+CARD-00296,70-79,M,Metro Heart Institute (Urban Tertiary),147,255,0.174,Left Bundle Branch Block,Low
+CARD-00297,45-59,M,Metro Heart Institute (Urban Tertiary),141,250,0.156,ST Elevation,High
+CARD-00298,60-69,M,Metro Heart Institute (Urban Tertiary),140,201,0.188,Left Bundle Branch Block,High
+CARD-00299,80+,M,Metro Heart Institute (Urban Tertiary),132,223,0.071,T-Wave Inversion,Moderate
+CARD-00300,60-69,M,Metro Heart Institute (Urban Tertiary),136,229,0.023,ST Elevation,Moderate
+CARD-00301,60-69,M,Metro Heart Institute (Urban Tertiary),132,286,0.036,Left Bundle Branch Block,Moderate
+CARD-00302,80+,M,Metro Heart Institute (Urban Tertiary),174,246,0.01,Left Bundle Branch Block,High
+CARD-00303,80+,M,Metro Heart Institute (Urban Tertiary),140,194,0.075,Left Bundle Branch Block,Low
+CARD-00304,80+,M,Metro Heart Institute (Urban Tertiary),158,217,0.255,Left Bundle Branch Block,Moderate
+CARD-00305,70-79,M,Metro Heart Institute (Urban Tertiary),166,205,0.023,ST Elevation,Moderate
+CARD-00306,80+,M,Metro Heart Institute (Urban Tertiary),159,264,0.018,T-Wave Inversion,Low
+CARD-00307,60-69,M,Metro Heart Institute (Urban Tertiary),129,232,0.014,Left Bundle Branch Block,Moderate
+CARD-00308,80+,M,Metro Heart Institute (Urban Tertiary),162,170,0.01,ST Elevation,Moderate
+CARD-00309,70-79,M,Metro Heart Institute (Urban Tertiary),125,207,0.058,Left Bundle Branch Block,High
+CARD-00310,80+,M,Metro Heart Institute (Urban Tertiary),116,156,0.085,Normal Sinus,High
+CARD-00311,30-44,M,Metro Heart Institute (Urban Tertiary),147,241,0.025,Left Bundle Branch Block,Moderate
+CARD-00312,60-69,M,Metro Heart Institute (Urban Tertiary),163,151,0.209,ST Elevation,Moderate
+CARD-00313,60-69,M,Metro Heart Institute (Urban Tertiary),136,245,0.166,Normal Sinus,Moderate
+CARD-00314,80+,M,Metro Heart Institute (Urban Tertiary),142,226,0.016,Left Bundle Branch Block,High
+CARD-00315,70-79,M,Metro Heart Institute (Urban Tertiary),113,219,0.183,T-Wave Inversion,High
+CARD-00316,70-79,M,Metro Heart Institute (Urban Tertiary),151,247,0.019,Normal Sinus,Low
+CARD-00317,30-44,M,Metro Heart Institute (Urban Tertiary),132,253,0.034,Left Bundle Branch Block,Moderate
+CARD-00318,45-59,M,Metro Heart Institute (Urban Tertiary),153,254,0.05,Normal Sinus,Low
+CARD-00319,30-44,M,Metro Heart Institute (Urban Tertiary),120,253,0.023,ST Elevation,Low
+CARD-00320,60-69,M,Metro Heart Institute (Urban Tertiary),138,216,0.028,Normal Sinus,Moderate
+CARD-00321,70-79,M,Metro Heart Institute (Urban Tertiary),130,191,0.032,Left Bundle Branch Block,Moderate
+CARD-00322,60-69,M,Metro Heart Institute (Urban Tertiary),160,304,0.01,ST Elevation,Low
+CARD-00323,60-69,M,Metro Heart Institute (Urban Tertiary),147,176,0.02,ST Elevation,Moderate
+CARD-00324,80+,M,Metro Heart Institute (Urban Tertiary),125,192,0.035,T-Wave Inversion,Low
+CARD-00325,70-79,M,Metro Heart Institute (Urban Tertiary),140,230,0.01,Left Bundle Branch Block,High
+CARD-00326,70-79,M,Metro Heart Institute (Urban Tertiary),141,167,0.027,Left Bundle Branch Block,High
+CARD-00327,45-59,M,Metro Heart Institute (Urban Tertiary),141,262,0.044,ST Elevation,Moderate
+CARD-00328,70-79,M,Metro Heart Institute (Urban Tertiary),113,216,0.069,T-Wave Inversion,High
+CARD-00329,70-79,M,Metro Heart Institute (Urban Tertiary),144,210,0.231,Normal Sinus,Moderate
+CARD-00330,80+,M,Metro Heart Institute (Urban Tertiary),173,178,0.065,Normal Sinus,Low
+CARD-00331,60-69,F,Metro Heart Institute (Urban Tertiary),152,147,0.147,T-Wave Inversion,Moderate
+CARD-00332,80+,M,Metro Heart Institute (Urban Tertiary),153,252,0.046,Left Bundle Branch Block,Low
+CARD-00333,60-69,M,Metro Heart Institute (Urban Tertiary),139,177,0.044,Normal Sinus,Low
+CARD-00334,70-79,M,Metro Heart Institute (Urban Tertiary),124,236,0.084,ST Elevation,Moderate
+CARD-00335,80+,M,Metro Heart Institute (Urban Tertiary),168,232,0.01,Left Bundle Branch Block,Low
+CARD-00336,30-44,M,Metro Heart Institute (Urban Tertiary),136,199,0.128,ST Elevation,Moderate
+CARD-00337,70-79,M,Metro Heart Institute (Urban Tertiary),135,228,0.035,Normal Sinus,Moderate
+CARD-00338,70-79,M,Metro Heart Institute (Urban Tertiary),126,242,0.013,Normal Sinus,Low
+CARD-00339,70-79,M,Metro Heart Institute (Urban Tertiary),124,243,0.085,Left Bundle Branch Block,Low
+CARD-00340,45-59,M,Metro Heart Institute (Urban Tertiary),142,271,0.04,Left Bundle Branch Block,Low
+CARD-00341,80+,M,Metro Heart Institute (Urban Tertiary),156,290,0.013,Normal Sinus,High
+CARD-00342,45-59,M,Metro Heart Institute (Urban Tertiary),124,190,0.043,Left Bundle Branch Block,High
+CARD-00343,70-79,M,Metro Heart Institute (Urban Tertiary),99,210,0.179,Normal Sinus,Low
+CARD-00344,70-79,F,Metro Heart Institute (Urban Tertiary),156,231,0.011,Normal Sinus,Low
+CARD-00345,45-59,M,Metro Heart Institute (Urban Tertiary),152,245,0.012,ST Elevation,High
+CARD-00346,70-79,M,Metro Heart Institute (Urban Tertiary),133,133,0.013,Left Bundle Branch Block,Low
+CARD-00347,70-79,M,Metro Heart Institute (Urban Tertiary),128,220,0.131,Left Bundle Branch Block,Moderate
+CARD-00348,70-79,M,Metro Heart Institute (Urban Tertiary),132,171,0.01,T-Wave Inversion,Moderate
+CARD-00349,60-69,M,Metro Heart Institute (Urban Tertiary),149,233,0.038,T-Wave Inversion,Low
+CARD-00350,70-79,M,Metro Heart Institute (Urban Tertiary),114,194,0.022,T-Wave Inversion,Moderate
+CARD-00351,70-79,M,Metro Heart Institute (Urban Tertiary),134,220,0.02,Normal Sinus,High
+CARD-00352,60-69,M,Metro Heart Institute (Urban Tertiary),156,180,0.078,Normal Sinus,Low
+CARD-00353,70-79,M,Metro Heart Institute (Urban Tertiary),153,187,0.128,T-Wave Inversion,Moderate
+CARD-00354,60-69,F,Metro Heart Institute (Urban Tertiary),139,164,0.061,Left Bundle Branch Block,Low
+CARD-00355,60-69,M,Metro Heart Institute (Urban Tertiary),145,209,0.04,Normal Sinus,Moderate
+CARD-00356,70-79,M,Metro Heart Institute (Urban Tertiary),129,241,0.013,T-Wave Inversion,Moderate
+CARD-00357,80+,M,Metro Heart Institute (Urban Tertiary),144,231,0.054,T-Wave Inversion,High
+CARD-00358,70-79,M,Metro Heart Institute (Urban Tertiary),125,134,0.028,Normal Sinus,Low
+CARD-00359,30-44,M,Metro Heart Institute (Urban Tertiary),120,223,0.225,Normal Sinus,Moderate
+CARD-00360,70-79,M,Metro Heart Institute (Urban Tertiary),152,172,0.149,T-Wave Inversion,High
+CARD-00361,80+,M,Metro Heart Institute (Urban Tertiary),172,283,0.084,Normal Sinus,High
+CARD-00362,70-79,M,Metro Heart Institute (Urban Tertiary),148,179,0.016,T-Wave Inversion,Low
+CARD-00363,70-79,M,Metro Heart Institute (Urban Tertiary),139,239,0.011,ST Elevation,Moderate
+CARD-00364,80+,M,Metro Heart Institute (Urban Tertiary),138,224,0.074,T-Wave Inversion,Low
+CARD-00365,70-79,M,Metro Heart Institute (Urban Tertiary),150,195,0.054,ST Elevation,Low
+CARD-00366,80+,M,Metro Heart Institute (Urban Tertiary),171,312,0.037,Left Bundle Branch Block,High
+CARD-00367,80+,M,Metro Heart Institute (Urban Tertiary),118,188,0.011,Left Bundle Branch Block,Moderate
+CARD-00368,70-79,F,Metro Heart Institute (Urban Tertiary),166,171,0.093,T-Wave Inversion,Moderate
+CARD-00369,80+,M,Metro Heart Institute (Urban Tertiary),145,250,0.055,Left Bundle Branch Block,Low
+CARD-00370,70-79,M,Metro Heart Institute (Urban Tertiary),113,241,0.089,T-Wave Inversion,Moderate
+CARD-00371,60-69,M,Metro Heart Institute (Urban Tertiary),140,233,0.287,Left Bundle Branch Block,High
+CARD-00372,80+,F,Metro Heart Institute (Urban Tertiary),126,257,0.043,T-Wave Inversion,Moderate
+CARD-00373,80+,M,Metro Heart Institute (Urban Tertiary),150,275,0.01,Left Bundle Branch Block,Low
+CARD-00374,80+,M,Metro Heart Institute (Urban Tertiary),132,224,0.02,T-Wave Inversion,High
+CARD-00375,30-44,M,Metro Heart Institute (Urban Tertiary),156,210,0.104,T-Wave Inversion,High
+CARD-00376,45-59,M,Metro Heart Institute (Urban Tertiary),143,224,0.049,ST Elevation,Moderate
+CARD-00377,60-69,M,Metro Heart Institute (Urban Tertiary),149,235,0.068,Left Bundle Branch Block,Low
+CARD-00378,70-79,M,Metro Heart Institute (Urban Tertiary),138,190,0.227,ST Elevation,Low
+CARD-00379,45-59,M,Metro Heart Institute (Urban Tertiary),136,282,0.054,Left Bundle Branch Block,Moderate
+CARD-00380,80+,M,Metro Heart Institute (Urban Tertiary),153,232,0.076,T-Wave Inversion,Moderate
+CARD-00381,80+,M,Metro Heart Institute (Urban Tertiary),119,209,0.06,T-Wave Inversion,High
+CARD-00382,70-79,M,Metro Heart Institute (Urban Tertiary),146,235,0.017,Left Bundle Branch Block,Moderate
+CARD-00383,30-44,M,Metro Heart Institute (Urban Tertiary),129,192,0.092,ST Elevation,Moderate
+CARD-00384,70-79,M,Metro Heart Institute (Urban Tertiary),155,203,0.148,Left Bundle Branch Block,High
+CARD-00385,45-59,M,Metro Heart Institute (Urban Tertiary),140,219,0.019,Left Bundle Branch Block,Moderate
+CARD-00386,80+,M,Metro Heart Institute (Urban Tertiary),187,225,0.01,ST Elevation,Low
+CARD-00387,60-69,M,Metro Heart Institute (Urban Tertiary),111,199,0.01,Left Bundle Branch Block,Low
+CARD-00388,80+,M,Metro Heart Institute (Urban Tertiary),149,120,0.017,Left Bundle Branch Block,High
+CARD-00389,80+,M,Metro Heart Institute (Urban Tertiary),176,142,0.013,Left Bundle Branch Block,High
+CARD-00390,60-69,M,Metro Heart Institute (Urban Tertiary),92,253,0.051,Left Bundle Branch Block,Moderate
+CARD-00391,70-79,M,Metro Heart Institute (Urban Tertiary),99,234,0.054,ST Elevation,Moderate
+CARD-00392,60-69,M,Metro Heart Institute (Urban Tertiary),148,240,0.172,ST Elevation,High
+CARD-00393,80+,M,Metro Heart Institute (Urban Tertiary),108,244,0.035,Left Bundle Branch Block,Low
+CARD-00394,30-44,M,Metro Heart Institute (Urban Tertiary),114,185,0.048,T-Wave Inversion,Low
+CARD-00395,60-69,M,Metro Heart Institute (Urban Tertiary),142,232,0.06,Normal Sinus,High
+CARD-00396,80+,M,Metro Heart Institute (Urban Tertiary),155,240,0.217,Left Bundle Branch Block,Moderate
+CARD-00397,70-79,M,Metro Heart Institute (Urban Tertiary),138,143,0.312,Normal Sinus,High
+CARD-00398,80+,M,Metro Heart Institute (Urban Tertiary),142,224,0.134,Normal Sinus,Moderate
+CARD-00399,70-79,M,Metro Heart Institute (Urban Tertiary),146,207,0.033,Left Bundle Branch Block,High
+CARD-00400,80+,M,Metro Heart Institute (Urban Tertiary),160,214,0.122,Left Bundle Branch Block,Moderate
+CARD-00401,70-79,M,Metro Heart Institute (Urban Tertiary),138,193,0.01,Normal Sinus,High
+CARD-00402,70-79,M,Metro Heart Institute (Urban Tertiary),132,232,0.01,ST Elevation,Low
+CARD-00403,60-69,M,Metro Heart Institute (Urban Tertiary),136,198,0.147,T-Wave Inversion,High
+CARD-00404,80+,M,Metro Heart Institute (Urban Tertiary),148,226,0.012,Left Bundle Branch Block,Low
+CARD-00405,80+,M,Metro Heart Institute (Urban Tertiary),132,290,0.138,Left Bundle Branch Block,Moderate
+CARD-00406,80+,M,Metro Heart Institute (Urban Tertiary),126,180,0.051,T-Wave Inversion,High
+CARD-00407,80+,M,Metro Heart Institute (Urban Tertiary),169,270,0.016,T-Wave Inversion,Low
+CARD-00408,70-79,M,Metro Heart Institute (Urban Tertiary),125,286,0.064,T-Wave Inversion,Moderate
+CARD-00409,80+,F,Metro Heart Institute (Urban Tertiary),137,272,0.01,T-Wave Inversion,Moderate
+CARD-00410,60-69,M,Metro Heart Institute (Urban Tertiary),181,227,0.17,ST Elevation,Low
+CARD-00411,70-79,M,Metro Heart Institute (Urban Tertiary),130,147,0.109,ST Elevation,Low
+CARD-00412,60-69,M,Metro Heart Institute (Urban Tertiary),162,240,0.055,Normal Sinus,Moderate
+CARD-00413,80+,M,Metro Heart Institute (Urban Tertiary),124,226,0.088,Left Bundle Branch Block,Moderate
+CARD-00414,70-79,M,Metro Heart Institute (Urban Tertiary),149,224,0.332,ST Elevation,High
+CARD-00415,70-79,M,Metro Heart Institute (Urban Tertiary),157,120,0.02,Left Bundle Branch Block,Moderate
+CARD-00416,70-79,M,Metro Heart Institute (Urban Tertiary),188,160,0.01,ST Elevation,Moderate
+CARD-00417,60-69,F,Metro Heart Institute (Urban Tertiary),141,200,0.212,T-Wave Inversion,Low
+CARD-00418,70-79,M,Metro Heart Institute (Urban Tertiary),150,223,0.02,Normal Sinus,High
+CARD-00419,80+,M,Metro Heart Institute (Urban Tertiary),142,338,0.01,Normal Sinus,High
+CARD-00420,80+,M,Metro Heart Institute (Urban Tertiary),145,153,0.078,ST Elevation,High
+CARD-00421,70-79,M,Metro Heart Institute (Urban Tertiary),162,167,0.095,Normal Sinus,Moderate
+CARD-00422,80+,M,Metro Heart Institute (Urban Tertiary),142,270,0.048,Normal Sinus,Low
+CARD-00423,60-69,M,Metro Heart Institute (Urban Tertiary),135,147,0.04,T-Wave Inversion,High
+CARD-00424,30-44,M,Metro Heart Institute (Urban Tertiary),153,150,0.016,ST Elevation,High
+CARD-00425,80+,M,Metro Heart Institute (Urban Tertiary),155,261,0.077,T-Wave Inversion,High
+CARD-00426,80+,M,Metro Heart Institute (Urban Tertiary),153,237,0.081,Normal Sinus,Low
+CARD-00427,60-69,M,Metro Heart Institute (Urban Tertiary),109,160,0.01,ST Elevation,High
+CARD-00428,60-69,M,Metro Heart Institute (Urban Tertiary),139,232,0.113,Normal Sinus,Moderate
+CARD-00429,70-79,M,Metro Heart Institute (Urban Tertiary),162,261,0.107,Normal Sinus,Moderate
+CARD-00430,80+,M,Metro Heart Institute (Urban Tertiary),146,185,0.01,ST Elevation,High
+CARD-00431,80+,M,Metro Heart Institute (Urban Tertiary),147,120,0.141,Left Bundle Branch Block,Low
+CARD-00432,80+,M,Metro Heart Institute (Urban Tertiary),152,195,0.139,ST Elevation,High
+CARD-00433,70-79,M,Metro Heart Institute (Urban Tertiary),135,223,0.146,Normal Sinus,Moderate
+CARD-00434,70-79,M,Metro Heart Institute (Urban Tertiary),171,214,0.162,ST Elevation,Moderate
+CARD-00435,80+,M,Metro Heart Institute (Urban Tertiary),163,240,0.04,T-Wave Inversion,Moderate
+CARD-00436,70-79,M,Metro Heart Institute (Urban Tertiary),161,314,0.126,T-Wave Inversion,High
+CARD-00437,30-44,M,Metro Heart Institute (Urban Tertiary),144,224,0.02,Left Bundle Branch Block,Low
+CARD-00438,45-59,M,Metro Heart Institute (Urban Tertiary),131,207,0.317,Left Bundle Branch Block,Low
+CARD-00439,80+,M,Metro Heart Institute (Urban Tertiary),120,198,0.01,T-Wave Inversion,Low
+CARD-00440,80+,F,Metro Heart Institute (Urban Tertiary),173,238,0.037,ST Elevation,Low
+CARD-00441,60-69,M,Metro Heart Institute (Urban Tertiary),128,270,0.079,T-Wave Inversion,High
+CARD-00442,70-79,M,Metro Heart Institute (Urban Tertiary),142,201,0.142,Normal Sinus,High
+CARD-00443,80+,M,Metro Heart Institute (Urban Tertiary),124,232,0.025,ST Elevation,Moderate
+CARD-00444,60-69,M,Metro Heart Institute (Urban Tertiary),137,225,0.042,ST Elevation,High
+CARD-00445,80+,M,Metro Heart Institute (Urban Tertiary),149,200,0.356,Left Bundle Branch Block,High
+CARD-00446,80+,M,Metro Heart Institute (Urban Tertiary),154,260,0.01,T-Wave Inversion,Low
+CARD-00447,70-79,F,Metro Heart Institute (Urban Tertiary),135,181,0.03,T-Wave Inversion,Low
+CARD-00448,80+,M,Metro Heart Institute (Urban Tertiary),131,179,0.035,T-Wave Inversion,Moderate
+CARD-00449,70-79,M,Metro Heart Institute (Urban Tertiary),150,239,0.067,Normal Sinus,Moderate
+CARD-00450,80+,M,Metro Heart Institute (Urban Tertiary),155,202,0.093,ST Elevation,Moderate
+CARD-00451,80+,M,Metro Heart Institute (Urban Tertiary),137,234,0.01,ST Elevation,Low
+CARD-00452,70-79,M,Metro Heart Institute (Urban Tertiary),135,167,0.01,Normal Sinus,Moderate
+CARD-00453,80+,M,Metro Heart Institute (Urban Tertiary),138,146,0.01,ST Elevation,Low
+CARD-00454,70-79,M,Metro Heart Institute (Urban Tertiary),159,314,0.054,Normal Sinus,Low
+CARD-00455,70-79,M,Metro Heart Institute (Urban Tertiary),132,175,0.108,Left Bundle Branch Block,Low
+CARD-00456,80+,M,Metro Heart Institute (Urban Tertiary),145,187,0.156,Left Bundle Branch Block,Low
+CARD-00457,70-79,M,Metro Heart Institute (Urban Tertiary),106,253,0.068,Normal Sinus,Low
+CARD-00458,80+,M,Metro Heart Institute (Urban Tertiary),141,163,0.02,T-Wave Inversion,Moderate
+CARD-00459,60-69,F,Metro Heart Institute (Urban Tertiary),136,217,0.08,Normal Sinus,Moderate
+CARD-00460,60-69,F,Metro Heart Institute (Urban Tertiary),167,245,0.068,ST Elevation,High
+CARD-00461,60-69,M,Metro Heart Institute (Urban Tertiary),168,239,0.023,Left Bundle Branch Block,Low
+CARD-00462,80+,M,Metro Heart Institute (Urban Tertiary),160,258,0.01,T-Wave Inversion,High
+CARD-00463,60-69,M,Metro Heart Institute (Urban Tertiary),115,186,0.161,ST Elevation,Low
+CARD-00464,80+,M,Metro Heart Institute (Urban Tertiary),156,217,0.09,T-Wave Inversion,Moderate
+CARD-00465,60-69,F,Metro Heart Institute (Urban Tertiary),165,263,0.081,ST Elevation,Moderate
+CARD-00466,70-79,M,Metro Heart Institute (Urban Tertiary),123,236,0.011,ST Elevation,High
+CARD-00467,80+,F,Metro Heart Institute (Urban Tertiary),112,207,0.129,Normal Sinus,Low
+CARD-00468,70-79,M,Metro Heart Institute (Urban Tertiary),150,294,0.032,Left Bundle Branch Block,Low
+CARD-00469,80+,M,Metro Heart Institute (Urban Tertiary),186,224,0.103,T-Wave Inversion,Low
+CARD-00470,45-59,M,Metro Heart Institute (Urban Tertiary),118,260,0.02,Left Bundle Branch Block,Moderate
+CARD-00471,80+,M,Metro Heart Institute (Urban Tertiary),130,266,0.037,Normal Sinus,High
+CARD-00472,60-69,M,Metro Heart Institute (Urban Tertiary),162,204,0.014,ST Elevation,High
+CARD-00473,70-79,M,Metro Heart Institute (Urban Tertiary),140,247,0.216,ST Elevation,Low
+CARD-00474,70-79,M,Metro Heart Institute (Urban Tertiary),148,293,0.039,Left Bundle Branch Block,Moderate
+CARD-00475,30-44,F,Metro Heart Institute (Urban Tertiary),137,249,0.127,T-Wave Inversion,Low
+CARD-00476,70-79,M,Metro Heart Institute (Urban Tertiary),177,263,0.228,Left Bundle Branch Block,Low
+CARD-00477,80+,M,Metro Heart Institute (Urban Tertiary),138,239,0.06,Left Bundle Branch Block,Low
+CARD-00478,60-69,M,Metro Heart Institute (Urban Tertiary),149,235,0.01,T-Wave Inversion,Low
+CARD-00479,80+,M,Metro Heart Institute (Urban Tertiary),136,211,0.088,Left Bundle Branch Block,High
+CARD-00480,80+,M,Metro Heart Institute (Urban Tertiary),172,208,0.084,T-Wave Inversion,High
+CARD-00481,60-69,M,Metro Heart Institute (Urban Tertiary),126,245,0.215,ST Elevation,Moderate
+CARD-00482,80+,M,Metro Heart Institute (Urban Tertiary),171,225,0.01,Normal Sinus,Low
+CARD-00483,45-59,M,Metro Heart Institute (Urban Tertiary),139,238,0.059,T-Wave Inversion,Low
+CARD-00484,60-69,M,Metro Heart Institute (Urban Tertiary),150,206,0.128,Left Bundle Branch Block,Moderate
+CARD-00485,45-59,M,Metro Heart Institute (Urban Tertiary),172,321,0.09,Normal Sinus,Low
+CARD-00486,30-44,M,Metro Heart Institute (Urban Tertiary),119,181,0.024,Left Bundle Branch Block,Low
+CARD-00487,80+,M,Metro Heart Institute (Urban Tertiary),158,240,0.01,ST Elevation,Moderate
+CARD-00488,60-69,M,Metro Heart Institute (Urban Tertiary),151,191,0.059,ST Elevation,Moderate
+CARD-00489,60-69,M,Metro Heart Institute (Urban Tertiary),141,157,0.03,Normal Sinus,Low
+CARD-00490,70-79,M,Metro Heart Institute (Urban Tertiary),121,247,0.01,T-Wave Inversion,High
+CARD-00491,60-69,F,Metro Heart Institute (Urban Tertiary),152,148,0.039,Normal Sinus,High
+CARD-00492,60-69,M,Metro Heart Institute (Urban Tertiary),153,120,0.021,Left Bundle Branch Block,Low
+CARD-00493,70-79,M,Metro Heart Institute (Urban Tertiary),109,250,0.01,Normal Sinus,Moderate
+CARD-00494,60-69,M,Metro Heart Institute (Urban Tertiary),160,339,0.315,Left Bundle Branch Block,High
+CARD-00495,30-44,M,Metro Heart Institute (Urban Tertiary),154,149,0.015,Left Bundle Branch Block,Moderate
+CARD-00496,45-59,M,Metro Heart Institute (Urban Tertiary),138,222,0.07,Normal Sinus,Low
+CARD-00497,60-69,M,Metro Heart Institute (Urban Tertiary),156,162,0.13,ST Elevation,High
+CARD-00498,60-69,M,Metro Heart Institute (Urban Tertiary),134,164,0.037,Normal Sinus,High
+CARD-00499,80+,M,Metro Heart Institute (Urban Tertiary),176,264,0.01,T-Wave Inversion,Moderate
+CARD-00500,70-79,M,Metro Heart Institute (Urban Tertiary),140,222,0.095,ST Elevation,Low
+CARD-00501,30-44,F,Metro Heart Institute (Urban Tertiary),149,224,0.079,T-Wave Inversion,Low
+CARD-00502,60-69,M,Metro Heart Institute (Urban Tertiary),141,267,0.01,T-Wave Inversion,Moderate
+CARD-00503,45-59,M,Metro Heart Institute (Urban Tertiary),134,196,0.218,T-Wave Inversion,Low
+CARD-00504,70-79,M,Metro Heart Institute (Urban Tertiary),116,189,0.053,Normal Sinus,High
+CARD-00505,30-44,M,Metro Heart Institute (Urban Tertiary),138,244,0.01,Left Bundle Branch Block,High
+CARD-00506,60-69,M,Metro Heart Institute (Urban Tertiary),152,211,0.212,Normal Sinus,Moderate
+CARD-00507,60-69,F,Metro Heart Institute (Urban Tertiary),145,199,0.05,Normal Sinus,Moderate
+CARD-00508,80+,M,Metro Heart Institute (Urban Tertiary),158,227,0.054,Left Bundle Branch Block,Low
+CARD-00509,60-69,M,Metro Heart Institute (Urban Tertiary),124,162,0.01,T-Wave Inversion,Moderate
+CARD-00510,30-44,M,Metro Heart Institute (Urban Tertiary),171,225,0.116,T-Wave Inversion,High
+CARD-00511,30-44,M,Metro Heart Institute (Urban Tertiary),146,215,0.078,Left Bundle Branch Block,Moderate
+CARD-00512,60-69,M,Metro Heart Institute (Urban Tertiary),152,120,0.188,ST Elevation,Low
+CARD-00513,60-69,M,Metro Heart Institute (Urban Tertiary),123,163,0.014,ST Elevation,High
+CARD-00514,70-79,M,Metro Heart Institute (Urban Tertiary),149,155,0.01,T-Wave Inversion,High
+CARD-00515,60-69,M,Metro Heart Institute (Urban Tertiary),155,219,0.185,T-Wave Inversion,Moderate
+CARD-00516,80+,M,Metro Heart Institute (Urban Tertiary),124,256,0.069,T-Wave Inversion,Low
+CARD-00517,60-69,M,Metro Heart Institute (Urban Tertiary),161,211,0.031,Normal Sinus,High
+CARD-00518,60-69,F,Metro Heart Institute (Urban Tertiary),111,212,0.098,ST Elevation,Low
+CARD-00519,60-69,M,Metro Heart Institute (Urban Tertiary),117,236,0.086,ST Elevation,Moderate
+CARD-00520,70-79,M,Metro Heart Institute (Urban Tertiary),130,250,0.205,T-Wave Inversion,Low
+CARD-00521,80+,M,Metro Heart Institute (Urban Tertiary),148,279,0.033,Left Bundle Branch Block,Moderate
+CARD-00522,70-79,F,Metro Heart Institute (Urban Tertiary),149,206,0.112,Left Bundle Branch Block,Low
+CARD-00523,80+,M,Metro Heart Institute (Urban Tertiary),136,238,0.037,T-Wave Inversion,Moderate
+CARD-00524,70-79,F,Metro Heart Institute (Urban Tertiary),155,299,0.013,Left Bundle Branch Block,High
+CARD-00525,70-79,M,Metro Heart Institute (Urban Tertiary),117,166,0.016,T-Wave Inversion,Low
+CARD-00526,60-69,M,Metro Heart Institute (Urban Tertiary),140,251,0.024,ST Elevation,Low
+CARD-00527,60-69,M,Metro Heart Institute (Urban Tertiary),156,211,0.164,Normal Sinus,High
+CARD-00528,70-79,M,Metro Heart Institute (Urban Tertiary),134,172,0.024,T-Wave Inversion,Moderate
+CARD-00529,30-44,M,Metro Heart Institute (Urban Tertiary),153,242,0.02,ST Elevation,Moderate
+CARD-00530,80+,M,Metro Heart Institute (Urban Tertiary),123,209,0.014,ST Elevation,Low
+CARD-00531,60-69,M,Metro Heart Institute (Urban Tertiary),132,184,0.01,ST Elevation,High
+CARD-00532,60-69,M,Metro Heart Institute (Urban Tertiary),143,236,0.062,Normal Sinus,High
+CARD-00533,80+,M,Metro Heart Institute (Urban Tertiary),148,242,0.164,ST Elevation,Moderate
+CARD-00534,80+,M,Metro Heart Institute (Urban Tertiary),121,181,0.055,ST Elevation,High
+CARD-00535,45-59,M,Metro Heart Institute (Urban Tertiary),118,248,0.01,ST Elevation,Moderate
+CARD-00536,45-59,M,Metro Heart Institute (Urban Tertiary),143,120,0.048,T-Wave Inversion,Moderate
+CARD-00537,45-59,F,Metro Heart Institute (Urban Tertiary),125,295,0.058,Left Bundle Branch Block,Moderate
+CARD-00538,30-44,M,Metro Heart Institute (Urban Tertiary),127,134,0.064,Normal Sinus,Moderate
+CARD-00539,60-69,M,Metro Heart Institute (Urban Tertiary),122,177,0.016,Normal Sinus,Low
+CARD-00540,70-79,M,Metro Heart Institute (Urban Tertiary),155,245,0.037,ST Elevation,Low
+CARD-00541,70-79,M,Metro Heart Institute (Urban Tertiary),129,226,0.013,Left Bundle Branch Block,High
+CARD-00542,60-69,M,Metro Heart Institute (Urban Tertiary),135,198,0.025,ST Elevation,Moderate
+CARD-00543,80+,M,Metro Heart Institute (Urban Tertiary),160,255,0.174,ST Elevation,Low
+CARD-00544,70-79,M,Metro Heart Institute (Urban Tertiary),159,216,0.243,Normal Sinus,High
+CARD-00545,60-69,M,Metro Heart Institute (Urban Tertiary),129,196,0.095,Left Bundle Branch Block,Low
+CARD-00546,60-69,M,Metro Heart Institute (Urban Tertiary),147,224,0.216,Left Bundle Branch Block,Low
+CARD-00547,45-59,M,Metro Heart Institute (Urban Tertiary),186,267,0.012,T-Wave Inversion,Low
+CARD-00548,60-69,M,Metro Heart Institute (Urban Tertiary),137,209,0.01,Left Bundle Branch Block,Moderate
+CARD-00549,80+,M,Metro Heart Institute (Urban Tertiary),129,234,0.134,Left Bundle Branch Block,Moderate
+CARD-00550,80+,M,Metro Heart Institute (Urban Tertiary),118,175,0.01,T-Wave Inversion,Low
+CARD-00551,80+,M,Metro Heart Institute (Urban Tertiary),134,293,0.032,Left Bundle Branch Block,Moderate
+CARD-00552,70-79,M,Metro Heart Institute (Urban Tertiary),158,207,0.011,T-Wave Inversion,Moderate
+CARD-00553,80+,M,Metro Heart Institute (Urban Tertiary),115,247,0.173,T-Wave Inversion,Moderate
+CARD-00554,70-79,M,Metro Heart Institute (Urban Tertiary),165,209,0.082,ST Elevation,High
+CARD-00555,80+,M,Metro Heart Institute (Urban Tertiary),145,251,0.058,T-Wave Inversion,Low
+CARD-00556,70-79,F,Metro Heart Institute (Urban Tertiary),155,217,0.112,Left Bundle Branch Block,High
+CARD-00557,45-59,M,Metro Heart Institute (Urban Tertiary),104,212,0.068,Normal Sinus,High
+CARD-00558,80+,M,Metro Heart Institute (Urban Tertiary),172,231,0.04,Normal Sinus,High
+CARD-00559,30-44,M,Metro Heart Institute (Urban Tertiary),159,200,0.397,T-Wave Inversion,High
+CARD-00560,45-59,M,Metro Heart Institute (Urban Tertiary),129,139,0.033,Left Bundle Branch Block,High
+CARD-00561,70-79,M,Metro Heart Institute (Urban Tertiary),130,187,0.033,Left Bundle Branch Block,High
+CARD-00562,70-79,M,Metro Heart Institute (Urban Tertiary),138,285,0.035,Left Bundle Branch Block,High
+CARD-00563,60-69,F,Metro Heart Institute (Urban Tertiary),112,204,0.156,Normal Sinus,High
+CARD-00564,70-79,F,Metro Heart Institute (Urban Tertiary),159,228,0.223,Normal Sinus,High
+CARD-00565,70-79,M,Metro Heart Institute (Urban Tertiary),143,199,0.071,T-Wave Inversion,Moderate
+CARD-00566,70-79,F,Metro Heart Institute (Urban Tertiary),151,243,0.017,Normal Sinus,Moderate
+CARD-00567,45-59,M,Metro Heart Institute (Urban Tertiary),140,297,0.027,ST Elevation,Low
+CARD-00568,80+,M,Metro Heart Institute (Urban Tertiary),108,206,0.161,T-Wave Inversion,High
+CARD-00569,60-69,M,Metro Heart Institute (Urban Tertiary),172,227,0.019,Left Bundle Branch Block,Low
+CARD-00570,80+,M,Metro Heart Institute (Urban Tertiary),148,188,0.11,ST Elevation,Moderate
+CARD-00571,80+,M,Metro Heart Institute (Urban Tertiary),95,176,0.087,Normal Sinus,High
+CARD-00572,80+,M,Metro Heart Institute (Urban Tertiary),157,144,0.019,ST Elevation,Moderate
+CARD-00573,70-79,M,Metro Heart Institute (Urban Tertiary),160,162,0.126,T-Wave Inversion,Moderate
+CARD-00574,60-69,M,Metro Heart Institute (Urban Tertiary),143,283,0.086,ST Elevation,Moderate
+CARD-00575,70-79,M,Metro Heart Institute (Urban Tertiary),138,250,0.265,T-Wave Inversion,High
+CARD-00576,80+,M,Metro Heart Institute (Urban Tertiary),138,200,0.14,Normal Sinus,Low
+CARD-00577,80+,M,Metro Heart Institute (Urban Tertiary),157,239,0.118,Left Bundle Branch Block,Moderate
+CARD-00578,70-79,M,Metro Heart Institute (Urban Tertiary),124,189,0.05,Left Bundle Branch Block,Low
+CARD-00579,80+,F,Metro Heart Institute (Urban Tertiary),168,186,0.015,T-Wave Inversion,High
+CARD-00580,60-69,M,Metro Heart Institute (Urban Tertiary),138,215,0.169,Left Bundle Branch Block,Low
+CARD-00581,70-79,M,Metro Heart Institute (Urban Tertiary),167,188,0.031,Normal Sinus,Moderate
+CARD-00582,60-69,M,Metro Heart Institute (Urban Tertiary),130,194,0.146,ST Elevation,Low
+CARD-00583,60-69,M,Metro Heart Institute (Urban Tertiary),159,225,0.029,Normal Sinus,Moderate
+CARD-00584,80+,M,Metro Heart Institute (Urban Tertiary),136,217,0.02,Left Bundle Branch Block,Moderate
+CARD-00585,80+,M,Metro Heart Institute (Urban Tertiary),158,191,0.213,ST Elevation,Moderate
+CARD-00586,70-79,M,Metro Heart Institute (Urban Tertiary),136,218,0.01,Left Bundle Branch Block,High
+CARD-00587,70-79,M,Metro Heart Institute (Urban Tertiary),142,206,0.041,T-Wave Inversion,Moderate
+CARD-00588,30-44,M,Metro Heart Institute (Urban Tertiary),158,192,0.046,T-Wave Inversion,High
+CARD-00589,30-44,M,Metro Heart Institute (Urban Tertiary),142,250,0.016,T-Wave Inversion,High
+CARD-00590,60-69,M,Metro Heart Institute (Urban Tertiary),174,212,0.084,Normal Sinus,High
+CARD-00591,60-69,M,Metro Heart Institute (Urban Tertiary),138,167,0.347,ST Elevation,High
+CARD-00592,80+,M,Metro Heart Institute (Urban Tertiary),132,261,0.01,ST Elevation,Moderate
+CARD-00593,70-79,M,Metro Heart Institute (Urban Tertiary),133,264,0.19,Left Bundle Branch Block,Moderate
+CARD-00594,60-69,M,Metro Heart Institute (Urban Tertiary),164,185,0.336,Normal Sinus,High
+CARD-00595,70-79,M,Metro Heart Institute (Urban Tertiary),174,227,0.219,Left Bundle Branch Block,High
+CARD-00596,60-69,M,Metro Heart Institute (Urban Tertiary),154,256,0.037,T-Wave Inversion,High
+CARD-00597,60-69,M,Metro Heart Institute (Urban Tertiary),145,253,0.013,Left Bundle Branch Block,Moderate
+CARD-00598,45-59,M,Metro Heart Institute (Urban Tertiary),142,175,0.02,ST Elevation,High
+CARD-00599,80+,M,Metro Heart Institute (Urban Tertiary),131,236,0.256,T-Wave Inversion,Moderate
+CARD-00600,80+,M,Metro Heart Institute (Urban Tertiary),130,219,0.037,Left Bundle Branch Block,Low
+CARD-00601,45-59,M,Metro Heart Institute (Urban Tertiary),149,260,0.01,Normal Sinus,High
+CARD-00602,80+,M,Metro Heart Institute (Urban Tertiary),138,232,0.051,Normal Sinus,Low
+CARD-00603,80+,M,Metro Heart Institute (Urban Tertiary),151,335,0.043,ST Elevation,High
+CARD-00604,30-44,M,Metro Heart Institute (Urban Tertiary),139,246,0.135,ST Elevation,Low
+CARD-00605,60-69,M,Metro Heart Institute (Urban Tertiary),159,136,0.087,T-Wave Inversion,Low
+CARD-00606,80+,M,Metro Heart Institute (Urban Tertiary),188,241,0.042,Left Bundle Branch Block,Moderate
+CARD-00607,70-79,M,Metro Heart Institute (Urban Tertiary),147,169,0.118,ST Elevation,Low
+CARD-00608,70-79,M,Metro Heart Institute (Urban Tertiary),124,220,0.139,T-Wave Inversion,Moderate
+CARD-00609,60-69,M,Metro Heart Institute (Urban Tertiary),132,274,0.021,ST Elevation,Moderate
+CARD-00610,70-79,F,Metro Heart Institute (Urban Tertiary),131,174,0.034,Left Bundle Branch Block,Low
+CARD-00611,80+,M,Metro Heart Institute (Urban Tertiary),119,222,0.062,Normal Sinus,High
+CARD-00612,60-69,M,Metro Heart Institute (Urban Tertiary),131,277,0.126,Normal Sinus,High
+CARD-00613,70-79,M,Metro Heart Institute (Urban Tertiary),137,176,0.198,Normal Sinus,High
+CARD-00614,60-69,M,Metro Heart Institute (Urban Tertiary),179,151,0.048,ST Elevation,High
+CARD-00615,60-69,M,Metro Heart Institute (Urban Tertiary),164,163,0.129,T-Wave Inversion,Low
+CARD-00616,45-59,M,Metro Heart Institute (Urban Tertiary),163,220,0.012,ST Elevation,Moderate
+CARD-00617,60-69,M,Metro Heart Institute (Urban Tertiary),173,292,0.238,ST Elevation,Moderate
+CARD-00618,80+,M,Metro Heart Institute (Urban Tertiary),132,183,0.061,Normal Sinus,Moderate
+CARD-00619,80+,F,Metro Heart Institute (Urban Tertiary),117,208,0.072,ST Elevation,High
+CARD-00620,45-59,M,Metro Heart Institute (Urban Tertiary),132,228,0.165,ST Elevation,High
+CARD-00621,70-79,M,Metro Heart Institute (Urban Tertiary),139,201,0.073,Left Bundle Branch Block,High
+CARD-00622,70-79,M,Metro Heart Institute (Urban Tertiary),146,272,0.01,Normal Sinus,High
+CARD-00623,70-79,M,Metro Heart Institute (Urban Tertiary),137,150,0.024,ST Elevation,Low
+CARD-00624,70-79,F,Metro Heart Institute (Urban Tertiary),108,232,0.067,Normal Sinus,Moderate
+CARD-00625,45-59,M,Metro Heart Institute (Urban Tertiary),164,219,0.26,Normal Sinus,High
+CARD-00626,80+,M,Metro Heart Institute (Urban Tertiary),126,241,0.01,Left Bundle Branch Block,High
+CARD-00627,60-69,M,Metro Heart Institute (Urban Tertiary),124,263,0.018,Left Bundle Branch Block,Low
+CARD-00628,70-79,M,Metro Heart Institute (Urban Tertiary),137,242,0.101,Left Bundle Branch Block,Moderate
+CARD-00629,60-69,M,Metro Heart Institute (Urban Tertiary),148,186,0.032,T-Wave Inversion,High
+CARD-00630,70-79,M,Metro Heart Institute (Urban Tertiary),131,277,0.051,T-Wave Inversion,High
+CARD-00631,60-69,M,Metro Heart Institute (Urban Tertiary),156,245,0.01,ST Elevation,Low
+CARD-00632,80+,M,Metro Heart Institute (Urban Tertiary),126,258,0.01,ST Elevation,High
+CARD-00633,60-69,M,Metro Heart Institute (Urban Tertiary),142,198,0.106,Normal Sinus,Moderate
+CARD-00634,80+,M,Metro Heart Institute (Urban Tertiary),172,179,0.01,Normal Sinus,High
+CARD-00635,80+,M,Metro Heart Institute (Urban Tertiary),170,241,0.01,ST Elevation,High
+CARD-00636,60-69,M,Metro Heart Institute (Urban Tertiary),133,222,0.037,Normal Sinus,Moderate
+CARD-00637,80+,F,Metro Heart Institute (Urban Tertiary),144,150,0.086,T-Wave Inversion,Low
+CARD-00638,80+,M,Metro Heart Institute (Urban Tertiary),147,215,0.088,Normal Sinus,Low
+CARD-00639,80+,F,Metro Heart Institute (Urban Tertiary),125,245,0.254,Normal Sinus,Moderate
+CARD-00640,70-79,M,Metro Heart Institute (Urban Tertiary),151,296,0.022,ST Elevation,Moderate
+CARD-00641,70-79,M,Metro Heart Institute (Urban Tertiary),114,197,0.039,Normal Sinus,Low
+CARD-00642,80+,M,Metro Heart Institute (Urban Tertiary),140,164,0.024,T-Wave Inversion,Moderate
+CARD-00643,80+,M,Metro Heart Institute (Urban Tertiary),141,290,0.131,T-Wave Inversion,Low
+CARD-00644,70-79,F,Metro Heart Institute (Urban Tertiary),163,169,0.063,Left Bundle Branch Block,High
+CARD-00645,70-79,M,Metro Heart Institute (Urban Tertiary),154,259,0.069,T-Wave Inversion,Low
+CARD-00646,80+,M,Metro Heart Institute (Urban Tertiary),142,165,0.048,Normal Sinus,High
+CARD-00647,70-79,M,Metro Heart Institute (Urban Tertiary),157,201,0.04,ST Elevation,High
+CARD-00648,60-69,M,Metro Heart Institute (Urban Tertiary),121,193,0.16,Normal Sinus,Low
+CARD-00649,60-69,F,Metro Heart Institute (Urban Tertiary),158,220,0.179,T-Wave Inversion,Low
+CARD-00650,80+,F,Metro Heart Institute (Urban Tertiary),136,157,0.034,Left Bundle Branch Block,Moderate
+CARD-00651,80+,M,Metro Heart Institute (Urban Tertiary),166,212,0.13,T-Wave Inversion,Low
+CARD-00652,60-69,M,Metro Heart Institute (Urban Tertiary),140,216,0.215,Normal Sinus,High
+CARD-00653,80+,M,Metro Heart Institute (Urban Tertiary),93,225,0.03,Normal Sinus,Moderate
+CARD-00654,60-69,M,Metro Heart Institute (Urban Tertiary),168,254,0.105,Left Bundle Branch Block,Low
+CARD-00655,60-69,M,Metro Heart Institute (Urban Tertiary),164,208,0.011,ST Elevation,Moderate
+CARD-00656,60-69,M,Metro Heart Institute (Urban Tertiary),145,210,0.01,Left Bundle Branch Block,High
+CARD-00657,80+,M,Metro Heart Institute (Urban Tertiary),148,225,0.103,ST Elevation,Low
+CARD-00658,60-69,M,Metro Heart Institute (Urban Tertiary),161,247,0.021,ST Elevation,Moderate
+CARD-00659,60-69,M,Metro Heart Institute (Urban Tertiary),152,224,0.11,T-Wave Inversion,Moderate
+CARD-00660,70-79,M,Metro Heart Institute (Urban Tertiary),140,219,0.011,Left Bundle Branch Block,Low
+CARD-00661,60-69,F,Metro Heart Institute (Urban Tertiary),171,217,0.078,ST Elevation,High
+CARD-00662,70-79,M,Metro Heart Institute (Urban Tertiary),168,248,0.011,Normal Sinus,Moderate
+CARD-00663,80+,M,Metro Heart Institute (Urban Tertiary),136,230,0.01,T-Wave Inversion,High
+CARD-00664,70-79,M,Metro Heart Institute (Urban Tertiary),130,222,0.014,Normal Sinus,Low
+CARD-00665,80+,M,Metro Heart Institute (Urban Tertiary),158,266,0.106,Normal Sinus,High
+CARD-00666,70-79,M,Metro Heart Institute (Urban Tertiary),137,246,0.221,T-Wave Inversion,Low
+CARD-00667,60-69,M,Metro Heart Institute (Urban Tertiary),119,243,0.039,Normal Sinus,Moderate
+CARD-00668,70-79,M,Metro Heart Institute (Urban Tertiary),188,273,0.211,Normal Sinus,Low
+CARD-00669,80+,M,Metro Heart Institute (Urban Tertiary),146,224,0.054,Normal Sinus,Low
+CARD-00670,45-59,M,Metro Heart Institute (Urban Tertiary),110,184,0.042,T-Wave Inversion,High
+CARD-00671,80+,M,Metro Heart Institute (Urban Tertiary),104,197,0.01,ST Elevation,High
+CARD-00672,80+,M,Metro Heart Institute (Urban Tertiary),138,192,0.213,Left Bundle Branch Block,Moderate
+CARD-00673,80+,F,Metro Heart Institute (Urban Tertiary),173,243,0.069,T-Wave Inversion,Low
+CARD-00674,60-69,M,Metro Heart Institute (Urban Tertiary),140,216,0.065,Left Bundle Branch Block,Moderate
+CARD-00675,60-69,F,Metro Heart Institute (Urban Tertiary),128,256,0.023,Left Bundle Branch Block,Moderate
+CARD-00676,80+,M,Metro Heart Institute (Urban Tertiary),122,216,0.02,ST Elevation,Moderate
+CARD-00677,60-69,M,Metro Heart Institute (Urban Tertiary),106,216,0.016,Left Bundle Branch Block,Moderate
+CARD-00678,70-79,F,Metro Heart Institute (Urban Tertiary),150,302,0.053,Left Bundle Branch Block,Moderate
+CARD-00679,80+,M,Metro Heart Institute (Urban Tertiary),168,324,0.047,Left Bundle Branch Block,Low
+CARD-00680,60-69,M,Metro Heart Institute (Urban Tertiary),144,255,0.123,ST Elevation,High
+CARD-00681,80+,M,Metro Heart Institute (Urban Tertiary),143,193,0.255,T-Wave Inversion,Moderate
+CARD-00682,70-79,M,Metro Heart Institute (Urban Tertiary),130,191,0.058,T-Wave Inversion,High
+CARD-00683,70-79,M,Metro Heart Institute (Urban Tertiary),139,144,0.172,Normal Sinus,High
+CARD-00684,80+,M,Metro Heart Institute (Urban Tertiary),121,184,0.208,Left Bundle Branch Block,Low
+CARD-00685,60-69,M,Metro Heart Institute (Urban Tertiary),145,258,0.01,Left Bundle Branch Block,High
+CARD-00686,30-44,M,Metro Heart Institute (Urban Tertiary),161,241,0.133,ST Elevation,Moderate
+CARD-00687,80+,M,Metro Heart Institute (Urban Tertiary),161,252,0.025,ST Elevation,High
+CARD-00688,60-69,M,Metro Heart Institute (Urban Tertiary),164,128,0.034,ST Elevation,Moderate
+CARD-00689,80+,M,Metro Heart Institute (Urban Tertiary),136,261,0.155,ST Elevation,Moderate
+CARD-00690,30-44,M,Metro Heart Institute (Urban Tertiary),115,271,0.174,Normal Sinus,Low
+CARD-00691,60-69,M,Metro Heart Institute (Urban Tertiary),121,209,0.174,T-Wave Inversion,Low
+CARD-00692,30-44,M,Metro Heart Institute (Urban Tertiary),113,242,0.044,ST Elevation,Low
+CARD-00693,80+,M,Metro Heart Institute (Urban Tertiary),160,201,0.068,T-Wave Inversion,High
+CARD-00694,70-79,F,Metro Heart Institute (Urban Tertiary),141,282,0.158,ST Elevation,Moderate
+CARD-00695,60-69,M,Metro Heart Institute (Urban Tertiary),124,218,0.055,ST Elevation,Low
+CARD-00696,80+,M,Metro Heart Institute (Urban Tertiary),137,213,0.052,Left Bundle Branch Block,Low
+CARD-00697,80+,M,Metro Heart Institute (Urban Tertiary),143,241,0.079,T-Wave Inversion,High
+CARD-00698,60-69,M,Metro Heart Institute (Urban Tertiary),133,211,0.22,ST Elevation,Moderate
+CARD-00699,70-79,M,Metro Heart Institute (Urban Tertiary),110,235,0.062,Left Bundle Branch Block,Moderate
+CARD-00700,80+,M,Metro Heart Institute (Urban Tertiary),164,240,0.01,T-Wave Inversion,Moderate
+CARD-00701,60-69,M,Metro Heart Institute (Urban Tertiary),123,203,0.038,Left Bundle Branch Block,High
+CARD-00702,60-69,M,Metro Heart Institute (Urban Tertiary),129,265,0.094,T-Wave Inversion,Low
+CARD-00703,80+,M,Metro Heart Institute (Urban Tertiary),121,200,0.01,Left Bundle Branch Block,Low
+CARD-00704,30-44,M,Metro Heart Institute (Urban Tertiary),152,151,0.04,T-Wave Inversion,Moderate
+CARD-00705,30-44,M,Metro Heart Institute (Urban Tertiary),150,143,0.12,T-Wave Inversion,High
+CARD-00706,80+,F,Metro Heart Institute (Urban Tertiary),144,233,0.23,Left Bundle Branch Block,Low
+CARD-00707,80+,M,Metro Heart Institute (Urban Tertiary),135,250,0.01,T-Wave Inversion,High
+CARD-00708,70-79,F,Metro Heart Institute (Urban Tertiary),130,219,0.06,ST Elevation,Low
+CARD-00709,70-79,M,Metro Heart Institute (Urban Tertiary),172,247,0.054,Left Bundle Branch Block,Moderate
+CARD-00710,80+,M,Metro Heart Institute (Urban Tertiary),131,198,0.015,Left Bundle Branch Block,High
+CARD-00711,60-69,M,Metro Heart Institute (Urban Tertiary),139,179,0.015,Normal Sinus,High
+CARD-00712,60-69,M,Metro Heart Institute (Urban Tertiary),157,206,0.027,Left Bundle Branch Block,Moderate
+CARD-00713,70-79,M,Metro Heart Institute (Urban Tertiary),146,245,0.062,Left Bundle Branch Block,Moderate
+CARD-00714,70-79,M,Metro Heart Institute (Urban Tertiary),139,215,0.053,Left Bundle Branch Block,High
+CARD-00715,45-59,M,Metro Heart Institute (Urban Tertiary),130,123,0.083,ST Elevation,Moderate
+CARD-00716,70-79,M,Metro Heart Institute (Urban Tertiary),140,220,0.158,Normal Sinus,High
+CARD-00717,60-69,F,Metro Heart Institute (Urban Tertiary),152,221,0.054,Normal Sinus,Low
+CARD-00718,60-69,M,Metro Heart Institute (Urban Tertiary),161,195,0.154,ST Elevation,Moderate
+CARD-00719,60-69,M,Metro Heart Institute (Urban Tertiary),122,271,0.096,Normal Sinus,Low
+CARD-00720,70-79,M,Metro Heart Institute (Urban Tertiary),129,213,0.079,Normal Sinus,Low
+CARD-00721,45-59,M,Metro Heart Institute (Urban Tertiary),137,197,0.034,T-Wave Inversion,High
+CARD-00722,80+,M,Metro Heart Institute (Urban Tertiary),148,204,0.23,ST Elevation,Low
+CARD-00723,30-44,F,Metro Heart Institute (Urban Tertiary),117,220,0.401,Normal Sinus,High
+CARD-00724,80+,F,Metro Heart Institute (Urban Tertiary),136,225,0.022,ST Elevation,Low
+CARD-00725,70-79,M,Metro Heart Institute (Urban Tertiary),151,208,0.02,ST Elevation,Moderate
+CARD-00726,70-79,M,Metro Heart Institute (Urban Tertiary),123,195,0.043,ST Elevation,Moderate
+CARD-00727,60-69,M,Metro Heart Institute (Urban Tertiary),127,221,0.038,Left Bundle Branch Block,Low
+CARD-00728,60-69,M,Metro Heart Institute (Urban Tertiary),112,249,0.129,T-Wave Inversion,Low
+CARD-00729,60-69,M,Metro Heart Institute (Urban Tertiary),126,176,0.01,Normal Sinus,High
+CARD-00730,70-79,M,Metro Heart Institute (Urban Tertiary),166,202,0.01,ST Elevation,Low
+CARD-00731,70-79,M,Metro Heart Institute (Urban Tertiary),161,149,0.072,Left Bundle Branch Block,High
+CARD-00732,70-79,M,Metro Heart Institute (Urban Tertiary),185,120,0.094,T-Wave Inversion,High
+CARD-00733,80+,M,Metro Heart Institute (Urban Tertiary),129,207,0.055,T-Wave Inversion,Moderate
+CARD-00734,60-69,M,Metro Heart Institute (Urban Tertiary),156,213,0.108,Left Bundle Branch Block,Moderate
+CARD-00735,70-79,F,Metro Heart Institute (Urban Tertiary),138,237,0.035,Normal Sinus,High
+CARD-00736,60-69,M,Metro Heart Institute (Urban Tertiary),130,212,0.075,Normal Sinus,Moderate
+CARD-00737,45-59,M,Metro Heart Institute (Urban Tertiary),151,285,0.077,Normal Sinus,High
+CARD-00738,70-79,M,Metro Heart Institute (Urban Tertiary),117,202,0.018,T-Wave Inversion,High
+CARD-00739,70-79,M,Metro Heart Institute (Urban Tertiary),111,249,0.124,Left Bundle Branch Block,Moderate
+CARD-00740,60-69,M,Metro Heart Institute (Urban Tertiary),168,287,0.01,ST Elevation,Low
+CARD-00741,70-79,M,Metro Heart Institute (Urban Tertiary),149,171,0.01,T-Wave Inversion,Moderate
+CARD-00742,70-79,M,Metro Heart Institute (Urban Tertiary),133,176,0.065,ST Elevation,Low
+CARD-00743,60-69,M,Metro Heart Institute (Urban Tertiary),133,205,0.021,ST Elevation,Moderate
+CARD-00744,60-69,M,Metro Heart Institute (Urban Tertiary),127,283,0.032,Left Bundle Branch Block,Moderate
+CARD-00745,80+,M,Metro Heart Institute (Urban Tertiary),171,179,0.099,ST Elevation,Low
+CARD-00746,60-69,M,Metro Heart Institute (Urban Tertiary),133,204,0.106,Normal Sinus,Moderate
+CARD-00747,60-69,M,Metro Heart Institute (Urban Tertiary),168,263,0.08,Normal Sinus,Moderate
+CARD-00748,80+,M,Metro Heart Institute (Urban Tertiary),145,188,0.389,T-Wave Inversion,Low
+CARD-00749,70-79,M,Metro Heart Institute (Urban Tertiary),121,201,0.026,Left Bundle Branch Block,Moderate
+CARD-00750,80+,F,Metro Heart Institute (Urban Tertiary),107,216,0.056,Normal Sinus,Moderate
+CARD-00751,70-79,F,Metro Heart Institute (Urban Tertiary),162,195,0.089,Left Bundle Branch Block,High
+CARD-00752,70-79,M,Metro Heart Institute (Urban Tertiary),150,129,0.094,ST Elevation,Moderate
+CARD-00753,30-44,M,Metro Heart Institute (Urban Tertiary),138,287,0.071,T-Wave Inversion,High
+CARD-00754,80+,M,Metro Heart Institute (Urban Tertiary),158,214,0.118,Normal Sinus,High
+CARD-00755,80+,M,Metro Heart Institute (Urban Tertiary),117,240,0.019,T-Wave Inversion,High
+CARD-00756,70-79,M,Metro Heart Institute (Urban Tertiary),174,256,0.049,Normal Sinus,Low
+CARD-00757,60-69,M,Metro Heart Institute (Urban Tertiary),117,273,0.314,T-Wave Inversion,High
+CARD-00758,70-79,M,Metro Heart Institute (Urban Tertiary),168,237,0.057,Left Bundle Branch Block,Moderate
+CARD-00759,70-79,M,Metro Heart Institute (Urban Tertiary),136,243,0.09,ST Elevation,Low
+CARD-00760,80+,F,Metro Heart Institute (Urban Tertiary),135,244,0.064,ST Elevation,High
+CARD-00761,60-69,M,Metro Heart Institute (Urban Tertiary),127,240,0.013,Left Bundle Branch Block,High
+CARD-00762,80+,M,Metro Heart Institute (Urban Tertiary),150,200,0.184,Normal Sinus,Moderate
+CARD-00763,60-69,M,Metro Heart Institute (Urban Tertiary),173,276,0.086,Left Bundle Branch Block,Moderate
+CARD-00764,80+,M,Metro Heart Institute (Urban Tertiary),135,206,0.19,T-Wave Inversion,Low
+CARD-00765,70-79,M,Metro Heart Institute (Urban Tertiary),135,193,0.01,ST Elevation,Moderate
+CARD-00766,60-69,M,Metro Heart Institute (Urban Tertiary),141,285,0.057,ST Elevation,High
+CARD-00767,80+,M,Metro Heart Institute (Urban Tertiary),151,296,0.083,Left Bundle Branch Block,High
+CARD-00768,70-79,M,Metro Heart Institute (Urban Tertiary),137,173,0.107,Left Bundle Branch Block,Moderate
+CARD-00769,80+,M,Metro Heart Institute (Urban Tertiary),128,214,0.217,ST Elevation,High
+CARD-00770,60-69,M,Metro Heart Institute (Urban Tertiary),170,261,0.184,ST Elevation,High
+CARD-00771,70-79,M,Metro Heart Institute (Urban Tertiary),121,276,0.016,Left Bundle Branch Block,High
+CARD-00772,70-79,M,Metro Heart Institute (Urban Tertiary),122,151,0.428,ST Elevation,Low
+CARD-00773,80+,M,Metro Heart Institute (Urban Tertiary),115,194,0.135,Left Bundle Branch Block,Low
+CARD-00774,60-69,M,Metro Heart Institute (Urban Tertiary),135,231,0.193,Left Bundle Branch Block,High
+CARD-00775,70-79,M,Metro Heart Institute (Urban Tertiary),143,290,0.168,T-Wave Inversion,Low
+CARD-00776,60-69,F,Metro Heart Institute (Urban Tertiary),148,158,0.01,Left Bundle Branch Block,Moderate
+CARD-00777,60-69,M,Metro Heart Institute (Urban Tertiary),133,257,0.01,Normal Sinus,Low
+CARD-00778,70-79,M,Metro Heart Institute (Urban Tertiary),153,243,0.093,ST Elevation,Moderate
+CARD-00779,60-69,M,Metro Heart Institute (Urban Tertiary),161,189,0.018,Left Bundle Branch Block,High
+CARD-00780,80+,M,Metro Heart Institute (Urban Tertiary),148,200,0.154,Normal Sinus,High
+CARD-00781,80+,M,Metro Heart Institute (Urban Tertiary),122,227,0.01,Normal Sinus,High
+CARD-00782,60-69,M,Metro Heart Institute (Urban Tertiary),132,215,0.07,Left Bundle Branch Block,Low
+CARD-00783,60-69,F,Metro Heart Institute (Urban Tertiary),130,213,0.167,ST Elevation,High
+CARD-00784,70-79,M,Metro Heart Institute (Urban Tertiary),184,258,0.104,T-Wave Inversion,Low
+CARD-00785,70-79,M,Metro Heart Institute (Urban Tertiary),163,142,0.157,Left Bundle Branch Block,High
+CARD-00786,70-79,M,Metro Heart Institute (Urban Tertiary),134,165,0.058,ST Elevation,High
+CARD-00787,70-79,M,Metro Heart Institute (Urban Tertiary),145,252,0.104,ST Elevation,Low
+CARD-00788,60-69,M,Metro Heart Institute (Urban Tertiary),149,218,0.079,ST Elevation,Low
+CARD-00789,60-69,M,Metro Heart Institute (Urban Tertiary),132,270,0.01,ST Elevation,Moderate
+CARD-00790,60-69,M,Metro Heart Institute (Urban Tertiary),173,187,0.135,ST Elevation,Low
+CARD-00791,80+,M,Metro Heart Institute (Urban Tertiary),140,205,0.01,Left Bundle Branch Block,Low
+CARD-00792,60-69,M,Metro Heart Institute (Urban Tertiary),136,120,0.13,Left Bundle Branch Block,High
+CARD-00793,60-69,M,Metro Heart Institute (Urban Tertiary),164,264,0.013,ST Elevation,Low
+CARD-00794,80+,M,Metro Heart Institute (Urban Tertiary),136,289,0.051,Normal Sinus,High
+CARD-00795,60-69,F,Metro Heart Institute (Urban Tertiary),118,202,0.01,Left Bundle Branch Block,Low
+CARD-00796,80+,M,Metro Heart Institute (Urban Tertiary),123,280,0.034,T-Wave Inversion,Moderate
+CARD-00797,60-69,M,Metro Heart Institute (Urban Tertiary),150,217,0.02,ST Elevation,High
+CARD-00798,70-79,M,Metro Heart Institute (Urban Tertiary),169,220,0.046,Left Bundle Branch Block,Low
+CARD-00799,70-79,M,Metro Heart Institute (Urban Tertiary),150,195,0.059,Left Bundle Branch Block,Low
+CARD-00800,60-69,M,Metro Heart Institute (Urban Tertiary),153,163,0.03,ST Elevation,Low
+CARD-00801,70-79,M,Metro Heart Institute (Urban Tertiary),162,210,0.049,ST Elevation,High
+CARD-00802,60-69,M,Metro Heart Institute (Urban Tertiary),120,246,0.019,ST Elevation,High
+CARD-00803,60-69,F,Metro Heart Institute (Urban Tertiary),133,218,0.06,Normal Sinus,Moderate
+CARD-00804,70-79,M,Metro Heart Institute (Urban Tertiary),111,209,0.013,ST Elevation,Moderate
+CARD-00805,70-79,F,Metro Heart Institute (Urban Tertiary),135,209,0.01,Left Bundle Branch Block,Moderate
+CARD-00806,70-79,M,Metro Heart Institute (Urban Tertiary),139,178,0.079,Left Bundle Branch Block,High
+CARD-00807,80+,M,Metro Heart Institute (Urban Tertiary),159,178,0.047,ST Elevation,Low
+CARD-00808,60-69,M,Metro Heart Institute (Urban Tertiary),117,253,0.192,Normal Sinus,Low
+CARD-00809,45-59,F,Metro Heart Institute (Urban Tertiary),126,221,0.491,Left Bundle Branch Block,Moderate
+CARD-00810,30-44,M,Metro Heart Institute (Urban Tertiary),123,162,0.316,Normal Sinus,Moderate
+CARD-00811,70-79,M,Metro Heart Institute (Urban Tertiary),128,235,0.27,T-Wave Inversion,Low
+CARD-00812,70-79,M,Metro Heart Institute (Urban Tertiary),155,179,0.049,Normal Sinus,Low
+CARD-00813,60-69,M,Metro Heart Institute (Urban Tertiary),142,306,0.046,Normal Sinus,High
+CARD-00814,60-69,M,Metro Heart Institute (Urban Tertiary),131,244,0.021,Left Bundle Branch Block,Low
+CARD-00815,60-69,M,Metro Heart Institute (Urban Tertiary),112,185,0.091,Left Bundle Branch Block,High
+CARD-00816,60-69,M,Metro Heart Institute (Urban Tertiary),134,205,0.172,Left Bundle Branch Block,Low
+CARD-00817,60-69,M,Metro Heart Institute (Urban Tertiary),167,163,0.01,Left Bundle Branch Block,High
+CARD-00818,70-79,M,Metro Heart Institute (Urban Tertiary),160,216,0.111,Left Bundle Branch Block,Moderate
+CARD-00819,60-69,M,Metro Heart Institute (Urban Tertiary),117,209,0.01,Normal Sinus,Moderate
+CARD-00820,60-69,M,Metro Heart Institute (Urban Tertiary),145,164,0.028,T-Wave Inversion,Low
+CARD-00821,30-44,M,Metro Heart Institute (Urban Tertiary),144,225,0.057,ST Elevation,High
+CARD-00822,80+,M,Metro Heart Institute (Urban Tertiary),134,190,0.264,Normal Sinus,High
+CARD-00823,80+,M,Metro Heart Institute (Urban Tertiary),138,214,0.044,Left Bundle Branch Block,Low
+CARD-00824,70-79,M,Metro Heart Institute (Urban Tertiary),105,196,0.062,T-Wave Inversion,Low
+CARD-00825,70-79,M,Metro Heart Institute (Urban Tertiary),144,263,0.138,ST Elevation,Moderate
+CARD-00826,80+,M,Metro Heart Institute (Urban Tertiary),155,270,0.077,ST Elevation,Moderate
+CARD-00827,60-69,M,Metro Heart Institute (Urban Tertiary),172,288,0.03,Left Bundle Branch Block,Moderate
+CARD-00828,70-79,M,Metro Heart Institute (Urban Tertiary),154,210,0.04,ST Elevation,High
+CARD-00829,80+,M,Metro Heart Institute (Urban Tertiary),135,241,0.256,Left Bundle Branch Block,Moderate
+CARD-00830,70-79,F,Metro Heart Institute (Urban Tertiary),138,128,0.071,ST Elevation,Moderate
+CARD-00831,70-79,F,Metro Heart Institute (Urban Tertiary),138,235,0.114,ST Elevation,Low
+CARD-00832,30-44,M,Metro Heart Institute (Urban Tertiary),147,272,0.3,T-Wave Inversion,High
+CARD-00833,80+,M,Metro Heart Institute (Urban Tertiary),185,259,0.12,ST Elevation,Low
+CARD-00834,70-79,M,Metro Heart Institute (Urban Tertiary),167,173,0.058,Normal Sinus,High
+CARD-00835,80+,M,Metro Heart Institute (Urban Tertiary),167,147,0.129,Normal Sinus,Moderate
+CARD-00836,60-69,F,Metro Heart Institute (Urban Tertiary),151,292,0.169,ST Elevation,High
+CARD-00837,60-69,M,Metro Heart Institute (Urban Tertiary),170,196,0.031,T-Wave Inversion,High
+CARD-00838,70-79,M,Metro Heart Institute (Urban Tertiary),120,176,0.044,Left Bundle Branch Block,Low
+CARD-00839,80+,M,Metro Heart Institute (Urban Tertiary),121,246,0.052,Normal Sinus,Low
+CARD-00840,80+,M,Metro Heart Institute (Urban Tertiary),120,197,0.045,ST Elevation,High
+CARD-00841,80+,M,Metro Heart Institute (Urban Tertiary),137,219,0.021,Normal Sinus,Moderate
+CARD-00842,70-79,M,Metro Heart Institute (Urban Tertiary),161,206,0.115,ST Elevation,Moderate
+CARD-00843,80+,M,Metro Heart Institute (Urban Tertiary),143,235,0.192,Normal Sinus,Low
+CARD-00844,60-69,M,Metro Heart Institute (Urban Tertiary),125,190,0.144,ST Elevation,Low
+CARD-00845,60-69,M,Metro Heart Institute (Urban Tertiary),128,244,0.141,T-Wave Inversion,Moderate
+CARD-00846,70-79,F,Metro Heart Institute (Urban Tertiary),113,205,0.033,Left Bundle Branch Block,Low
+CARD-00847,70-79,M,Metro Heart Institute (Urban Tertiary),115,194,0.232,T-Wave Inversion,Low
+CARD-00848,70-79,M,Metro Heart Institute (Urban Tertiary),134,223,0.199,Normal Sinus,High
+CARD-00849,70-79,M,Metro Heart Institute (Urban Tertiary),168,236,0.054,T-Wave Inversion,Low
+CARD-00850,70-79,M,Metro Heart Institute (Urban Tertiary),143,222,0.067,Normal Sinus,Moderate
+CARD-00851,70-79,M,Metro Heart Institute (Urban Tertiary),131,247,0.01,Left Bundle Branch Block,Low
+CARD-00852,30-44,M,Metro Heart Institute (Urban Tertiary),168,267,0.032,Left Bundle Branch Block,Moderate
+CARD-00853,80+,M,Metro Heart Institute (Urban Tertiary),137,237,0.05,Normal Sinus,Moderate
+CARD-00854,80+,M,Metro Heart Institute (Urban Tertiary),172,220,0.09,Left Bundle Branch Block,Low
+CARD-00855,80+,M,Metro Heart Institute (Urban Tertiary),133,171,0.015,Left Bundle Branch Block,Low
+CARD-00856,80+,M,Metro Heart Institute (Urban Tertiary),127,259,0.277,ST Elevation,High
+CARD-00857,80+,M,Metro Heart Institute (Urban Tertiary),144,261,0.016,Left Bundle Branch Block,Low
+CARD-00858,80+,M,Metro Heart Institute (Urban Tertiary),178,201,0.01,Left Bundle Branch Block,High
+CARD-00859,80+,M,Metro Heart Institute (Urban Tertiary),152,245,0.01,Normal Sinus,High
+CARD-00860,70-79,M,Metro Heart Institute (Urban Tertiary),159,237,0.094,T-Wave Inversion,Low
+CARD-00861,70-79,M,Metro Heart Institute (Urban Tertiary),151,292,0.03,Normal Sinus,High
+CARD-00862,60-69,M,Metro Heart Institute (Urban Tertiary),109,317,0.055,Left Bundle Branch Block,Moderate
+CARD-00863,80+,M,Metro Heart Institute (Urban Tertiary),168,219,0.011,ST Elevation,Moderate
+CARD-00864,70-79,M,Metro Heart Institute (Urban Tertiary),129,241,0.087,Left Bundle Branch Block,Low
+CARD-00865,60-69,M,Metro Heart Institute (Urban Tertiary),170,234,0.11,Normal Sinus,Low
+CARD-00866,80+,M,Metro Heart Institute (Urban Tertiary),103,214,0.043,Normal Sinus,Moderate
+CARD-00867,70-79,M,Metro Heart Institute (Urban Tertiary),146,254,0.031,Normal Sinus,High
+CARD-00868,80+,M,Metro Heart Institute (Urban Tertiary),142,262,0.317,Normal Sinus,Moderate
+CARD-00869,80+,M,Metro Heart Institute (Urban Tertiary),152,205,0.028,Left Bundle Branch Block,Low
+CARD-00870,80+,M,Metro Heart Institute (Urban Tertiary),148,264,0.014,T-Wave Inversion,Moderate
+CARD-00871,30-44,M,Metro Heart Institute (Urban Tertiary),139,251,0.15,Normal Sinus,Low
+CARD-00872,80+,M,Metro Heart Institute (Urban Tertiary),140,191,0.01,ST Elevation,Moderate
+CARD-00873,80+,M,Metro Heart Institute (Urban Tertiary),157,216,0.195,T-Wave Inversion,Moderate
+CARD-00874,60-69,M,Metro Heart Institute (Urban Tertiary),111,249,0.057,Left Bundle Branch Block,Low
+CARD-00875,60-69,M,Metro Heart Institute (Urban Tertiary),147,265,0.048,T-Wave Inversion,Low
+CARD-00876,70-79,M,Metro Heart Institute (Urban Tertiary),141,211,0.16,Normal Sinus,High
+CARD-00877,80+,M,Metro Heart Institute (Urban Tertiary),164,167,0.056,T-Wave Inversion,High
+CARD-00878,60-69,M,Metro Heart Institute (Urban Tertiary),160,210,0.06,T-Wave Inversion,Low
+CARD-00879,60-69,M,Metro Heart Institute (Urban Tertiary),149,231,0.196,Left Bundle Branch Block,Moderate
+CARD-00880,70-79,M,Metro Heart Institute (Urban Tertiary),152,180,0.01,Normal Sinus,Low
+CARD-00881,60-69,M,Metro Heart Institute (Urban Tertiary),163,225,0.107,Normal Sinus,Moderate
+CARD-00882,30-44,M,Metro Heart Institute (Urban Tertiary),139,225,0.112,ST Elevation,High
+CARD-00883,70-79,M,Metro Heart Institute (Urban Tertiary),135,164,0.039,ST Elevation,Moderate
+CARD-00884,60-69,M,Metro Heart Institute (Urban Tertiary),144,155,0.016,T-Wave Inversion,Moderate
+CARD-00885,70-79,M,Metro Heart Institute (Urban Tertiary),140,237,0.063,Left Bundle Branch Block,Moderate
+CARD-00886,80+,M,Metro Heart Institute (Urban Tertiary),127,188,0.052,ST Elevation,Moderate
+CARD-00887,70-79,M,Metro Heart Institute (Urban Tertiary),142,223,0.078,ST Elevation,Low
+CARD-00888,60-69,M,Metro Heart Institute (Urban Tertiary),134,204,0.102,Left Bundle Branch Block,High
+CARD-00889,60-69,M,Metro Heart Institute (Urban Tertiary),128,196,0.248,ST Elevation,High
+CARD-00890,70-79,M,Metro Heart Institute (Urban Tertiary),149,165,0.048,Left Bundle Branch Block,High
+CARD-00891,45-59,M,Metro Heart Institute (Urban Tertiary),125,252,0.136,T-Wave Inversion,Moderate
+CARD-00892,70-79,M,Metro Heart Institute (Urban Tertiary),134,279,0.047,Left Bundle Branch Block,High
+CARD-00893,80+,M,Metro Heart Institute (Urban Tertiary),159,234,0.019,ST Elevation,Moderate
+CARD-00894,70-79,M,Metro Heart Institute (Urban Tertiary),153,263,0.218,Normal Sinus,Moderate
+CARD-00895,45-59,M,Metro Heart Institute (Urban Tertiary),174,250,0.037,ST Elevation,Moderate
+CARD-00896,60-69,F,Metro Heart Institute (Urban Tertiary),146,223,0.029,ST Elevation,Moderate
+CARD-00897,70-79,F,Metro Heart Institute (Urban Tertiary),140,226,0.03,Left Bundle Branch Block,Moderate
+CARD-00898,80+,M,Metro Heart Institute (Urban Tertiary),148,218,0.01,ST Elevation,High
+CARD-00899,80+,F,Metro Heart Institute (Urban Tertiary),153,224,0.042,T-Wave Inversion,Low
+CARD-00900,80+,M,Metro Heart Institute (Urban Tertiary),174,212,0.01,T-Wave Inversion,Low
+CARD-00901,60-69,M,Metro Heart Institute (Urban Tertiary),135,199,0.263,Normal Sinus,High
+CARD-00902,60-69,M,Metro Heart Institute (Urban Tertiary),166,234,0.133,ST Elevation,High
+CARD-00903,60-69,M,Metro Heart Institute (Urban Tertiary),153,220,0.048,Left Bundle Branch Block,Moderate
+CARD-00904,70-79,M,Metro Heart Institute (Urban Tertiary),148,201,0.19,Left Bundle Branch Block,High
+CARD-00905,60-69,M,Metro Heart Institute (Urban Tertiary),145,240,0.034,T-Wave Inversion,Low
+CARD-00906,70-79,F,Metro Heart Institute (Urban Tertiary),154,183,0.099,Normal Sinus,Low
+CARD-00907,45-59,M,Metro Heart Institute (Urban Tertiary),132,177,0.083,Left Bundle Branch Block,High
+CARD-00908,80+,M,Metro Heart Institute (Urban Tertiary),124,191,0.034,Left Bundle Branch Block,Low
+CARD-00909,45-59,M,Metro Heart Institute (Urban Tertiary),131,210,0.015,Normal Sinus,Moderate
+CARD-00910,60-69,M,Metro Heart Institute (Urban Tertiary),156,250,0.049,ST Elevation,Low
+CARD-00911,60-69,M,Metro Heart Institute (Urban Tertiary),151,220,0.289,Normal Sinus,Low
+CARD-00912,70-79,M,Metro Heart Institute (Urban Tertiary),127,267,0.035,ST Elevation,Low
+CARD-00913,60-69,F,Metro Heart Institute (Urban Tertiary),129,219,0.01,Normal Sinus,High
+CARD-00914,70-79,M,Metro Heart Institute (Urban Tertiary),121,224,0.01,T-Wave Inversion,Moderate
+CARD-00915,80+,M,Metro Heart Institute (Urban Tertiary),124,161,0.169,T-Wave Inversion,High
+CARD-00916,60-69,M,Metro Heart Institute (Urban Tertiary),135,214,0.038,T-Wave Inversion,Low
+CARD-00917,45-59,M,Metro Heart Institute (Urban Tertiary),153,215,0.045,ST Elevation,High
+CARD-00918,30-44,M,Metro Heart Institute (Urban Tertiary),138,188,0.01,T-Wave Inversion,Moderate
+CARD-00919,70-79,M,Metro Heart Institute (Urban Tertiary),119,238,0.195,ST Elevation,Low
+CARD-00920,60-69,M,Metro Heart Institute (Urban Tertiary),158,205,0.062,ST Elevation,Moderate
+CARD-00921,70-79,M,Metro Heart Institute (Urban Tertiary),121,192,0.159,Left Bundle Branch Block,High
+CARD-00922,70-79,M,Metro Heart Institute (Urban Tertiary),163,281,0.034,ST Elevation,Low
+CARD-00923,80+,M,Metro Heart Institute (Urban Tertiary),175,206,0.01,Left Bundle Branch Block,Moderate
+CARD-00924,80+,M,Metro Heart Institute (Urban Tertiary),125,233,0.064,Left Bundle Branch Block,Low
+CARD-00925,80+,M,Metro Heart Institute (Urban Tertiary),121,235,0.185,Left Bundle Branch Block,Moderate
+CARD-00926,70-79,M,Metro Heart Institute (Urban Tertiary),158,198,0.097,Normal Sinus,Moderate
+CARD-00927,70-79,M,Metro Heart Institute (Urban Tertiary),133,181,0.01,ST Elevation,Moderate
+CARD-00928,80+,M,Metro Heart Institute (Urban Tertiary),143,206,0.01,Left Bundle Branch Block,Low
+CARD-00929,70-79,M,Metro Heart Institute (Urban Tertiary),129,270,0.196,T-Wave Inversion,Moderate
+CARD-00930,60-69,M,Metro Heart Institute (Urban Tertiary),143,262,0.023,Left Bundle Branch Block,High
+CARD-00931,30-44,M,Metro Heart Institute (Urban Tertiary),134,239,0.024,Normal Sinus,Moderate
+CARD-00932,80+,M,Metro Heart Institute (Urban Tertiary),132,241,0.023,T-Wave Inversion,Moderate
+CARD-00933,80+,M,Metro Heart Institute (Urban Tertiary),150,239,0.082,Left Bundle Branch Block,Moderate
+CARD-00934,60-69,M,Metro Heart Institute (Urban Tertiary),115,235,0.236,T-Wave Inversion,Moderate
+CARD-00935,60-69,F,Metro Heart Institute (Urban Tertiary),131,300,0.117,ST Elevation,Low
+CARD-00936,80+,M,Metro Heart Institute (Urban Tertiary),128,261,0.024,ST Elevation,Low
+CARD-00937,60-69,F,Metro Heart Institute (Urban Tertiary),133,265,0.01,Normal Sinus,High
+CARD-00938,80+,F,Metro Heart Institute (Urban Tertiary),113,238,0.149,Normal Sinus,Moderate
+CARD-00939,45-59,M,Metro Heart Institute (Urban Tertiary),169,194,0.13,ST Elevation,Moderate
+CARD-00940,60-69,M,Metro Heart Institute (Urban Tertiary),173,185,0.048,ST Elevation,Moderate
+CARD-00941,60-69,M,Metro Heart Institute (Urban Tertiary),148,185,0.066,Normal Sinus,High
+CARD-00942,80+,M,Metro Heart Institute (Urban Tertiary),137,208,0.081,ST Elevation,Moderate
+CARD-00943,30-44,M,Metro Heart Institute (Urban Tertiary),143,224,0.111,ST Elevation,Low
+CARD-00944,80+,M,Metro Heart Institute (Urban Tertiary),132,213,0.01,Normal Sinus,Low
+CARD-00945,60-69,M,Metro Heart Institute (Urban Tertiary),134,230,0.202,Normal Sinus,Moderate
+CARD-00946,60-69,M,Metro Heart Institute (Urban Tertiary),128,207,0.13,ST Elevation,High
+CARD-00947,60-69,F,Metro Heart Institute (Urban Tertiary),171,218,0.089,T-Wave Inversion,Low
+CARD-00948,60-69,M,Metro Heart Institute (Urban Tertiary),133,217,0.044,Normal Sinus,Moderate
+CARD-00949,60-69,M,Metro Heart Institute (Urban Tertiary),138,182,0.167,ST Elevation,Low
+CARD-00950,80+,M,Metro Heart Institute (Urban Tertiary),95,175,0.08,T-Wave Inversion,Moderate
+CARD-00951,60-69,M,Metro Heart Institute (Urban Tertiary),156,268,0.055,ST Elevation,Low
+CARD-00952,60-69,M,Metro Heart Institute (Urban Tertiary),154,200,0.137,Left Bundle Branch Block,Low
+CARD-00953,70-79,M,Metro Heart Institute (Urban Tertiary),162,220,0.243,Left Bundle Branch Block,High
+CARD-00954,80+,M,Metro Heart Institute (Urban Tertiary),135,292,0.01,Left Bundle Branch Block,High
+CARD-00955,80+,F,Metro Heart Institute (Urban Tertiary),166,282,0.054,Left Bundle Branch Block,Moderate
+CARD-00956,80+,M,Metro Heart Institute (Urban Tertiary),133,178,0.043,Left Bundle Branch Block,Low
+CARD-00957,80+,M,Metro Heart Institute (Urban Tertiary),154,210,0.053,T-Wave Inversion,Moderate
+CARD-00958,45-59,M,Metro Heart Institute (Urban Tertiary),152,147,0.014,Left Bundle Branch Block,Moderate
+CARD-00959,60-69,M,Metro Heart Institute (Urban Tertiary),135,238,0.075,Normal Sinus,Low
+CARD-00960,60-69,M,Metro Heart Institute (Urban Tertiary),166,214,0.507,Left Bundle Branch Block,High
+CARD-00961,80+,M,Metro Heart Institute (Urban Tertiary),143,225,0.366,T-Wave Inversion,Moderate
+CARD-00962,60-69,M,Metro Heart Institute (Urban Tertiary),144,204,0.117,Left Bundle Branch Block,Moderate
+CARD-00963,70-79,M,Metro Heart Institute (Urban Tertiary),154,196,0.063,T-Wave Inversion,Low
+CARD-00964,60-69,M,Metro Heart Institute (Urban Tertiary),133,264,0.01,ST Elevation,Low
+CARD-00965,45-59,F,Metro Heart Institute (Urban Tertiary),143,201,0.069,T-Wave Inversion,Low
+CARD-00966,45-59,M,Metro Heart Institute (Urban Tertiary),166,242,0.035,Normal Sinus,High
+CARD-00967,80+,M,Metro Heart Institute (Urban Tertiary),152,165,0.094,Left Bundle Branch Block,Low
+CARD-00968,70-79,F,Metro Heart Institute (Urban Tertiary),138,190,0.181,Normal Sinus,Moderate
+CARD-00969,80+,M,Metro Heart Institute (Urban Tertiary),108,166,0.087,ST Elevation,Low
+CARD-00970,80+,F,Metro Heart Institute (Urban Tertiary),140,187,0.013,T-Wave Inversion,Low
+CARD-00971,80+,M,Metro Heart Institute (Urban Tertiary),134,259,0.112,T-Wave Inversion,Low
+CARD-00972,80+,M,Metro Heart Institute (Urban Tertiary),154,225,0.023,Left Bundle Branch Block,Moderate
+CARD-00973,60-69,M,Metro Heart Institute (Urban Tertiary),140,171,0.044,Normal Sinus,Moderate
+CARD-00974,80+,M,Metro Heart Institute (Urban Tertiary),128,232,0.022,Normal Sinus,High
+CARD-00975,80+,M,Metro Heart Institute (Urban Tertiary),142,239,0.081,Normal Sinus,Low
+CARD-00976,80+,F,Metro Heart Institute (Urban Tertiary),128,218,0.021,Left Bundle Branch Block,High
+CARD-00977,60-69,M,Metro Heart Institute (Urban Tertiary),169,161,0.17,ST Elevation,Low
+CARD-00978,60-69,M,Metro Heart Institute (Urban Tertiary),192,207,0.175,Normal Sinus,Low
+CARD-00979,30-44,M,Metro Heart Institute (Urban Tertiary),131,120,0.088,Left Bundle Branch Block,High
+CARD-00980,60-69,M,Metro Heart Institute (Urban Tertiary),156,183,0.05,Left Bundle Branch Block,High
+CARD-00981,30-44,M,Metro Heart Institute (Urban Tertiary),158,151,0.06,Normal Sinus,Low
+CARD-00982,80+,M,Metro Heart Institute (Urban Tertiary),137,189,0.057,Left Bundle Branch Block,Low
+CARD-00983,30-44,M,Metro Heart Institute (Urban Tertiary),119,226,0.01,Left Bundle Branch Block,Low
+CARD-00984,70-79,M,Metro Heart Institute (Urban Tertiary),151,225,0.021,T-Wave Inversion,Moderate
+CARD-00985,80+,F,Metro Heart Institute (Urban Tertiary),115,236,0.022,T-Wave Inversion,High
+CARD-00986,80+,M,Metro Heart Institute (Urban Tertiary),139,257,0.02,T-Wave Inversion,High
+CARD-00987,60-69,M,Metro Heart Institute (Urban Tertiary),166,272,0.014,Left Bundle Branch Block,Moderate
+CARD-00988,45-59,M,Metro Heart Institute (Urban Tertiary),124,134,0.01,Left Bundle Branch Block,High
+CARD-00989,80+,F,Metro Heart Institute (Urban Tertiary),144,189,0.015,T-Wave Inversion,Moderate
+CARD-00990,60-69,M,Metro Heart Institute (Urban Tertiary),126,201,0.01,ST Elevation,Low
+CARD-00991,60-69,M,Metro Heart Institute (Urban Tertiary),121,213,0.179,T-Wave Inversion,Moderate
+CARD-00992,70-79,M,Metro Heart Institute (Urban Tertiary),145,265,0.01,T-Wave Inversion,Low
+CARD-00993,80+,M,Metro Heart Institute (Urban Tertiary),142,129,0.187,Normal Sinus,Moderate
+CARD-00994,70-79,F,Metro Heart Institute (Urban Tertiary),155,159,0.01,Left Bundle Branch Block,Low
+CARD-00995,45-59,M,Metro Heart Institute (Urban Tertiary),148,273,0.216,T-Wave Inversion,Low
+CARD-00996,70-79,M,Metro Heart Institute (Urban Tertiary),130,216,0.01,Left Bundle Branch Block,High
+CARD-00997,60-69,M,Metro Heart Institute (Urban Tertiary),139,257,0.08,T-Wave Inversion,Low
+CARD-00998,60-69,M,Metro Heart Institute (Urban Tertiary),144,234,0.01,T-Wave Inversion,High
+CARD-00999,60-69,M,Metro Heart Institute (Urban Tertiary),157,223,0.215,Normal Sinus,High
+CARD-01000,70-79,M,Metro Heart Institute (Urban Tertiary),145,232,0.034,Normal Sinus,High
+CARD-01001,30-44,M,Metro Heart Institute (Urban Tertiary),130,264,0.03,Left Bundle Branch Block,Low
+CARD-01002,70-79,M,Metro Heart Institute (Urban Tertiary),123,224,0.021,T-Wave Inversion,High
+CARD-01003,70-79,M,Metro Heart Institute (Urban Tertiary),131,254,0.044,T-Wave Inversion,Low
+CARD-01004,60-69,M,Metro Heart Institute (Urban Tertiary),144,120,0.019,Normal Sinus,Low
+CARD-01005,70-79,M,Metro Heart Institute (Urban Tertiary),148,235,0.04,Normal Sinus,Moderate
+CARD-01006,80+,M,Metro Heart Institute (Urban Tertiary),138,211,0.381,Normal Sinus,High
+CARD-01007,80+,M,Metro Heart Institute (Urban Tertiary),138,170,0.125,T-Wave Inversion,Low
+CARD-01008,60-69,M,Metro Heart Institute (Urban Tertiary),137,226,0.042,Left Bundle Branch Block,High
+CARD-01009,70-79,M,Metro Heart Institute (Urban Tertiary),109,253,0.17,T-Wave Inversion,High
+CARD-01010,70-79,M,Metro Heart Institute (Urban Tertiary),132,215,0.056,T-Wave Inversion,High
+CARD-01011,70-79,M,Metro Heart Institute (Urban Tertiary),128,148,0.033,Left Bundle Branch Block,Low
+CARD-01012,80+,M,Metro Heart Institute (Urban Tertiary),128,188,0.016,T-Wave Inversion,Low
+CARD-01013,60-69,M,Metro Heart Institute (Urban Tertiary),120,229,0.072,Normal Sinus,Low
+CARD-01014,60-69,M,Metro Heart Institute (Urban Tertiary),159,212,0.041,Normal Sinus,Moderate
+CARD-01015,70-79,M,Metro Heart Institute (Urban Tertiary),138,234,0.032,T-Wave Inversion,High
+CARD-01016,70-79,M,Metro Heart Institute (Urban Tertiary),94,232,0.06,Left Bundle Branch Block,Moderate
+CARD-01017,80+,M,Metro Heart Institute (Urban Tertiary),150,198,0.022,T-Wave Inversion,High
+CARD-01018,60-69,M,Metro Heart Institute (Urban Tertiary),133,233,0.084,T-Wave Inversion,Low
+CARD-01019,60-69,M,Metro Heart Institute (Urban Tertiary),172,205,0.145,Normal Sinus,Moderate
+CARD-01020,70-79,M,Metro Heart Institute (Urban Tertiary),115,276,0.01,Left Bundle Branch Block,High
+CARD-01021,70-79,M,Metro Heart Institute (Urban Tertiary),150,336,0.039,Left Bundle Branch Block,High
+CARD-01022,30-44,M,Metro Heart Institute (Urban Tertiary),118,210,0.109,Normal Sinus,Low
+CARD-01023,70-79,F,Metro Heart Institute (Urban Tertiary),134,202,0.141,T-Wave Inversion,Low
+CARD-01024,80+,M,Metro Heart Institute (Urban Tertiary),116,278,0.179,Left Bundle Branch Block,Moderate
+CARD-01025,70-79,F,Metro Heart Institute (Urban Tertiary),137,246,0.099,Normal Sinus,Low
+CARD-01026,80+,M,Metro Heart Institute (Urban Tertiary),146,244,0.082,T-Wave Inversion,Moderate
+CARD-01027,80+,M,Metro Heart Institute (Urban Tertiary),154,246,0.198,ST Elevation,Low
+CARD-01028,80+,M,Metro Heart Institute (Urban Tertiary),138,276,0.033,T-Wave Inversion,High
+CARD-01029,80+,M,Metro Heart Institute (Urban Tertiary),149,233,0.265,ST Elevation,Moderate
+CARD-01030,60-69,M,Metro Heart Institute (Urban Tertiary),127,204,0.115,Left Bundle Branch Block,High
+CARD-01031,70-79,M,Metro Heart Institute (Urban Tertiary),115,193,0.205,Normal Sinus,Moderate
+CARD-01032,80+,M,Metro Heart Institute (Urban Tertiary),164,239,0.046,Normal Sinus,Moderate
+CARD-01033,70-79,M,Metro Heart Institute (Urban Tertiary),153,196,0.209,ST Elevation,Moderate
+CARD-01034,70-79,M,Metro Heart Institute (Urban Tertiary),141,210,0.072,T-Wave Inversion,High
+CARD-01035,80+,M,Metro Heart Institute (Urban Tertiary),141,269,0.041,T-Wave Inversion,Moderate
+CARD-01036,60-69,M,Metro Heart Institute (Urban Tertiary),161,253,0.01,ST Elevation,Moderate
+CARD-01037,60-69,M,Metro Heart Institute (Urban Tertiary),109,260,0.101,Normal Sinus,Moderate
+CARD-01038,70-79,M,Metro Heart Institute (Urban Tertiary),154,181,0.014,Normal Sinus,High
+CARD-01039,80+,M,Metro Heart Institute (Urban Tertiary),177,181,0.109,T-Wave Inversion,High
+CARD-01040,80+,M,Metro Heart Institute (Urban Tertiary),144,202,0.161,ST Elevation,High
+CARD-01041,60-69,M,Metro Heart Institute (Urban Tertiary),118,217,0.059,ST Elevation,Moderate
+CARD-01042,80+,M,Metro Heart Institute (Urban Tertiary),134,253,0.042,ST Elevation,Low
+CARD-01043,80+,M,Metro Heart Institute (Urban Tertiary),115,250,0.031,ST Elevation,Moderate
+CARD-01044,80+,M,Metro Heart Institute (Urban Tertiary),132,246,0.08,T-Wave Inversion,Low
+CARD-01045,70-79,M,Metro Heart Institute (Urban Tertiary),121,288,0.111,ST Elevation,Moderate
+CARD-01046,60-69,M,Metro Heart Institute (Urban Tertiary),140,202,0.031,T-Wave Inversion,Moderate
+CARD-01047,80+,F,Metro Heart Institute (Urban Tertiary),132,159,0.024,Normal Sinus,Low
+CARD-01048,60-69,F,Metro Heart Institute (Urban Tertiary),165,249,0.085,ST Elevation,Low
+CARD-01049,70-79,M,Metro Heart Institute (Urban Tertiary),166,246,0.01,ST Elevation,Low
+CARD-01050,80+,M,Metro Heart Institute (Urban Tertiary),139,230,0.08,Left Bundle Branch Block,High
+CARD-01051,70-79,M,Metro Heart Institute (Urban Tertiary),142,229,0.068,Normal Sinus,Moderate
+CARD-01052,70-79,M,Metro Heart Institute (Urban Tertiary),138,206,0.141,ST Elevation,High
+CARD-01053,80+,F,Metro Heart Institute (Urban Tertiary),108,203,0.1,Normal Sinus,Low
+CARD-01054,80+,M,Metro Heart Institute (Urban Tertiary),159,216,0.156,ST Elevation,Moderate
+CARD-01055,70-79,F,Metro Heart Institute (Urban Tertiary),153,202,0.013,Normal Sinus,Moderate
+CARD-01056,70-79,M,Metro Heart Institute (Urban Tertiary),135,250,0.374,Normal Sinus,High
+CARD-01057,60-69,M,Metro Heart Institute (Urban Tertiary),127,235,0.068,ST Elevation,High
+CARD-01058,80+,M,Metro Heart Institute (Urban Tertiary),102,270,0.095,Normal Sinus,High
+CARD-01059,70-79,M,Metro Heart Institute (Urban Tertiary),108,120,0.024,Left Bundle Branch Block,Moderate
+CARD-01060,60-69,M,Metro Heart Institute (Urban Tertiary),141,215,0.01,Normal Sinus,Moderate
+CARD-01061,60-69,M,Metro Heart Institute (Urban Tertiary),132,175,0.019,T-Wave Inversion,High
+CARD-01062,60-69,M,Metro Heart Institute (Urban Tertiary),142,226,0.068,T-Wave Inversion,Moderate
+CARD-01063,80+,M,Metro Heart Institute (Urban Tertiary),158,194,0.095,Normal Sinus,High
+CARD-01064,80+,M,Metro Heart Institute (Urban Tertiary),132,258,0.016,T-Wave Inversion,Low
+CARD-01065,80+,M,Metro Heart Institute (Urban Tertiary),129,253,0.024,T-Wave Inversion,Low
+CARD-01066,70-79,M,Metro Heart Institute (Urban Tertiary),145,264,0.012,Normal Sinus,Low
+CARD-01067,60-69,M,Metro Heart Institute (Urban Tertiary),131,219,0.308,T-Wave Inversion,Moderate
+CARD-01068,70-79,F,Metro Heart Institute (Urban Tertiary),200,169,0.01,Normal Sinus,High
+CARD-01069,80+,M,Metro Heart Institute (Urban Tertiary),130,202,0.233,T-Wave Inversion,Moderate
+CARD-01070,45-59,M,Metro Heart Institute (Urban Tertiary),136,238,0.088,ST Elevation,High
+CARD-01071,80+,M,Metro Heart Institute (Urban Tertiary),108,189,0.01,Normal Sinus,Moderate
+CARD-01072,45-59,M,Metro Heart Institute (Urban Tertiary),146,237,0.074,T-Wave Inversion,Low
+CARD-01073,60-69,M,Metro Heart Institute (Urban Tertiary),127,227,0.01,ST Elevation,Low
+CARD-01074,80+,M,Metro Heart Institute (Urban Tertiary),121,246,0.015,Normal Sinus,High
+CARD-01075,80+,M,Metro Heart Institute (Urban Tertiary),159,194,0.02,T-Wave Inversion,High
+CARD-01076,70-79,M,Metro Heart Institute (Urban Tertiary),133,242,0.207,Normal Sinus,Moderate
+CARD-01077,80+,F,Metro Heart Institute (Urban Tertiary),137,125,0.018,T-Wave Inversion,Moderate
+CARD-01078,60-69,M,Metro Heart Institute (Urban Tertiary),143,202,0.163,Normal Sinus,Low
+CARD-01079,70-79,F,Metro Heart Institute (Urban Tertiary),121,196,0.021,Left Bundle Branch Block,High
+CARD-01080,80+,M,Metro Heart Institute (Urban Tertiary),131,257,0.156,ST Elevation,Low
+CARD-01081,80+,M,Metro Heart Institute (Urban Tertiary),129,190,0.039,Normal Sinus,High
+CARD-01082,80+,M,Metro Heart Institute (Urban Tertiary),165,260,0.059,ST Elevation,Low
+CARD-01083,80+,M,Metro Heart Institute (Urban Tertiary),116,168,0.034,ST Elevation,Moderate
+CARD-01084,70-79,M,Metro Heart Institute (Urban Tertiary),151,139,0.171,ST Elevation,Moderate
+CARD-01085,60-69,M,Metro Heart Institute (Urban Tertiary),171,209,0.015,Left Bundle Branch Block,Low
+CARD-01086,60-69,M,Metro Heart Institute (Urban Tertiary),153,176,0.075,Left Bundle Branch Block,High
+CARD-01087,70-79,M,Metro Heart Institute (Urban Tertiary),139,181,0.11,ST Elevation,High
+CARD-01088,70-79,M,Metro Heart Institute (Urban Tertiary),169,180,0.05,T-Wave Inversion,High
+CARD-01089,60-69,M,Metro Heart Institute (Urban Tertiary),134,217,0.057,Left Bundle Branch Block,High
+CARD-01090,60-69,M,Metro Heart Institute (Urban Tertiary),131,239,0.043,ST Elevation,High
+CARD-01091,30-44,M,Metro Heart Institute (Urban Tertiary),149,124,0.015,ST Elevation,High
+CARD-01092,30-44,M,Metro Heart Institute (Urban Tertiary),157,241,0.083,Normal Sinus,High
+CARD-01093,45-59,M,Metro Heart Institute (Urban Tertiary),120,191,0.038,Normal Sinus,High
+CARD-01094,60-69,M,Metro Heart Institute (Urban Tertiary),165,225,0.125,Normal Sinus,Moderate
+CARD-01095,60-69,M,Metro Heart Institute (Urban Tertiary),141,229,0.022,ST Elevation,High
+CARD-01096,70-79,M,Metro Heart Institute (Urban Tertiary),151,226,0.046,T-Wave Inversion,Moderate
+CARD-01097,70-79,M,Metro Heart Institute (Urban Tertiary),107,223,0.01,Left Bundle Branch Block,High
+CARD-01098,60-69,M,Metro Heart Institute (Urban Tertiary),131,236,0.012,Left Bundle Branch Block,Moderate
+CARD-01099,80+,M,Metro Heart Institute (Urban Tertiary),141,239,0.07,ST Elevation,Moderate
+CARD-01100,60-69,M,Metro Heart Institute (Urban Tertiary),146,215,0.03,T-Wave Inversion,Low
+CARD-01101,60-69,M,Metro Heart Institute (Urban Tertiary),132,208,0.079,Left Bundle Branch Block,High
+CARD-01102,70-79,M,Metro Heart Institute (Urban Tertiary),140,175,0.01,ST Elevation,Moderate
+CARD-01103,60-69,M,Metro Heart Institute (Urban Tertiary),122,215,0.023,Left Bundle Branch Block,High
+CARD-01104,70-79,M,Metro Heart Institute (Urban Tertiary),146,210,0.039,ST Elevation,Moderate
+CARD-01105,70-79,M,Metro Heart Institute (Urban Tertiary),137,175,0.274,Left Bundle Branch Block,Moderate
+CARD-01106,60-69,M,Metro Heart Institute (Urban Tertiary),138,240,0.154,Normal Sinus,Low
+CARD-01107,80+,M,Metro Heart Institute (Urban Tertiary),135,200,0.403,ST Elevation,Low
+CARD-01108,70-79,M,Metro Heart Institute (Urban Tertiary),139,202,0.251,Normal Sinus,Moderate
+CARD-01109,70-79,M,Metro Heart Institute (Urban Tertiary),120,196,0.115,Left Bundle Branch Block,Low
+CARD-01110,30-44,M,Metro Heart Institute (Urban Tertiary),153,183,0.015,ST Elevation,Moderate
+CARD-01111,80+,M,Metro Heart Institute (Urban Tertiary),126,239,0.05,ST Elevation,High
+CARD-01112,60-69,M,Metro Heart Institute (Urban Tertiary),139,165,0.085,Normal Sinus,Moderate
+CARD-01113,70-79,M,Metro Heart Institute (Urban Tertiary),157,170,0.088,T-Wave Inversion,Low
+CARD-01114,80+,M,Metro Heart Institute (Urban Tertiary),144,232,0.077,T-Wave Inversion,High
+CARD-01115,70-79,M,Metro Heart Institute (Urban Tertiary),125,180,0.021,ST Elevation,High
+CARD-01116,80+,M,Metro Heart Institute (Urban Tertiary),130,120,0.077,T-Wave Inversion,Low
+CARD-01117,60-69,M,Metro Heart Institute (Urban Tertiary),123,235,0.011,T-Wave Inversion,Low
+CARD-01118,60-69,M,Metro Heart Institute (Urban Tertiary),142,255,0.067,T-Wave Inversion,Moderate
+CARD-01119,30-44,M,Metro Heart Institute (Urban Tertiary),170,177,0.123,Normal Sinus,Low
+CARD-01120,70-79,M,Metro Heart Institute (Urban Tertiary),154,210,0.249,Normal Sinus,Low
+CARD-01121,80+,M,Metro Heart Institute (Urban Tertiary),134,296,0.021,Normal Sinus,Low
+CARD-01122,45-59,M,Metro Heart Institute (Urban Tertiary),147,238,0.089,ST Elevation,Low
+CARD-01123,60-69,M,Metro Heart Institute (Urban Tertiary),120,168,0.053,Normal Sinus,Moderate
+CARD-01124,60-69,M,Metro Heart Institute (Urban Tertiary),146,209,0.01,T-Wave Inversion,High
+CARD-01125,60-69,M,Metro Heart Institute (Urban Tertiary),99,210,0.052,Normal Sinus,Moderate
+CARD-01126,60-69,F,Metro Heart Institute (Urban Tertiary),158,255,0.026,T-Wave Inversion,High
+CARD-01127,60-69,M,Metro Heart Institute (Urban Tertiary),149,161,0.01,Normal Sinus,Moderate
+CARD-01128,80+,M,Metro Heart Institute (Urban Tertiary),153,265,0.033,Normal Sinus,Moderate
+CARD-01129,70-79,M,Metro Heart Institute (Urban Tertiary),111,203,0.08,T-Wave Inversion,Low
+CARD-01130,80+,M,Metro Heart Institute (Urban Tertiary),145,218,0.097,T-Wave Inversion,Low
+CARD-01131,70-79,M,Metro Heart Institute (Urban Tertiary),160,176,0.068,Left Bundle Branch Block,High
+CARD-01132,60-69,M,Metro Heart Institute (Urban Tertiary),123,204,0.087,Normal Sinus,High
+CARD-01133,60-69,M,Metro Heart Institute (Urban Tertiary),141,211,0.025,ST Elevation,High
+CARD-01134,60-69,M,Metro Heart Institute (Urban Tertiary),157,215,0.037,ST Elevation,Low
+CARD-01135,70-79,M,Metro Heart Institute (Urban Tertiary),138,217,0.082,ST Elevation,High
+CARD-01136,80+,M,Metro Heart Institute (Urban Tertiary),141,245,0.047,ST Elevation,Moderate
+CARD-01137,70-79,M,Metro Heart Institute (Urban Tertiary),151,187,0.011,Left Bundle Branch Block,Low
+CARD-01138,60-69,M,Metro Heart Institute (Urban Tertiary),131,250,0.01,Left Bundle Branch Block,Moderate
+CARD-01139,80+,M,Metro Heart Institute (Urban Tertiary),169,174,0.189,ST Elevation,High
+CARD-01140,60-69,M,Metro Heart Institute (Urban Tertiary),130,165,0.035,ST Elevation,Low
+CARD-01141,70-79,M,Metro Heart Institute (Urban Tertiary),153,217,0.042,ST Elevation,High
+CARD-01142,80+,M,Metro Heart Institute (Urban Tertiary),135,195,0.127,T-Wave Inversion,Moderate
+CARD-01143,30-44,M,Metro Heart Institute (Urban Tertiary),128,167,0.01,Left Bundle Branch Block,Moderate
+CARD-01144,70-79,M,Metro Heart Institute (Urban Tertiary),138,295,0.01,T-Wave Inversion,Moderate
+CARD-01145,80+,M,Metro Heart Institute (Urban Tertiary),157,259,0.068,Normal Sinus,Low
+CARD-01146,80+,M,Metro Heart Institute (Urban Tertiary),128,246,0.028,Left Bundle Branch Block,Low
+CARD-01147,80+,M,Metro Heart Institute (Urban Tertiary),116,175,0.447,ST Elevation,Low
+CARD-01148,60-69,M,Metro Heart Institute (Urban Tertiary),152,208,0.033,Left Bundle Branch Block,Moderate
+CARD-01149,80+,F,Metro Heart Institute (Urban Tertiary),111,176,0.102,ST Elevation,Low
+CARD-01150,60-69,M,Metro Heart Institute (Urban Tertiary),129,222,0.023,ST Elevation,Low
+CARD-01151,80+,F,Metro Heart Institute (Urban Tertiary),162,186,0.043,Normal Sinus,Low
+CARD-01152,80+,M,Metro Heart Institute (Urban Tertiary),135,157,0.091,Normal Sinus,Moderate
+CARD-01153,60-69,M,Metro Heart Institute (Urban Tertiary),127,143,0.02,Normal Sinus,Moderate
+CARD-01154,60-69,M,Metro Heart Institute (Urban Tertiary),132,155,0.069,ST Elevation,High
+CARD-01155,80+,M,Metro Heart Institute (Urban Tertiary),128,259,0.026,Left Bundle Branch Block,Low
+CARD-01156,60-69,M,Metro Heart Institute (Urban Tertiary),132,231,0.07,T-Wave Inversion,Moderate
+CARD-01157,70-79,M,Metro Heart Institute (Urban Tertiary),155,214,0.037,Normal Sinus,Low
+CARD-01158,80+,M,Metro Heart Institute (Urban Tertiary),155,225,0.135,Normal Sinus,High
+CARD-01159,80+,M,Metro Heart Institute (Urban Tertiary),115,240,0.01,Normal Sinus,Low
+CARD-01160,60-69,M,Metro Heart Institute (Urban Tertiary),164,163,0.096,Left Bundle Branch Block,High
+CARD-01161,80+,M,Metro Heart Institute (Urban Tertiary),141,230,0.041,Normal Sinus,High
+CARD-01162,70-79,M,Metro Heart Institute (Urban Tertiary),111,212,0.083,Normal Sinus,High
+CARD-01163,70-79,M,Metro Heart Institute (Urban Tertiary),154,210,0.08,ST Elevation,Low
+CARD-01164,80+,M,Metro Heart Institute (Urban Tertiary),114,295,0.076,Left Bundle Branch Block,Moderate
+CARD-01165,30-44,M,Metro Heart Institute (Urban Tertiary),167,182,0.045,ST Elevation,Low
+CARD-01166,80+,M,Metro Heart Institute (Urban Tertiary),153,186,0.035,Normal Sinus,Moderate
+CARD-01167,70-79,M,Metro Heart Institute (Urban Tertiary),143,235,0.033,Left Bundle Branch Block,Low
+CARD-01168,80+,M,Metro Heart Institute (Urban Tertiary),153,277,0.021,T-Wave Inversion,Low
+CARD-01169,60-69,M,Metro Heart Institute (Urban Tertiary),173,194,0.049,T-Wave Inversion,High
+CARD-01170,70-79,M,Metro Heart Institute (Urban Tertiary),150,177,0.025,Left Bundle Branch Block,High
+CARD-01171,70-79,M,Metro Heart Institute (Urban Tertiary),142,185,0.011,ST Elevation,Moderate
+CARD-01172,70-79,M,Metro Heart Institute (Urban Tertiary),144,215,0.09,ST Elevation,High
+CARD-01173,80+,M,Metro Heart Institute (Urban Tertiary),140,204,0.031,Normal Sinus,High
+CARD-01174,60-69,M,Metro Heart Institute (Urban Tertiary),130,318,0.037,Left Bundle Branch Block,High
+CARD-01175,80+,M,Metro Heart Institute (Urban Tertiary),131,198,0.238,T-Wave Inversion,Low
+CARD-01176,80+,M,Metro Heart Institute (Urban Tertiary),118,234,0.127,ST Elevation,Low
+CARD-01177,60-69,M,Metro Heart Institute (Urban Tertiary),148,264,0.071,Normal Sinus,Moderate
+CARD-01178,80+,M,Metro Heart Institute (Urban Tertiary),133,225,0.201,Normal Sinus,Moderate
+CARD-01179,80+,M,Metro Heart Institute (Urban Tertiary),143,187,0.014,ST Elevation,High
+CARD-01180,60-69,F,Metro Heart Institute (Urban Tertiary),111,233,0.043,ST Elevation,Moderate
+CARD-01181,80+,M,Metro Heart Institute (Urban Tertiary),144,171,0.053,Normal Sinus,Moderate
+CARD-01182,60-69,M,Metro Heart Institute (Urban Tertiary),162,240,0.089,ST Elevation,High
+CARD-01183,80+,M,Metro Heart Institute (Urban Tertiary),170,188,0.133,ST Elevation,High
+CARD-01184,80+,M,Metro Heart Institute (Urban Tertiary),115,246,0.043,T-Wave Inversion,Moderate
+CARD-01185,70-79,M,Metro Heart Institute (Urban Tertiary),125,241,0.049,ST Elevation,Moderate
+CARD-01186,70-79,M,Metro Heart Institute (Urban Tertiary),158,226,0.012,ST Elevation,Low
+CARD-01187,60-69,M,Metro Heart Institute (Urban Tertiary),151,229,0.019,Left Bundle Branch Block,Low
+CARD-01188,80+,M,Metro Heart Institute (Urban Tertiary),112,213,0.038,Left Bundle Branch Block,Low
+CARD-01189,70-79,M,Metro Heart Institute (Urban Tertiary),146,280,0.167,Normal Sinus,Low
+CARD-01190,80+,M,Metro Heart Institute (Urban Tertiary),144,246,0.076,T-Wave Inversion,Moderate
+CARD-01191,60-69,M,Metro Heart Institute (Urban Tertiary),132,231,0.132,Normal Sinus,High
+CARD-01192,70-79,M,Metro Heart Institute (Urban Tertiary),161,256,0.038,T-Wave Inversion,Moderate
+CARD-01193,30-44,M,Metro Heart Institute (Urban Tertiary),157,226,0.012,ST Elevation,High
+CARD-01194,80+,M,Metro Heart Institute (Urban Tertiary),136,222,0.218,ST Elevation,Moderate
+CARD-01195,45-59,M,Metro Heart Institute (Urban Tertiary),164,275,0.02,Normal Sinus,High
+CARD-01196,80+,M,Metro Heart Institute (Urban Tertiary),134,181,0.087,Normal Sinus,Moderate
+CARD-01197,30-44,M,Metro Heart Institute (Urban Tertiary),151,230,0.106,T-Wave Inversion,Low
+CARD-01198,70-79,M,Metro Heart Institute (Urban Tertiary),149,176,0.024,Normal Sinus,Moderate
+CARD-01199,60-69,M,Metro Heart Institute (Urban Tertiary),166,279,0.01,Normal Sinus,Low
+CARD-01200,70-79,M,Metro Heart Institute (Urban Tertiary),117,225,0.161,Normal Sinus,High
+CARD-01201,30-44,M,Metro Heart Institute (Urban Tertiary),126,215,0.055,Normal Sinus,High
+CARD-01202,60-69,M,Metro Heart Institute (Urban Tertiary),153,312,0.061,Left Bundle Branch Block,High
+CARD-01203,70-79,M,Metro Heart Institute (Urban Tertiary),124,264,0.114,Normal Sinus,High
+CARD-01204,80+,M,Metro Heart Institute (Urban Tertiary),138,215,0.025,Left Bundle Branch Block,Moderate
+CARD-01205,80+,F,Metro Heart Institute (Urban Tertiary),153,235,0.166,Left Bundle Branch Block,High
+CARD-01206,60-69,M,Metro Heart Institute (Urban Tertiary),163,360,0.104,Normal Sinus,Low
+CARD-01207,60-69,M,Metro Heart Institute (Urban Tertiary),143,168,0.028,Normal Sinus,Moderate
+CARD-01208,60-69,M,Metro Heart Institute (Urban Tertiary),138,197,0.01,Normal Sinus,Low
+CARD-01209,80+,M,Metro Heart Institute (Urban Tertiary),174,265,0.07,Left Bundle Branch Block,Moderate
+CARD-01210,80+,M,Metro Heart Institute (Urban Tertiary),120,268,0.055,Normal Sinus,High
+CARD-01211,30-44,F,Metro Heart Institute (Urban Tertiary),110,245,0.191,Left Bundle Branch Block,Moderate
+CARD-01212,60-69,M,Metro Heart Institute (Urban Tertiary),98,186,0.094,Normal Sinus,Moderate
+CARD-01213,80+,M,Metro Heart Institute (Urban Tertiary),155,198,0.02,T-Wave Inversion,Low
+CARD-01214,70-79,M,Metro Heart Institute (Urban Tertiary),155,200,0.138,Left Bundle Branch Block,Moderate
+CARD-01215,70-79,M,Metro Heart Institute (Urban Tertiary),121,166,0.04,ST Elevation,Low
+CARD-01216,60-69,M,Metro Heart Institute (Urban Tertiary),146,253,0.01,ST Elevation,Low
+CARD-01217,70-79,M,Metro Heart Institute (Urban Tertiary),127,269,0.044,Left Bundle Branch Block,Low
+CARD-01218,45-59,M,Metro Heart Institute (Urban Tertiary),164,268,0.077,ST Elevation,High
+CARD-01219,30-44,M,Metro Heart Institute (Urban Tertiary),129,186,0.078,T-Wave Inversion,High
+CARD-01220,60-69,M,Metro Heart Institute (Urban Tertiary),118,181,0.017,Left Bundle Branch Block,Moderate
+CARD-01221,30-44,M,Metro Heart Institute (Urban Tertiary),153,178,0.024,Normal Sinus,Low
+CARD-01222,60-69,M,Metro Heart Institute (Urban Tertiary),150,275,0.01,Normal Sinus,Low
+CARD-01223,60-69,M,Metro Heart Institute (Urban Tertiary),161,236,0.051,T-Wave Inversion,Moderate
+CARD-01224,60-69,M,Metro Heart Institute (Urban Tertiary),118,213,0.308,Left Bundle Branch Block,Low
+CARD-01225,80+,M,Metro Heart Institute (Urban Tertiary),137,234,0.01,ST Elevation,Low
+CARD-01226,70-79,F,Metro Heart Institute (Urban Tertiary),149,211,0.096,T-Wave Inversion,Moderate
+CARD-01227,80+,M,Metro Heart Institute (Urban Tertiary),161,231,0.442,ST Elevation,Moderate
+CARD-01228,70-79,M,Metro Heart Institute (Urban Tertiary),138,151,0.12,Left Bundle Branch Block,High
+CARD-01229,60-69,M,Metro Heart Institute (Urban Tertiary),151,210,0.191,T-Wave Inversion,Moderate
+CARD-01230,60-69,M,Metro Heart Institute (Urban Tertiary),170,174,0.084,T-Wave Inversion,High
+CARD-01231,70-79,M,Metro Heart Institute (Urban Tertiary),181,258,0.221,ST Elevation,Moderate
+CARD-01232,80+,M,Metro Heart Institute (Urban Tertiary),121,166,0.134,ST Elevation,Moderate
+CARD-01233,70-79,M,Metro Heart Institute (Urban Tertiary),129,190,0.136,Normal Sinus,Low
+CARD-01234,80+,M,Metro Heart Institute (Urban Tertiary),140,236,0.259,Normal Sinus,High
+CARD-01235,80+,M,Metro Heart Institute (Urban Tertiary),129,211,0.123,Normal Sinus,Moderate
+CARD-01236,60-69,M,Metro Heart Institute (Urban Tertiary),175,226,0.01,Left Bundle Branch Block,Moderate
+CARD-01237,80+,M,Metro Heart Institute (Urban Tertiary),149,238,0.072,Left Bundle Branch Block,High
+CARD-01238,80+,M,Metro Heart Institute (Urban Tertiary),120,284,0.089,T-Wave Inversion,High
+CARD-01239,80+,M,Metro Heart Institute (Urban Tertiary),153,225,0.037,Left Bundle Branch Block,Low
+CARD-01240,80+,F,Metro Heart Institute (Urban Tertiary),172,239,0.01,T-Wave Inversion,High
+CARD-01241,30-44,M,Metro Heart Institute (Urban Tertiary),161,194,0.035,ST Elevation,Moderate
+CARD-01242,80+,M,Metro Heart Institute (Urban Tertiary),118,178,0.077,T-Wave Inversion,High
+CARD-01243,30-44,M,Metro Heart Institute (Urban Tertiary),148,153,0.066,ST Elevation,Low
+CARD-01244,60-69,M,Metro Heart Institute (Urban Tertiary),127,266,0.01,T-Wave Inversion,Low
+CARD-01245,80+,M,Metro Heart Institute (Urban Tertiary),121,220,0.29,Normal Sinus,Moderate
+CARD-01246,80+,M,Metro Heart Institute (Urban Tertiary),164,218,0.228,Left Bundle Branch Block,Low
+CARD-01247,70-79,M,Metro Heart Institute (Urban Tertiary),152,179,0.167,Normal Sinus,High
+CARD-01248,70-79,M,Metro Heart Institute (Urban Tertiary),149,176,0.122,ST Elevation,High
+CARD-01249,80+,M,Metro Heart Institute (Urban Tertiary),157,237,0.101,T-Wave Inversion,High
+CARD-01250,30-44,M,Metro Heart Institute (Urban Tertiary),130,183,0.034,Normal Sinus,Moderate
+CARD-01251,70-79,M,Metro Heart Institute (Urban Tertiary),158,202,0.032,Normal Sinus,Low
+CARD-01252,70-79,F,Metro Heart Institute (Urban Tertiary),117,192,0.01,T-Wave Inversion,Low
+CARD-01253,60-69,M,Metro Heart Institute (Urban Tertiary),150,214,0.096,Left Bundle Branch Block,High
+CARD-01254,60-69,M,Metro Heart Institute (Urban Tertiary),143,211,0.045,Left Bundle Branch Block,High
+CARD-01255,70-79,M,Metro Heart Institute (Urban Tertiary),134,226,0.039,Left Bundle Branch Block,Moderate
+CARD-01256,60-69,M,Metro Heart Institute (Urban Tertiary),145,173,0.039,Normal Sinus,High
+CARD-01257,80+,M,Metro Heart Institute (Urban Tertiary),149,273,0.01,ST Elevation,Low
+CARD-01258,70-79,M,Metro Heart Institute (Urban Tertiary),134,226,0.077,Normal Sinus,Moderate
+CARD-01259,70-79,M,Metro Heart Institute (Urban Tertiary),125,174,0.023,ST Elevation,Low
+CARD-01260,80+,M,Metro Heart Institute (Urban Tertiary),145,192,0.01,T-Wave Inversion,High
+CARD-01261,60-69,F,Metro Heart Institute (Urban Tertiary),132,267,0.054,Left Bundle Branch Block,Low
+CARD-01262,80+,M,Metro Heart Institute (Urban Tertiary),144,239,0.186,Left Bundle Branch Block,High
+CARD-01263,60-69,M,Metro Heart Institute (Urban Tertiary),145,228,0.106,Normal Sinus,Low
+CARD-01264,80+,M,Metro Heart Institute (Urban Tertiary),146,216,0.09,ST Elevation,Low
+CARD-01265,80+,M,Metro Heart Institute (Urban Tertiary),142,227,0.011,T-Wave Inversion,Low
+CARD-01266,80+,M,Metro Heart Institute (Urban Tertiary),120,204,0.016,Normal Sinus,High
+CARD-01267,80+,M,Metro Heart Institute (Urban Tertiary),150,235,0.039,Normal Sinus,High
+CARD-01268,60-69,M,Metro Heart Institute (Urban Tertiary),153,260,0.032,ST Elevation,High
+CARD-01269,80+,F,Metro Heart Institute (Urban Tertiary),124,206,0.016,ST Elevation,Low
+CARD-01270,70-79,M,Metro Heart Institute (Urban Tertiary),149,233,0.246,T-Wave Inversion,Low
+CARD-01271,80+,F,Metro Heart Institute (Urban Tertiary),135,211,0.015,T-Wave Inversion,Moderate
+CARD-01272,70-79,M,Metro Heart Institute (Urban Tertiary),157,179,0.048,ST Elevation,High
+CARD-01273,80+,M,Metro Heart Institute (Urban Tertiary),130,235,0.359,ST Elevation,High
+CARD-01274,60-69,M,Metro Heart Institute (Urban Tertiary),170,202,0.012,Left Bundle Branch Block,High
+CARD-01275,70-79,M,Metro Heart Institute (Urban Tertiary),152,184,0.01,Normal Sinus,Low
+CARD-01276,30-44,M,Metro Heart Institute (Urban Tertiary),137,198,0.019,T-Wave Inversion,Low
+CARD-01277,80+,M,Metro Heart Institute (Urban Tertiary),162,195,0.012,T-Wave Inversion,Low
+CARD-01278,70-79,F,Metro Heart Institute (Urban Tertiary),147,164,0.131,ST Elevation,Low
+CARD-01279,45-59,F,Metro Heart Institute (Urban Tertiary),116,241,0.109,T-Wave Inversion,High
+CARD-01280,70-79,F,Metro Heart Institute (Urban Tertiary),142,168,0.01,Normal Sinus,Moderate
+CARD-01281,60-69,M,Metro Heart Institute (Urban Tertiary),158,187,0.067,ST Elevation,Low
+CARD-01282,60-69,M,Metro Heart Institute (Urban Tertiary),150,236,0.081,Normal Sinus,Moderate
+CARD-01283,60-69,M,Metro Heart Institute (Urban Tertiary),178,238,0.04,T-Wave Inversion,Low
+CARD-01284,70-79,M,Metro Heart Institute (Urban Tertiary),139,147,0.069,Left Bundle Branch Block,Low
+CARD-01285,80+,M,Metro Heart Institute (Urban Tertiary),131,238,0.234,T-Wave Inversion,Moderate
+CARD-01286,60-69,M,Metro Heart Institute (Urban Tertiary),146,188,0.243,T-Wave Inversion,Low
+CARD-01287,80+,M,Metro Heart Institute (Urban Tertiary),120,303,0.01,Normal Sinus,Low
+CARD-01288,60-69,M,Metro Heart Institute (Urban Tertiary),171,266,0.049,ST Elevation,Moderate
+CARD-01289,60-69,M,Metro Heart Institute (Urban Tertiary),162,214,0.024,Left Bundle Branch Block,Moderate
+CARD-01290,45-59,M,Metro Heart Institute (Urban Tertiary),169,260,0.026,Left Bundle Branch Block,High
+CARD-01291,30-44,M,Metro Heart Institute (Urban Tertiary),119,195,0.148,Normal Sinus,Low
+CARD-01292,80+,M,Metro Heart Institute (Urban Tertiary),159,157,0.019,ST Elevation,Low
+CARD-01293,70-79,M,Metro Heart Institute (Urban Tertiary),126,163,0.107,ST Elevation,High
+CARD-01294,70-79,M,Metro Heart Institute (Urban Tertiary),135,249,0.085,Left Bundle Branch Block,Low
+CARD-01295,60-69,M,Metro Heart Institute (Urban Tertiary),128,127,0.05,ST Elevation,Low
+CARD-01296,80+,M,Metro Heart Institute (Urban Tertiary),174,297,0.289,T-Wave Inversion,Moderate
+CARD-01297,70-79,M,Metro Heart Institute (Urban Tertiary),127,206,0.108,Normal Sinus,Moderate
+CARD-01298,80+,M,Metro Heart Institute (Urban Tertiary),132,227,0.03,Left Bundle Branch Block,Moderate
+CARD-01299,45-59,M,Metro Heart Institute (Urban Tertiary),131,198,0.059,Left Bundle Branch Block,High
+CARD-01300,70-79,M,Metro Heart Institute (Urban Tertiary),124,235,0.01,ST Elevation,Moderate
+CARD-01301,60-69,M,Metro Heart Institute (Urban Tertiary),144,270,0.017,T-Wave Inversion,Low
+CARD-01302,80+,M,Metro Heart Institute (Urban Tertiary),158,149,0.104,ST Elevation,Low
+CARD-01303,80+,M,Metro Heart Institute (Urban Tertiary),142,291,0.026,ST Elevation,Low
+CARD-01304,80+,F,Metro Heart Institute (Urban Tertiary),140,273,0.025,T-Wave Inversion,Low
+CARD-01305,70-79,M,Metro Heart Institute (Urban Tertiary),138,230,0.01,Normal Sinus,High
+CARD-01306,80+,M,Metro Heart Institute (Urban Tertiary),150,268,0.096,Normal Sinus,High
+CARD-01307,30-44,M,Metro Heart Institute (Urban Tertiary),128,209,0.056,ST Elevation,Moderate
+CARD-01308,30-44,M,Metro Heart Institute (Urban Tertiary),150,203,0.019,T-Wave Inversion,Low
+CARD-01309,70-79,M,Metro Heart Institute (Urban Tertiary),150,174,0.109,Normal Sinus,Low
+CARD-01310,45-59,M,Metro Heart Institute (Urban Tertiary),133,262,0.035,Normal Sinus,High
+CARD-01311,80+,M,Metro Heart Institute (Urban Tertiary),144,242,0.012,Left Bundle Branch Block,High
+CARD-01312,80+,M,Metro Heart Institute (Urban Tertiary),155,222,0.01,T-Wave Inversion,High
+CARD-01313,70-79,M,Metro Heart Institute (Urban Tertiary),160,214,0.084,Normal Sinus,High
+CARD-01314,80+,M,Metro Heart Institute (Urban Tertiary),154,188,0.13,Left Bundle Branch Block,Low
+CARD-01315,70-79,M,Metro Heart Institute (Urban Tertiary),153,206,0.018,ST Elevation,Low
+CARD-01316,70-79,F,Metro Heart Institute (Urban Tertiary),138,256,0.01,Left Bundle Branch Block,Low
+CARD-01317,30-44,M,Metro Heart Institute (Urban Tertiary),147,203,0.01,Normal Sinus,High
+CARD-01318,60-69,M,Metro Heart Institute (Urban Tertiary),163,215,0.039,Normal Sinus,High
+CARD-01319,45-59,M,Metro Heart Institute (Urban Tertiary),142,222,0.01,Left Bundle Branch Block,Moderate
+CARD-01320,80+,M,Metro Heart Institute (Urban Tertiary),163,221,0.059,Left Bundle Branch Block,High
+CARD-01321,60-69,M,Metro Heart Institute (Urban Tertiary),129,211,0.04,T-Wave Inversion,High
+CARD-01322,80+,M,Metro Heart Institute (Urban Tertiary),157,246,0.132,Normal Sinus,High
+CARD-01323,60-69,M,Metro Heart Institute (Urban Tertiary),159,214,0.086,Left Bundle Branch Block,High
+CARD-01324,60-69,M,Metro Heart Institute (Urban Tertiary),166,273,0.059,T-Wave Inversion,Low
+CARD-01325,80+,M,Metro Heart Institute (Urban Tertiary),154,247,0.09,T-Wave Inversion,Moderate
+CARD-01326,80+,M,Metro Heart Institute (Urban Tertiary),155,167,0.035,Left Bundle Branch Block,High
+CARD-01327,60-69,M,Metro Heart Institute (Urban Tertiary),161,198,0.234,T-Wave Inversion,High
+CARD-01328,70-79,M,Metro Heart Institute (Urban Tertiary),151,207,0.01,T-Wave Inversion,Moderate
+CARD-01329,70-79,M,Metro Heart Institute (Urban Tertiary),155,196,0.015,Left Bundle Branch Block,Low
+CARD-01330,80+,M,Metro Heart Institute (Urban Tertiary),148,197,0.092,T-Wave Inversion,Low
+CARD-01331,60-69,M,Metro Heart Institute (Urban Tertiary),117,208,0.01,T-Wave Inversion,Moderate
+CARD-01332,60-69,M,Metro Heart Institute (Urban Tertiary),152,188,0.038,Normal Sinus,Moderate
+CARD-01333,80+,M,Metro Heart Institute (Urban Tertiary),142,239,0.201,T-Wave Inversion,Low
+CARD-01334,70-79,M,Metro Heart Institute (Urban Tertiary),132,229,0.116,ST Elevation,Moderate
+CARD-01335,30-44,M,Metro Heart Institute (Urban Tertiary),145,155,0.108,Left Bundle Branch Block,High
+CARD-01336,70-79,M,Metro Heart Institute (Urban Tertiary),178,169,0.01,T-Wave Inversion,Low
+CARD-01337,30-44,M,Metro Heart Institute (Urban Tertiary),137,221,0.01,Left Bundle Branch Block,Moderate
+CARD-01338,45-59,M,Metro Heart Institute (Urban Tertiary),162,221,0.032,T-Wave Inversion,Moderate
+CARD-01339,60-69,F,Metro Heart Institute (Urban Tertiary),139,204,0.329,T-Wave Inversion,Moderate
+CARD-01340,70-79,M,Metro Heart Institute (Urban Tertiary),109,228,0.098,ST Elevation,Low
+CARD-01341,60-69,M,Metro Heart Institute (Urban Tertiary),150,244,0.055,Normal Sinus,Low
+CARD-01342,60-69,F,Metro Heart Institute (Urban Tertiary),137,255,0.035,Normal Sinus,Low
+CARD-01343,80+,M,Metro Heart Institute (Urban Tertiary),168,248,0.019,ST Elevation,Moderate
+CARD-01344,70-79,M,Metro Heart Institute (Urban Tertiary),145,189,0.043,ST Elevation,Moderate
+CARD-01345,70-79,M,Metro Heart Institute (Urban Tertiary),121,219,0.086,Normal Sinus,Moderate
+CARD-01346,60-69,M,Metro Heart Institute (Urban Tertiary),115,216,0.01,ST Elevation,Moderate
+CARD-01347,70-79,M,Metro Heart Institute (Urban Tertiary),120,203,0.06,Left Bundle Branch Block,High
+CARD-01348,60-69,M,Metro Heart Institute (Urban Tertiary),130,253,0.204,Left Bundle Branch Block,Moderate
+CARD-01349,80+,M,Metro Heart Institute (Urban Tertiary),106,218,0.018,T-Wave Inversion,Low
+CARD-01350,60-69,M,Metro Heart Institute (Urban Tertiary),149,197,0.019,T-Wave Inversion,Low
+CARD-01351,70-79,M,Metro Heart Institute (Urban Tertiary),141,201,0.021,Left Bundle Branch Block,High
+CARD-01352,45-59,M,Metro Heart Institute (Urban Tertiary),136,215,0.049,Normal Sinus,High
+CARD-01353,70-79,M,Metro Heart Institute (Urban Tertiary),138,239,0.144,Normal Sinus,Moderate
+CARD-01354,80+,M,Metro Heart Institute (Urban Tertiary),155,229,0.021,T-Wave Inversion,Moderate
+CARD-01355,70-79,M,Metro Heart Institute (Urban Tertiary),143,196,0.024,Left Bundle Branch Block,Moderate
+CARD-01356,80+,M,Metro Heart Institute (Urban Tertiary),178,264,0.011,Left Bundle Branch Block,Moderate
+CARD-01357,60-69,M,Metro Heart Institute (Urban Tertiary),157,184,0.248,ST Elevation,Moderate
+CARD-01358,80+,M,Metro Heart Institute (Urban Tertiary),159,274,0.086,T-Wave Inversion,High
+CARD-01359,70-79,M,Metro Heart Institute (Urban Tertiary),133,300,0.019,T-Wave Inversion,Moderate
+CARD-01360,70-79,M,Metro Heart Institute (Urban Tertiary),174,225,0.01,ST Elevation,High
+CARD-01361,30-44,M,Metro Heart Institute (Urban Tertiary),136,253,0.092,Normal Sinus,High
+CARD-01362,60-69,M,Metro Heart Institute (Urban Tertiary),123,204,0.068,Normal Sinus,Low
+CARD-01363,70-79,M,Metro Heart Institute (Urban Tertiary),139,199,0.081,ST Elevation,High
+CARD-01364,60-69,M,Metro Heart Institute (Urban Tertiary),161,200,0.01,ST Elevation,High
+CARD-01365,60-69,M,Metro Heart Institute (Urban Tertiary),120,183,0.146,T-Wave Inversion,Moderate
+CARD-01366,70-79,M,Metro Heart Institute (Urban Tertiary),142,181,0.066,Left Bundle Branch Block,Low
+CARD-01367,70-79,M,Metro Heart Institute (Urban Tertiary),122,235,0.176,ST Elevation,High
+CARD-01368,80+,M,Metro Heart Institute (Urban Tertiary),123,147,0.01,Left Bundle Branch Block,Moderate
+CARD-01369,45-59,M,Metro Heart Institute (Urban Tertiary),109,219,0.191,ST Elevation,Moderate
+CARD-01370,60-69,F,Metro Heart Institute (Urban Tertiary),172,149,0.054,Left Bundle Branch Block,Moderate
+CARD-01371,80+,F,Metro Heart Institute (Urban Tertiary),124,172,0.052,T-Wave Inversion,High
+CARD-01372,60-69,M,Metro Heart Institute (Urban Tertiary),164,240,0.222,T-Wave Inversion,High
+CARD-01373,70-79,F,Metro Heart Institute (Urban Tertiary),154,132,0.084,T-Wave Inversion,Low
+CARD-01374,60-69,F,Metro Heart Institute (Urban Tertiary),127,220,0.122,ST Elevation,High
+CARD-01375,80+,M,Metro Heart Institute (Urban Tertiary),139,211,0.018,ST Elevation,Low
+CARD-01376,80+,M,Metro Heart Institute (Urban Tertiary),151,223,0.027,ST Elevation,High
+CARD-01377,60-69,M,Metro Heart Institute (Urban Tertiary),149,249,0.377,Normal Sinus,Moderate
+CARD-01378,80+,M,Metro Heart Institute (Urban Tertiary),140,262,0.111,ST Elevation,Moderate
+CARD-01379,80+,M,Metro Heart Institute (Urban Tertiary),117,204,0.062,Left Bundle Branch Block,Moderate
+CARD-01380,70-79,M,Metro Heart Institute (Urban Tertiary),181,198,0.056,Left Bundle Branch Block,High
+CARD-01381,60-69,M,Metro Heart Institute (Urban Tertiary),135,221,0.025,ST Elevation,Moderate
+CARD-01382,80+,M,Metro Heart Institute (Urban Tertiary),139,120,0.026,T-Wave Inversion,High
+CARD-01383,70-79,M,Metro Heart Institute (Urban Tertiary),142,257,0.151,ST Elevation,High
+CARD-01384,80+,F,Metro Heart Institute (Urban Tertiary),138,249,0.013,Normal Sinus,High
+CARD-01385,80+,M,Metro Heart Institute (Urban Tertiary),155,196,0.04,Left Bundle Branch Block,Moderate
+CARD-01386,80+,F,Metro Heart Institute (Urban Tertiary),138,271,0.146,Normal Sinus,Moderate
+CARD-01387,80+,M,Metro Heart Institute (Urban Tertiary),168,189,0.181,Left Bundle Branch Block,Low
+CARD-01388,70-79,M,Metro Heart Institute (Urban Tertiary),130,226,0.034,ST Elevation,Low
+CARD-01389,60-69,M,Metro Heart Institute (Urban Tertiary),153,227,0.065,ST Elevation,Low
+CARD-01390,80+,M,Metro Heart Institute (Urban Tertiary),157,283,0.286,ST Elevation,High
+CARD-01391,60-69,M,Metro Heart Institute (Urban Tertiary),108,236,0.018,Left Bundle Branch Block,Moderate
+CARD-01392,80+,M,Metro Heart Institute (Urban Tertiary),139,239,0.099,T-Wave Inversion,Low
+CARD-01393,60-69,M,Metro Heart Institute (Urban Tertiary),137,214,0.04,T-Wave Inversion,High
+CARD-01394,30-44,M,Metro Heart Institute (Urban Tertiary),142,171,0.041,T-Wave Inversion,High
+CARD-01395,60-69,F,Metro Heart Institute (Urban Tertiary),144,175,0.254,Left Bundle Branch Block,High
+CARD-01396,70-79,M,Metro Heart Institute (Urban Tertiary),153,244,0.026,ST Elevation,Low
+CARD-01397,60-69,M,Metro Heart Institute (Urban Tertiary),147,225,0.067,T-Wave Inversion,Moderate
+CARD-01398,70-79,M,Metro Heart Institute (Urban Tertiary),152,120,0.044,Normal Sinus,Low
+CARD-01399,80+,F,Metro Heart Institute (Urban Tertiary),151,202,0.199,Left Bundle Branch Block,Low
+CARD-01400,60-69,M,Metro Heart Institute (Urban Tertiary),155,221,0.188,ST Elevation,Low
+CARD-01401,80+,M,Metro Heart Institute (Urban Tertiary),162,213,0.01,Left Bundle Branch Block,High
+CARD-01402,60-69,F,Metro Heart Institute (Urban Tertiary),90,205,0.116,Left Bundle Branch Block,High
+CARD-01403,80+,F,Metro Heart Institute (Urban Tertiary),145,223,0.219,ST Elevation,Low
+CARD-01404,60-69,M,Metro Heart Institute (Urban Tertiary),167,217,0.067,ST Elevation,Moderate
+CARD-01405,60-69,M,Metro Heart Institute (Urban Tertiary),146,168,0.07,ST Elevation,Low
+CARD-01406,80+,M,Metro Heart Institute (Urban Tertiary),135,240,0.013,Left Bundle Branch Block,High
+CARD-01407,70-79,M,Metro Heart Institute (Urban Tertiary),136,211,0.05,Left Bundle Branch Block,Moderate
+CARD-01408,80+,M,Metro Heart Institute (Urban Tertiary),156,242,0.01,T-Wave Inversion,High
+CARD-01409,80+,M,Metro Heart Institute (Urban Tertiary),136,263,0.218,Left Bundle Branch Block,Low
+CARD-01410,30-44,M,Metro Heart Institute (Urban Tertiary),117,171,0.016,ST Elevation,Low
+CARD-01411,70-79,M,Metro Heart Institute (Urban Tertiary),163,195,0.077,Normal Sinus,High
+CARD-01412,60-69,M,Metro Heart Institute (Urban Tertiary),138,239,0.023,Left Bundle Branch Block,Low
+CARD-01413,60-69,M,Metro Heart Institute (Urban Tertiary),132,166,0.083,Normal Sinus,Low
+CARD-01414,60-69,M,Metro Heart Institute (Urban Tertiary),163,221,0.038,T-Wave Inversion,High
+CARD-01415,70-79,M,Metro Heart Institute (Urban Tertiary),164,195,0.021,T-Wave Inversion,High
+CARD-01416,60-69,M,Metro Heart Institute (Urban Tertiary),167,220,0.069,ST Elevation,Low
+CARD-01417,30-44,M,Metro Heart Institute (Urban Tertiary),183,232,0.01,ST Elevation,High
+CARD-01418,60-69,M,Metro Heart Institute (Urban Tertiary),159,244,0.152,ST Elevation,Moderate
+CARD-01419,60-69,M,Metro Heart Institute (Urban Tertiary),130,230,0.056,Normal Sinus,Low
+CARD-01420,80+,M,Metro Heart Institute (Urban Tertiary),153,217,0.015,Left Bundle Branch Block,Moderate
+CARD-01421,60-69,M,Metro Heart Institute (Urban Tertiary),139,208,0.043,Normal Sinus,High
+CARD-01422,60-69,M,Metro Heart Institute (Urban Tertiary),156,274,0.137,Normal Sinus,Moderate
+CARD-01423,60-69,M,Metro Heart Institute (Urban Tertiary),151,234,0.069,Normal Sinus,Low
+CARD-01424,60-69,M,Metro Heart Institute (Urban Tertiary),114,168,0.147,T-Wave Inversion,High
+CARD-01425,70-79,M,Metro Heart Institute (Urban Tertiary),103,271,0.023,ST Elevation,Low
+CARD-01426,60-69,F,Metro Heart Institute (Urban Tertiary),141,134,0.099,Normal Sinus,Moderate
+CARD-01427,70-79,M,Metro Heart Institute (Urban Tertiary),141,292,0.196,ST Elevation,High
+CARD-01428,80+,M,Metro Heart Institute (Urban Tertiary),157,199,0.043,T-Wave Inversion,High
+CARD-01429,70-79,M,Metro Heart Institute (Urban Tertiary),163,204,0.039,ST Elevation,Low
+CARD-01430,80+,M,Metro Heart Institute (Urban Tertiary),167,219,0.128,Left Bundle Branch Block,High
+CARD-01431,30-44,M,Metro Heart Institute (Urban Tertiary),129,271,0.01,T-Wave Inversion,Low
+CARD-01432,60-69,M,Metro Heart Institute (Urban Tertiary),149,223,0.212,Normal Sinus,High
+CARD-01433,70-79,M,Metro Heart Institute (Urban Tertiary),141,201,0.144,Left Bundle Branch Block,Low
+CARD-01434,60-69,M,Metro Heart Institute (Urban Tertiary),138,161,0.042,ST Elevation,High
+CARD-01435,60-69,M,Metro Heart Institute (Urban Tertiary),110,241,0.182,Left Bundle Branch Block,Low
+CARD-01436,70-79,M,Metro Heart Institute (Urban Tertiary),147,223,0.098,Normal Sinus,Low
+CARD-01437,70-79,M,Metro Heart Institute (Urban Tertiary),149,224,0.077,T-Wave Inversion,High
+CARD-01438,60-69,M,Metro Heart Institute (Urban Tertiary),136,234,0.036,ST Elevation,Low
+CARD-01439,80+,M,Metro Heart Institute (Urban Tertiary),172,166,0.135,ST Elevation,Low
+CARD-01440,60-69,M,Metro Heart Institute (Urban Tertiary),113,275,0.112,Left Bundle Branch Block,Low
+CARD-01441,60-69,M,Metro Heart Institute (Urban Tertiary),148,224,0.113,Left Bundle Branch Block,Moderate
+CARD-01442,60-69,M,Metro Heart Institute (Urban Tertiary),163,262,0.153,Left Bundle Branch Block,High
+CARD-01443,70-79,M,Metro Heart Institute (Urban Tertiary),135,247,0.063,Normal Sinus,Moderate
+CARD-01444,70-79,M,Metro Heart Institute (Urban Tertiary),138,204,0.236,Normal Sinus,Moderate
+CARD-01445,30-44,M,Metro Heart Institute (Urban Tertiary),171,189,0.158,Normal Sinus,Low
+CARD-01446,60-69,M,Metro Heart Institute (Urban Tertiary),148,236,0.099,ST Elevation,Low
+CARD-01447,70-79,M,Metro Heart Institute (Urban Tertiary),175,234,0.065,Left Bundle Branch Block,High
+CARD-01448,70-79,F,Metro Heart Institute (Urban Tertiary),173,200,0.134,Left Bundle Branch Block,Moderate
+CARD-01449,80+,M,Metro Heart Institute (Urban Tertiary),119,211,0.037,T-Wave Inversion,Moderate
+CARD-01450,60-69,M,Metro Heart Institute (Urban Tertiary),155,233,0.075,T-Wave Inversion,Moderate
+CARD-01451,70-79,M,Metro Heart Institute (Urban Tertiary),140,246,0.022,Left Bundle Branch Block,Moderate
+CARD-01452,60-69,M,Metro Heart Institute (Urban Tertiary),145,244,0.045,Normal Sinus,High
+CARD-01453,80+,M,Metro Heart Institute (Urban Tertiary),154,154,0.015,Left Bundle Branch Block,High
+CARD-01454,70-79,M,Metro Heart Institute (Urban Tertiary),121,272,0.151,Normal Sinus,Moderate
+CARD-01455,80+,M,Metro Heart Institute (Urban Tertiary),112,223,0.025,Normal Sinus,High
+CARD-01456,70-79,M,Metro Heart Institute (Urban Tertiary),114,237,0.012,Left Bundle Branch Block,Low
+CARD-01457,80+,M,Metro Heart Institute (Urban Tertiary),123,196,0.131,Normal Sinus,Moderate
+CARD-01458,60-69,M,Metro Heart Institute (Urban Tertiary),165,259,0.076,Normal Sinus,Moderate
+CARD-01459,70-79,M,Metro Heart Institute (Urban Tertiary),98,232,0.034,ST Elevation,Moderate
+CARD-01460,70-79,M,Metro Heart Institute (Urban Tertiary),164,235,0.056,T-Wave Inversion,High
+CARD-01461,60-69,F,Metro Heart Institute (Urban Tertiary),132,291,0.073,Left Bundle Branch Block,Low
+CARD-01462,60-69,M,Metro Heart Institute (Urban Tertiary),121,253,0.037,Left Bundle Branch Block,Low
+CARD-01463,80+,M,Metro Heart Institute (Urban Tertiary),120,276,0.025,T-Wave Inversion,Moderate
+CARD-01464,70-79,M,Metro Heart Institute (Urban Tertiary),135,174,0.031,Left Bundle Branch Block,Low
+CARD-01465,70-79,M,Metro Heart Institute (Urban Tertiary),141,271,0.176,ST Elevation,High
+CARD-01466,80+,M,Metro Heart Institute (Urban Tertiary),132,198,0.074,Left Bundle Branch Block,Low
+CARD-01467,45-59,M,Metro Heart Institute (Urban Tertiary),168,146,0.01,T-Wave Inversion,Moderate
+CARD-01468,60-69,F,Metro Heart Institute (Urban Tertiary),139,178,0.025,Normal Sinus,Moderate
+CARD-01469,60-69,M,Metro Heart Institute (Urban Tertiary),117,200,0.053,Left Bundle Branch Block,Low
+CARD-01470,45-59,M,Metro Heart Institute (Urban Tertiary),133,215,0.041,Left Bundle Branch Block,Moderate
+CARD-01471,30-44,M,Metro Heart Institute (Urban Tertiary),170,236,0.076,Normal Sinus,Low
+CARD-01472,80+,M,Metro Heart Institute (Urban Tertiary),139,197,0.096,Left Bundle Branch Block,Low
+CARD-01473,80+,F,Metro Heart Institute (Urban Tertiary),131,211,0.038,T-Wave Inversion,High
+CARD-01474,80+,M,Metro Heart Institute (Urban Tertiary),119,245,0.01,Normal Sinus,High
+CARD-01475,80+,M,Metro Heart Institute (Urban Tertiary),158,267,0.048,T-Wave Inversion,High
+CARD-01476,80+,M,Metro Heart Institute (Urban Tertiary),126,298,0.031,Normal Sinus,Moderate
+CARD-01477,80+,M,Metro Heart Institute (Urban Tertiary),116,239,0.082,Normal Sinus,High
+CARD-01478,70-79,M,Metro Heart Institute (Urban Tertiary),145,255,0.271,Left Bundle Branch Block,High
+CARD-01479,60-69,M,Metro Heart Institute (Urban Tertiary),133,146,0.221,Normal Sinus,Low
+CARD-01480,60-69,M,Metro Heart Institute (Urban Tertiary),114,169,0.186,Left Bundle Branch Block,Moderate
+CARD-01481,60-69,M,Metro Heart Institute (Urban Tertiary),161,211,0.01,Left Bundle Branch Block,Moderate
+CARD-01482,70-79,F,Metro Heart Institute (Urban Tertiary),138,176,0.057,T-Wave Inversion,Low
+CARD-01483,60-69,M,Metro Heart Institute (Urban Tertiary),153,251,0.01,ST Elevation,Low
+CARD-01484,60-69,M,Metro Heart Institute (Urban Tertiary),120,244,0.031,T-Wave Inversion,High
+CARD-01485,80+,M,Metro Heart Institute (Urban Tertiary),133,206,0.151,Left Bundle Branch Block,Low
+CARD-01486,70-79,M,Metro Heart Institute (Urban Tertiary),157,164,0.088,ST Elevation,Moderate
+CARD-01487,30-44,M,Metro Heart Institute (Urban Tertiary),136,279,0.02,Normal Sinus,Low
+CARD-01488,80+,M,Metro Heart Institute (Urban Tertiary),112,269,0.017,ST Elevation,Low
+CARD-01489,60-69,M,Metro Heart Institute (Urban Tertiary),120,122,0.054,Normal Sinus,High
+CARD-01490,60-69,M,Metro Heart Institute (Urban Tertiary),162,278,0.12,Normal Sinus,Low
+CARD-01491,80+,M,Metro Heart Institute (Urban Tertiary),173,133,0.066,Left Bundle Branch Block,Low
+CARD-01492,70-79,F,Metro Heart Institute (Urban Tertiary),134,261,0.208,Normal Sinus,High
+CARD-01493,80+,M,Metro Heart Institute (Urban Tertiary),159,166,0.01,T-Wave Inversion,High
+CARD-01494,60-69,M,Metro Heart Institute (Urban Tertiary),151,154,0.01,Left Bundle Branch Block,Moderate
+CARD-01495,60-69,M,Metro Heart Institute (Urban Tertiary),131,257,0.05,Left Bundle Branch Block,Moderate
+CARD-01496,60-69,M,Metro Heart Institute (Urban Tertiary),118,210,0.014,Left Bundle Branch Block,High
+CARD-01497,30-44,M,Metro Heart Institute (Urban Tertiary),140,159,0.019,Normal Sinus,Low
+CARD-01498,70-79,M,Metro Heart Institute (Urban Tertiary),160,205,0.011,T-Wave Inversion,Moderate
+CARD-01499,60-69,M,Metro Heart Institute (Urban Tertiary),148,175,0.036,ST Elevation,Moderate
+CARD-01500,70-79,M,Metro Heart Institute (Urban Tertiary),118,215,0.182,Normal Sinus,High
+CARD-01501,45-59,M,Metro Heart Institute (Urban Tertiary),121,280,0.191,T-Wave Inversion,Low
+CARD-01502,80+,M,Metro Heart Institute (Urban Tertiary),145,141,0.057,ST Elevation,Moderate
+CARD-01503,80+,M,Metro Heart Institute (Urban Tertiary),150,225,0.063,Left Bundle Branch Block,High
+CARD-01504,80+,M,Metro Heart Institute (Urban Tertiary),145,231,0.01,T-Wave Inversion,Low
+CARD-01505,60-69,M,Metro Heart Institute (Urban Tertiary),130,132,0.022,Left Bundle Branch Block,Low
+CARD-01506,80+,M,Metro Heart Institute (Urban Tertiary),122,245,0.075,ST Elevation,Low
+CARD-01507,80+,M,Metro Heart Institute (Urban Tertiary),133,272,0.051,ST Elevation,Moderate
+CARD-01508,70-79,M,Metro Heart Institute (Urban Tertiary),158,155,0.144,Left Bundle Branch Block,Low
+CARD-01509,80+,M,Metro Heart Institute (Urban Tertiary),167,221,0.02,Left Bundle Branch Block,High
+CARD-01510,70-79,M,Metro Heart Institute (Urban Tertiary),121,221,0.042,Left Bundle Branch Block,High
+CARD-01511,80+,M,Metro Heart Institute (Urban Tertiary),163,321,0.073,Left Bundle Branch Block,Low
+CARD-01512,60-69,M,Metro Heart Institute (Urban Tertiary),130,121,0.043,Normal Sinus,Moderate
+CARD-01513,60-69,M,Metro Heart Institute (Urban Tertiary),169,178,0.015,Left Bundle Branch Block,Low
+CARD-01514,30-44,M,Metro Heart Institute (Urban Tertiary),153,274,0.084,Left Bundle Branch Block,Moderate
+CARD-01515,80+,M,Metro Heart Institute (Urban Tertiary),134,220,0.01,ST Elevation,Moderate
+CARD-01516,80+,M,Metro Heart Institute (Urban Tertiary),131,233,0.01,ST Elevation,High
+CARD-01517,70-79,M,Metro Heart Institute (Urban Tertiary),149,261,0.141,Left Bundle Branch Block,Moderate
+CARD-01518,45-59,M,Metro Heart Institute (Urban Tertiary),151,190,0.067,Normal Sinus,Moderate
+CARD-01519,60-69,M,Metro Heart Institute (Urban Tertiary),154,219,0.037,T-Wave Inversion,Low
+CARD-01520,80+,M,Metro Heart Institute (Urban Tertiary),167,262,0.01,ST Elevation,Moderate
+CARD-01521,30-44,M,Metro Heart Institute (Urban Tertiary),173,163,0.01,ST Elevation,High
+CARD-01522,70-79,M,Metro Heart Institute (Urban Tertiary),124,196,0.078,Left Bundle Branch Block,Low
+CARD-01523,30-44,M,Metro Heart Institute (Urban Tertiary),164,174,0.197,T-Wave Inversion,Moderate
+CARD-01524,70-79,M,Metro Heart Institute (Urban Tertiary),143,210,0.068,Normal Sinus,Low
+CARD-01525,45-59,M,Metro Heart Institute (Urban Tertiary),203,233,0.039,Left Bundle Branch Block,Low
+CARD-01526,70-79,M,Metro Heart Institute (Urban Tertiary),118,205,0.237,T-Wave Inversion,High
+CARD-01527,70-79,M,Metro Heart Institute (Urban Tertiary),150,235,0.111,T-Wave Inversion,Low
+CARD-01528,60-69,M,Metro Heart Institute (Urban Tertiary),177,190,0.154,Left Bundle Branch Block,High
+CARD-01529,30-44,M,Metro Heart Institute (Urban Tertiary),153,251,0.054,ST Elevation,High
+CARD-01530,80+,M,Metro Heart Institute (Urban Tertiary),149,257,0.018,Normal Sinus,High
+CARD-01531,30-44,M,Metro Heart Institute (Urban Tertiary),158,252,0.096,Left Bundle Branch Block,Moderate
+CARD-01532,70-79,M,Metro Heart Institute (Urban Tertiary),111,183,0.047,Normal Sinus,Moderate
+CARD-01533,60-69,M,Metro Heart Institute (Urban Tertiary),94,236,0.199,ST Elevation,Moderate
+CARD-01534,45-59,M,Metro Heart Institute (Urban Tertiary),131,201,0.01,T-Wave Inversion,High
+CARD-01535,80+,M,Metro Heart Institute (Urban Tertiary),132,199,0.221,ST Elevation,High
+CARD-01536,80+,F,Metro Heart Institute (Urban Tertiary),128,207,0.049,Left Bundle Branch Block,Moderate
+CARD-01537,70-79,F,Metro Heart Institute (Urban Tertiary),175,203,0.098,Normal Sinus,Moderate
+CARD-01538,70-79,M,Metro Heart Institute (Urban Tertiary),131,195,0.024,Normal Sinus,Low
+CARD-01539,80+,M,Metro Heart Institute (Urban Tertiary),113,172,0.01,ST Elevation,Low
+CARD-01540,70-79,M,Metro Heart Institute (Urban Tertiary),161,150,0.054,ST Elevation,High
+CARD-01541,60-69,F,Metro Heart Institute (Urban Tertiary),117,207,0.033,T-Wave Inversion,Low
+CARD-01542,80+,M,Metro Heart Institute (Urban Tertiary),133,216,0.026,Normal Sinus,Low
+CARD-01543,80+,M,Metro Heart Institute (Urban Tertiary),150,189,0.029,Left Bundle Branch Block,Low
+CARD-01544,80+,M,Metro Heart Institute (Urban Tertiary),127,233,0.01,ST Elevation,Low
+CARD-01545,70-79,M,Metro Heart Institute (Urban Tertiary),117,224,0.016,Normal Sinus,Moderate
+CARD-01546,80+,M,Metro Heart Institute (Urban Tertiary),151,249,0.051,T-Wave Inversion,Low
+CARD-01547,45-59,M,Metro Heart Institute (Urban Tertiary),136,253,0.01,ST Elevation,Low
+CARD-01548,70-79,M,Metro Heart Institute (Urban Tertiary),118,120,0.079,T-Wave Inversion,High
+CARD-01549,70-79,M,Metro Heart Institute (Urban Tertiary),127,233,0.177,Left Bundle Branch Block,Moderate
+CARD-01550,70-79,M,Metro Heart Institute (Urban Tertiary),130,235,0.111,ST Elevation,Low
+CARD-01551,45-59,M,Metro Heart Institute (Urban Tertiary),149,196,0.01,Left Bundle Branch Block,Moderate
+CARD-01552,80+,M,Metro Heart Institute (Urban Tertiary),152,254,0.026,Normal Sinus,High
+CARD-01553,45-59,M,Metro Heart Institute (Urban Tertiary),127,200,0.013,ST Elevation,Low
+CARD-01554,60-69,M,Metro Heart Institute (Urban Tertiary),123,211,0.3,Left Bundle Branch Block,Low
+CARD-01555,70-79,M,Metro Heart Institute (Urban Tertiary),140,179,0.093,Left Bundle Branch Block,Moderate
+CARD-01556,60-69,M,Metro Heart Institute (Urban Tertiary),151,254,0.068,Left Bundle Branch Block,Moderate
+CARD-01557,70-79,M,Metro Heart Institute (Urban Tertiary),148,259,0.016,T-Wave Inversion,High
+CARD-01558,60-69,M,Metro Heart Institute (Urban Tertiary),134,182,0.161,Normal Sinus,High
+CARD-01559,60-69,F,Metro Heart Institute (Urban Tertiary),146,221,0.032,Normal Sinus,Low
+CARD-01560,70-79,M,Metro Heart Institute (Urban Tertiary),122,234,0.165,Left Bundle Branch Block,Moderate
+CARD-01561,70-79,M,Metro Heart Institute (Urban Tertiary),145,222,0.014,ST Elevation,Moderate
+CARD-01562,60-69,M,Metro Heart Institute (Urban Tertiary),130,266,0.033,Normal Sinus,Low
+CARD-01563,30-44,M,Metro Heart Institute (Urban Tertiary),161,264,0.052,T-Wave Inversion,High
+CARD-01564,80+,M,Metro Heart Institute (Urban Tertiary),171,235,0.152,Left Bundle Branch Block,Low
+CARD-01565,30-44,M,Metro Heart Institute (Urban Tertiary),135,261,0.09,Normal Sinus,Moderate
+CARD-01566,45-59,M,Metro Heart Institute (Urban Tertiary),122,212,0.142,Left Bundle Branch Block,High
+CARD-01567,60-69,M,Metro Heart Institute (Urban Tertiary),132,307,0.01,T-Wave Inversion,Moderate
+CARD-01568,70-79,F,Metro Heart Institute (Urban Tertiary),140,263,0.167,Left Bundle Branch Block,Low
+CARD-01569,70-79,F,Metro Heart Institute (Urban Tertiary),160,154,0.123,ST Elevation,High
+CARD-01570,80+,M,Metro Heart Institute (Urban Tertiary),160,277,0.058,Normal Sinus,Low
+CARD-01571,60-69,M,Metro Heart Institute (Urban Tertiary),125,239,0.134,Left Bundle Branch Block,Moderate
+CARD-01572,80+,M,Metro Heart Institute (Urban Tertiary),137,251,0.212,Left Bundle Branch Block,High
+CARD-01573,80+,M,Metro Heart Institute (Urban Tertiary),106,168,0.017,ST Elevation,Moderate
+CARD-01574,30-44,F,Metro Heart Institute (Urban Tertiary),108,206,0.138,T-Wave Inversion,Low
+CARD-01575,60-69,M,Metro Heart Institute (Urban Tertiary),171,300,0.073,T-Wave Inversion,Moderate
+CARD-01576,70-79,M,Metro Heart Institute (Urban Tertiary),122,177,0.034,Normal Sinus,Low
+CARD-01577,70-79,M,Metro Heart Institute (Urban Tertiary),124,206,0.096,T-Wave Inversion,Moderate
+CARD-01578,60-69,M,Metro Heart Institute (Urban Tertiary),133,207,0.111,ST Elevation,Low
+CARD-01579,30-44,M,Metro Heart Institute (Urban Tertiary),162,120,0.302,Left Bundle Branch Block,Moderate
+CARD-01580,80+,M,Metro Heart Institute (Urban Tertiary),141,192,0.023,Left Bundle Branch Block,High
+CARD-01581,60-69,F,Metro Heart Institute (Urban Tertiary),163,164,0.035,Left Bundle Branch Block,Moderate
+CARD-01582,60-69,F,Metro Heart Institute (Urban Tertiary),116,266,0.061,ST Elevation,High
+CARD-01583,80+,M,Metro Heart Institute (Urban Tertiary),132,202,0.132,ST Elevation,Moderate
+CARD-01584,80+,M,Metro Heart Institute (Urban Tertiary),145,183,0.027,Left Bundle Branch Block,High
+CARD-01585,70-79,M,Metro Heart Institute (Urban Tertiary),128,171,0.06,T-Wave Inversion,High
+CARD-01586,60-69,M,Metro Heart Institute (Urban Tertiary),121,202,0.128,Left Bundle Branch Block,Low
+CARD-01587,80+,M,Metro Heart Institute (Urban Tertiary),144,293,0.074,ST Elevation,Low
+CARD-01588,30-44,M,Metro Heart Institute (Urban Tertiary),150,218,0.211,T-Wave Inversion,High
+CARD-01589,70-79,M,Metro Heart Institute (Urban Tertiary),154,211,0.021,ST Elevation,Moderate
+CARD-01590,60-69,M,Metro Heart Institute (Urban Tertiary),128,241,0.044,Normal Sinus,High
+CARD-01591,80+,M,Metro Heart Institute (Urban Tertiary),155,217,0.01,Normal Sinus,High
+CARD-01592,80+,M,Metro Heart Institute (Urban Tertiary),137,211,0.242,T-Wave Inversion,High
+CARD-01593,70-79,F,Metro Heart Institute (Urban Tertiary),200,264,0.065,ST Elevation,Moderate
+CARD-01594,45-59,M,Metro Heart Institute (Urban Tertiary),153,243,0.347,T-Wave Inversion,Moderate
+CARD-01595,60-69,M,Metro Heart Institute (Urban Tertiary),119,215,0.01,T-Wave Inversion,High
+CARD-01596,60-69,M,Metro Heart Institute (Urban Tertiary),112,190,0.049,Left Bundle Branch Block,High
+CARD-01597,80+,M,Metro Heart Institute (Urban Tertiary),142,271,0.048,T-Wave Inversion,Low
+CARD-01598,80+,M,Metro Heart Institute (Urban Tertiary),184,159,0.238,Left Bundle Branch Block,High
+CARD-01599,80+,M,Metro Heart Institute (Urban Tertiary),141,215,0.105,Left Bundle Branch Block,High
+CARD-01600,80+,M,Metro Heart Institute (Urban Tertiary),126,234,0.026,ST Elevation,High
+CARD-01601,70-79,M,Metro Heart Institute (Urban Tertiary),161,211,0.199,Left Bundle Branch Block,High
+CARD-01602,60-69,M,Metro Heart Institute (Urban Tertiary),111,211,0.01,T-Wave Inversion,Moderate
+CARD-01603,60-69,M,Metro Heart Institute (Urban Tertiary),117,238,0.016,Normal Sinus,Low
+CARD-01604,45-59,M,Metro Heart Institute (Urban Tertiary),167,224,0.191,T-Wave Inversion,Low
+CARD-01605,30-44,M,Metro Heart Institute (Urban Tertiary),123,247,0.107,Left Bundle Branch Block,Low
+CARD-01606,60-69,M,Metro Heart Institute (Urban Tertiary),129,225,0.317,ST Elevation,Low
+CARD-01607,70-79,F,Metro Heart Institute (Urban Tertiary),112,175,0.034,Normal Sinus,Moderate
+CARD-01608,80+,F,Metro Heart Institute (Urban Tertiary),141,257,0.08,ST Elevation,Low
+CARD-01609,60-69,M,Metro Heart Institute (Urban Tertiary),152,213,0.113,ST Elevation,Low
+CARD-01610,60-69,M,Metro Heart Institute (Urban Tertiary),148,215,0.062,Normal Sinus,Low
+CARD-01611,60-69,M,Metro Heart Institute (Urban Tertiary),142,213,0.194,Normal Sinus,High
+CARD-01612,70-79,M,Metro Heart Institute (Urban Tertiary),134,168,0.01,Normal Sinus,Low
+CARD-01613,80+,F,Metro Heart Institute (Urban Tertiary),127,179,0.019,Left Bundle Branch Block,High
+CARD-01614,60-69,M,Metro Heart Institute (Urban Tertiary),155,225,0.166,T-Wave Inversion,Low
+CARD-01615,70-79,M,Metro Heart Institute (Urban Tertiary),131,242,0.075,Normal Sinus,High
+CARD-01616,70-79,M,Metro Heart Institute (Urban Tertiary),156,146,0.144,ST Elevation,High
+CARD-01617,60-69,F,Metro Heart Institute (Urban Tertiary),132,300,0.096,Left Bundle Branch Block,Moderate
+CARD-01618,80+,M,Metro Heart Institute (Urban Tertiary),154,231,0.077,ST Elevation,Low
+CARD-01619,80+,M,Metro Heart Institute (Urban Tertiary),144,197,0.238,T-Wave Inversion,High
+CARD-01620,60-69,M,Metro Heart Institute (Urban Tertiary),144,200,0.151,Normal Sinus,Moderate
+CARD-01621,60-69,M,Metro Heart Institute (Urban Tertiary),107,220,0.01,Normal Sinus,Moderate
+CARD-01622,70-79,M,Metro Heart Institute (Urban Tertiary),134,229,0.066,Left Bundle Branch Block,Moderate
+CARD-01623,80+,M,Metro Heart Institute (Urban Tertiary),144,209,0.13,Normal Sinus,Moderate
+CARD-01624,70-79,M,Metro Heart Institute (Urban Tertiary),133,212,0.01,Left Bundle Branch Block,Moderate
+CARD-01625,80+,M,Metro Heart Institute (Urban Tertiary),142,207,0.187,Left Bundle Branch Block,Moderate
+CARD-01626,60-69,M,Metro Heart Institute (Urban Tertiary),170,233,0.022,ST Elevation,Moderate
+CARD-01627,70-79,M,Metro Heart Institute (Urban Tertiary),144,178,0.08,Normal Sinus,Moderate
+CARD-01628,45-59,M,Metro Heart Institute (Urban Tertiary),136,170,0.01,Left Bundle Branch Block,Low
+CARD-01629,80+,M,Metro Heart Institute (Urban Tertiary),132,204,0.223,ST Elevation,Moderate
+CARD-01630,80+,M,Metro Heart Institute (Urban Tertiary),195,192,0.151,ST Elevation,Moderate
+CARD-01631,80+,M,Metro Heart Institute (Urban Tertiary),113,246,0.223,Left Bundle Branch Block,Low
+CARD-01632,60-69,M,Metro Heart Institute (Urban Tertiary),129,266,0.01,ST Elevation,High
+CARD-01633,80+,M,Metro Heart Institute (Urban Tertiary),138,208,0.013,Normal Sinus,Moderate
+CARD-01634,80+,M,Metro Heart Institute (Urban Tertiary),157,233,0.414,Left Bundle Branch Block,High
+CARD-01635,80+,M,Metro Heart Institute (Urban Tertiary),138,293,0.104,Left Bundle Branch Block,Low
+CARD-01636,80+,M,Metro Heart Institute (Urban Tertiary),120,251,0.159,Left Bundle Branch Block,Moderate
+CARD-01637,60-69,M,Metro Heart Institute (Urban Tertiary),146,222,0.018,Normal Sinus,Low
+CARD-01638,70-79,M,Metro Heart Institute (Urban Tertiary),154,228,0.064,Left Bundle Branch Block,High
+CARD-01639,60-69,M,Metro Heart Institute (Urban Tertiary),148,215,0.061,Left Bundle Branch Block,Low
+CARD-01640,60-69,M,Metro Heart Institute (Urban Tertiary),190,159,0.088,T-Wave Inversion,Low
+CARD-01641,70-79,F,Metro Heart Institute (Urban Tertiary),126,222,0.039,T-Wave Inversion,High
+CARD-01642,45-59,M,Metro Heart Institute (Urban Tertiary),124,190,0.01,Left Bundle Branch Block,Moderate
+CARD-01643,80+,M,Metro Heart Institute (Urban Tertiary),171,185,0.06,ST Elevation,Moderate
+CARD-01644,60-69,M,Metro Heart Institute (Urban Tertiary),132,242,0.067,Normal Sinus,High
+CARD-01645,80+,M,Metro Heart Institute (Urban Tertiary),109,209,0.147,ST Elevation,Moderate
+CARD-01646,70-79,M,Metro Heart Institute (Urban Tertiary),169,159,0.185,ST Elevation,Moderate
+CARD-01647,80+,M,Metro Heart Institute (Urban Tertiary),149,195,0.196,Left Bundle Branch Block,Moderate
+CARD-01648,60-69,M,Metro Heart Institute (Urban Tertiary),178,179,0.211,T-Wave Inversion,High
+CARD-01649,60-69,M,Metro Heart Institute (Urban Tertiary),138,244,0.01,Normal Sinus,High
+CARD-01650,70-79,M,Metro Heart Institute (Urban Tertiary),127,205,0.104,Normal Sinus,Moderate
+CARD-01651,60-69,M,Metro Heart Institute (Urban Tertiary),155,173,0.048,ST Elevation,Low
+CARD-01652,60-69,M,Metro Heart Institute (Urban Tertiary),128,217,0.013,Normal Sinus,High
+CARD-01653,60-69,M,Metro Heart Institute (Urban Tertiary),118,184,0.377,T-Wave Inversion,Moderate
+CARD-01654,60-69,M,Metro Heart Institute (Urban Tertiary),134,180,0.108,ST Elevation,Low
+CARD-01655,60-69,M,Metro Heart Institute (Urban Tertiary),127,184,0.051,ST Elevation,High
+CARD-01656,70-79,M,Metro Heart Institute (Urban Tertiary),159,226,0.08,Normal Sinus,Low
+CARD-01657,80+,M,Metro Heart Institute (Urban Tertiary),116,174,0.085,ST Elevation,Low
+CARD-01658,60-69,M,Metro Heart Institute (Urban Tertiary),165,238,0.151,Normal Sinus,Low
+CARD-01659,80+,F,Metro Heart Institute (Urban Tertiary),131,186,0.187,T-Wave Inversion,Low
+CARD-01660,70-79,M,Metro Heart Institute (Urban Tertiary),150,207,0.03,Normal Sinus,Low
+CARD-01661,60-69,M,Metro Heart Institute (Urban Tertiary),164,267,0.067,ST Elevation,Moderate
+CARD-01662,80+,F,Metro Heart Institute (Urban Tertiary),134,240,0.01,Normal Sinus,Moderate
+CARD-01663,60-69,M,Metro Heart Institute (Urban Tertiary),171,233,0.01,T-Wave Inversion,Low
+CARD-01664,70-79,F,Metro Heart Institute (Urban Tertiary),144,284,0.309,Normal Sinus,High
+CARD-01665,70-79,M,Metro Heart Institute (Urban Tertiary),175,210,0.058,Normal Sinus,Moderate
+CARD-01666,60-69,M,Metro Heart Institute (Urban Tertiary),128,155,0.01,Left Bundle Branch Block,Moderate
+CARD-01667,80+,F,Metro Heart Institute (Urban Tertiary),123,224,0.042,Normal Sinus,High
+CARD-01668,80+,M,Metro Heart Institute (Urban Tertiary),129,207,0.083,T-Wave Inversion,High
+CARD-01669,60-69,M,Metro Heart Institute (Urban Tertiary),135,315,0.136,Left Bundle Branch Block,Moderate
+CARD-01670,70-79,M,Metro Heart Institute (Urban Tertiary),137,194,0.027,T-Wave Inversion,Low
+CARD-01671,70-79,M,Metro Heart Institute (Urban Tertiary),144,202,0.072,Normal Sinus,Moderate
+CARD-01672,80+,M,Metro Heart Institute (Urban Tertiary),124,181,0.036,ST Elevation,Moderate
+CARD-01673,80+,M,Metro Heart Institute (Urban Tertiary),120,245,0.01,Normal Sinus,Low
+CARD-01674,60-69,F,Metro Heart Institute (Urban Tertiary),109,222,0.01,Normal Sinus,Moderate
+CARD-01675,80+,M,Metro Heart Institute (Urban Tertiary),154,208,0.198,Left Bundle Branch Block,Low
+CARD-01676,70-79,M,Metro Heart Institute (Urban Tertiary),161,177,0.026,ST Elevation,High
+CARD-01677,60-69,M,Metro Heart Institute (Urban Tertiary),128,171,0.01,T-Wave Inversion,Low
+CARD-01678,70-79,M,Metro Heart Institute (Urban Tertiary),141,253,0.046,Left Bundle Branch Block,Low
+CARD-01679,80+,M,Metro Heart Institute (Urban Tertiary),138,216,0.23,ST Elevation,High
+CARD-01680,80+,F,Metro Heart Institute (Urban Tertiary),122,279,0.01,ST Elevation,High
+CARD-01681,60-69,M,Metro Heart Institute (Urban Tertiary),133,120,0.028,Left Bundle Branch Block,High
+CARD-01682,60-69,F,Metro Heart Institute (Urban Tertiary),143,221,0.029,Normal Sinus,Moderate
+CARD-01683,70-79,M,Metro Heart Institute (Urban Tertiary),131,203,0.188,T-Wave Inversion,High
+CARD-01684,80+,M,Metro Heart Institute (Urban Tertiary),153,209,0.199,T-Wave Inversion,Moderate
+CARD-01685,30-44,M,Metro Heart Institute (Urban Tertiary),140,198,0.133,ST Elevation,High
+CARD-01686,80+,M,Metro Heart Institute (Urban Tertiary),117,226,0.04,Normal Sinus,High
+CARD-01687,45-59,F,Metro Heart Institute (Urban Tertiary),123,141,0.01,Normal Sinus,Low
+CARD-01688,80+,M,Metro Heart Institute (Urban Tertiary),170,213,0.01,Normal Sinus,High
+CARD-01689,60-69,F,Metro Heart Institute (Urban Tertiary),184,233,0.082,Normal Sinus,Low
+CARD-01690,80+,F,Metro Heart Institute (Urban Tertiary),130,218,0.086,Left Bundle Branch Block,Low
+CARD-01691,60-69,M,Metro Heart Institute (Urban Tertiary),131,255,0.053,T-Wave Inversion,Moderate
+CARD-01692,70-79,M,Metro Heart Institute (Urban Tertiary),112,186,0.1,Normal Sinus,High
+CARD-01693,60-69,M,Metro Heart Institute (Urban Tertiary),152,261,0.01,Left Bundle Branch Block,High
+CARD-01694,45-59,M,Metro Heart Institute (Urban Tertiary),133,202,0.017,T-Wave Inversion,High
+CARD-01695,60-69,F,Metro Heart Institute (Urban Tertiary),129,212,0.077,Normal Sinus,High
+CARD-01696,70-79,M,Metro Heart Institute (Urban Tertiary),94,222,0.123,T-Wave Inversion,Low
+CARD-01697,80+,M,Metro Heart Institute (Urban Tertiary),164,218,0.014,Normal Sinus,Low
+CARD-01698,80+,M,Metro Heart Institute (Urban Tertiary),137,138,0.014,ST Elevation,Moderate
+CARD-01699,80+,F,Metro Heart Institute (Urban Tertiary),153,208,0.01,T-Wave Inversion,Moderate
+CARD-01700,60-69,M,Metro Heart Institute (Urban Tertiary),106,208,0.055,Left Bundle Branch Block,Moderate
+CARD-01701,60-69,M,Metro Heart Institute (Urban Tertiary),159,243,0.012,Left Bundle Branch Block,High
+CARD-01702,80+,M,Metro Heart Institute (Urban Tertiary),169,204,0.11,Normal Sinus,Moderate
+CARD-01703,70-79,M,Metro Heart Institute (Urban Tertiary),123,176,0.061,Normal Sinus,Low
+CARD-01704,60-69,M,Metro Heart Institute (Urban Tertiary),114,239,0.104,Normal Sinus,Moderate
+CARD-01705,60-69,M,Metro Heart Institute (Urban Tertiary),161,215,0.056,T-Wave Inversion,High
+CARD-01706,80+,M,Metro Heart Institute (Urban Tertiary),151,192,0.034,Normal Sinus,Low
+CARD-01707,60-69,M,Metro Heart Institute (Urban Tertiary),150,216,0.028,ST Elevation,Moderate
+CARD-01708,70-79,M,Metro Heart Institute (Urban Tertiary),140,278,0.321,Normal Sinus,Low
+CARD-01709,60-69,M,Metro Heart Institute (Urban Tertiary),133,153,0.019,ST Elevation,High
+CARD-01710,60-69,M,Metro Heart Institute (Urban Tertiary),153,249,0.345,T-Wave Inversion,Moderate
+CARD-01711,70-79,M,Metro Heart Institute (Urban Tertiary),169,222,0.036,T-Wave Inversion,Low
+CARD-01712,60-69,M,Metro Heart Institute (Urban Tertiary),155,260,0.172,Normal Sinus,Moderate
+CARD-01713,80+,F,Metro Heart Institute (Urban Tertiary),170,211,0.105,Normal Sinus,High
+CARD-01714,80+,M,Metro Heart Institute (Urban Tertiary),153,247,0.259,Normal Sinus,Low
+CARD-01715,70-79,M,Metro Heart Institute (Urban Tertiary),165,291,0.027,T-Wave Inversion,Low
+CARD-01716,70-79,M,Metro Heart Institute (Urban Tertiary),146,165,0.043,T-Wave Inversion,High
+CARD-01717,60-69,M,Metro Heart Institute (Urban Tertiary),132,226,0.015,ST Elevation,High
+CARD-01718,80+,M,Metro Heart Institute (Urban Tertiary),150,214,0.106,T-Wave Inversion,Low
+CARD-01719,70-79,M,Metro Heart Institute (Urban Tertiary),92,225,0.01,Left Bundle Branch Block,Low
+CARD-01720,60-69,M,Metro Heart Institute (Urban Tertiary),175,245,0.022,T-Wave Inversion,Low
+CARD-01721,70-79,M,Metro Heart Institute (Urban Tertiary),145,218,0.042,T-Wave Inversion,Moderate
+CARD-01722,70-79,M,Metro Heart Institute (Urban Tertiary),141,188,0.17,Normal Sinus,Moderate
+CARD-01723,60-69,M,Metro Heart Institute (Urban Tertiary),121,238,0.01,ST Elevation,High
+CARD-01724,60-69,F,Metro Heart Institute (Urban Tertiary),135,196,0.065,ST Elevation,Low
+CARD-01725,60-69,M,Metro Heart Institute (Urban Tertiary),156,175,0.126,Normal Sinus,High
+CARD-01726,80+,M,Metro Heart Institute (Urban Tertiary),159,165,0.042,Left Bundle Branch Block,High
+CARD-01727,80+,M,Metro Heart Institute (Urban Tertiary),171,279,0.016,Left Bundle Branch Block,High
+CARD-01728,60-69,M,Metro Heart Institute (Urban Tertiary),146,246,0.018,Normal Sinus,Moderate
+CARD-01729,60-69,M,Metro Heart Institute (Urban Tertiary),182,129,0.056,Normal Sinus,Moderate
+CARD-01730,70-79,F,Metro Heart Institute (Urban Tertiary),157,205,0.023,T-Wave Inversion,High
+CARD-01731,45-59,M,Metro Heart Institute (Urban Tertiary),141,223,0.055,T-Wave Inversion,High
+CARD-01732,80+,M,Metro Heart Institute (Urban Tertiary),132,197,0.151,Left Bundle Branch Block,Moderate
+CARD-01733,60-69,M,Metro Heart Institute (Urban Tertiary),128,254,0.143,Left Bundle Branch Block,High
+CARD-01734,60-69,M,Metro Heart Institute (Urban Tertiary),161,175,0.148,ST Elevation,Moderate
+CARD-01735,60-69,M,Metro Heart Institute (Urban Tertiary),141,328,0.027,T-Wave Inversion,Moderate
+CARD-01736,80+,F,Metro Heart Institute (Urban Tertiary),132,234,0.028,ST Elevation,Low
+CARD-01737,70-79,F,Metro Heart Institute (Urban Tertiary),117,270,0.131,ST Elevation,Low
+CARD-01738,60-69,M,Metro Heart Institute (Urban Tertiary),140,218,0.031,ST Elevation,Moderate
+CARD-01739,80+,M,Metro Heart Institute (Urban Tertiary),128,153,0.01,ST Elevation,Low
+CARD-01740,30-44,M,Metro Heart Institute (Urban Tertiary),105,206,0.01,Left Bundle Branch Block,High
+CARD-01741,60-69,M,Metro Heart Institute (Urban Tertiary),152,257,0.01,Left Bundle Branch Block,Low
+CARD-01742,60-69,M,Metro Heart Institute (Urban Tertiary),185,195,0.015,T-Wave Inversion,Moderate
+CARD-01743,80+,M,Metro Heart Institute (Urban Tertiary),134,254,0.156,T-Wave Inversion,High
+CARD-01744,70-79,M,Metro Heart Institute (Urban Tertiary),172,197,0.12,ST Elevation,High
+CARD-01745,80+,M,Metro Heart Institute (Urban Tertiary),152,216,0.026,Normal Sinus,High
+CARD-01746,45-59,M,Metro Heart Institute (Urban Tertiary),146,231,0.27,ST Elevation,Moderate
+CARD-01747,80+,M,Metro Heart Institute (Urban Tertiary),129,205,0.046,ST Elevation,Low
+CARD-01748,60-69,M,Metro Heart Institute (Urban Tertiary),157,171,0.015,Left Bundle Branch Block,Low
+CARD-01749,70-79,M,Metro Heart Institute (Urban Tertiary),153,249,0.03,Normal Sinus,High
+CARD-01750,60-69,M,Metro Heart Institute (Urban Tertiary),140,235,0.01,Left Bundle Branch Block,Low
+CARD-01751,60-69,M,Metro Heart Institute (Urban Tertiary),166,186,0.063,T-Wave Inversion,High
+CARD-01752,30-44,M,Metro Heart Institute (Urban Tertiary),156,197,0.147,ST Elevation,High
+CARD-01753,60-69,F,Metro Heart Institute (Urban Tertiary),139,264,0.041,T-Wave Inversion,Moderate
+CARD-01754,60-69,M,Metro Heart Institute (Urban Tertiary),184,186,0.011,ST Elevation,High
+CARD-01755,60-69,M,Metro Heart Institute (Urban Tertiary),120,219,0.01,Left Bundle Branch Block,Moderate
+CARD-01756,80+,M,Metro Heart Institute (Urban Tertiary),115,325,0.01,Normal Sinus,High
+CARD-01757,60-69,M,Metro Heart Institute (Urban Tertiary),133,254,0.015,ST Elevation,Low
+CARD-01758,45-59,M,Metro Heart Institute (Urban Tertiary),162,172,0.02,ST Elevation,Low
+CARD-01759,70-79,M,Metro Heart Institute (Urban Tertiary),108,252,0.107,Left Bundle Branch Block,Moderate
+CARD-01760,60-69,M,Metro Heart Institute (Urban Tertiary),127,217,0.044,ST Elevation,Moderate
+CARD-01761,60-69,M,Metro Heart Institute (Urban Tertiary),137,275,0.01,Normal Sinus,Moderate
+CARD-01762,70-79,M,Metro Heart Institute (Urban Tertiary),153,171,0.037,Left Bundle Branch Block,Low
+CARD-01763,30-44,M,Metro Heart Institute (Urban Tertiary),127,284,0.034,T-Wave Inversion,High
+CARD-01764,70-79,M,Metro Heart Institute (Urban Tertiary),151,257,0.079,Left Bundle Branch Block,Moderate
+CARD-01765,30-44,M,Metro Heart Institute (Urban Tertiary),138,259,0.04,ST Elevation,Low
+CARD-01766,80+,M,Metro Heart Institute (Urban Tertiary),120,206,0.049,ST Elevation,High
+CARD-01767,80+,M,Metro Heart Institute (Urban Tertiary),149,146,0.177,Normal Sinus,Moderate
+CARD-01768,60-69,M,Metro Heart Institute (Urban Tertiary),163,199,0.01,ST Elevation,High
+CARD-01769,60-69,M,Metro Heart Institute (Urban Tertiary),138,227,0.058,Normal Sinus,Moderate
+CARD-01770,45-59,M,Metro Heart Institute (Urban Tertiary),153,155,0.15,Normal Sinus,High
+CARD-01771,80+,M,Metro Heart Institute (Urban Tertiary),139,209,0.013,Normal Sinus,Low
+CARD-01772,60-69,F,Metro Heart Institute (Urban Tertiary),130,289,0.1,Normal Sinus,Moderate
+CARD-01773,70-79,M,Metro Heart Institute (Urban Tertiary),146,225,0.061,Left Bundle Branch Block,Moderate
+CARD-01774,60-69,F,Metro Heart Institute (Urban Tertiary),152,234,0.028,Left Bundle Branch Block,Low
+CARD-01775,30-44,M,Metro Heart Institute (Urban Tertiary),109,150,0.01,Left Bundle Branch Block,Moderate
+CARD-01776,70-79,M,Metro Heart Institute (Urban Tertiary),138,240,0.068,T-Wave Inversion,Moderate
+CARD-01777,70-79,M,Metro Heart Institute (Urban Tertiary),152,170,0.133,Left Bundle Branch Block,Low
+CARD-01778,60-69,M,Metro Heart Institute (Urban Tertiary),117,232,0.236,ST Elevation,High
+CARD-01779,80+,M,Metro Heart Institute (Urban Tertiary),115,203,0.153,Left Bundle Branch Block,Low
+CARD-01780,60-69,M,Metro Heart Institute (Urban Tertiary),146,155,0.324,Left Bundle Branch Block,Low
+CARD-01781,60-69,M,Metro Heart Institute (Urban Tertiary),114,153,0.016,T-Wave Inversion,Low
+CARD-01782,80+,M,Metro Heart Institute (Urban Tertiary),152,234,0.098,ST Elevation,High
+CARD-01783,80+,M,Metro Heart Institute (Urban Tertiary),141,207,0.087,T-Wave Inversion,Moderate
+CARD-01784,80+,M,Metro Heart Institute (Urban Tertiary),134,167,0.022,Normal Sinus,High
+CARD-01785,30-44,M,Metro Heart Institute (Urban Tertiary),143,213,0.076,Left Bundle Branch Block,Low
+CARD-01786,80+,M,Metro Heart Institute (Urban Tertiary),117,213,0.058,Normal Sinus,High
+CARD-01787,70-79,M,Metro Heart Institute (Urban Tertiary),135,204,0.05,ST Elevation,Low
+CARD-01788,60-69,M,Metro Heart Institute (Urban Tertiary),133,210,0.165,T-Wave Inversion,Moderate
+CARD-01789,70-79,F,Metro Heart Institute (Urban Tertiary),116,193,0.212,Normal Sinus,Moderate
+CARD-01790,70-79,M,Metro Heart Institute (Urban Tertiary),143,239,0.234,ST Elevation,Low
+CARD-01791,60-69,M,Metro Heart Institute (Urban Tertiary),137,152,0.08,T-Wave Inversion,High
+CARD-01792,70-79,M,Metro Heart Institute (Urban Tertiary),129,246,0.026,T-Wave Inversion,Moderate
+CARD-01793,70-79,M,Metro Heart Institute (Urban Tertiary),138,179,0.038,T-Wave Inversion,Moderate
+CARD-01794,80+,M,Metro Heart Institute (Urban Tertiary),148,206,0.045,T-Wave Inversion,High
+CARD-01795,45-59,M,Metro Heart Institute (Urban Tertiary),152,236,0.052,ST Elevation,Moderate
+CARD-01796,80+,F,Metro Heart Institute (Urban Tertiary),112,235,0.032,Left Bundle Branch Block,Moderate
+CARD-01797,45-59,M,Metro Heart Institute (Urban Tertiary),145,223,0.108,Normal Sinus,Moderate
+CARD-01798,60-69,M,Metro Heart Institute (Urban Tertiary),143,237,0.216,ST Elevation,Moderate
+CARD-01799,80+,M,Metro Heart Institute (Urban Tertiary),144,142,0.242,Normal Sinus,High
+CARD-01800,80+,M,Metro Heart Institute (Urban Tertiary),149,172,0.098,T-Wave Inversion,High
+CARD-01801,70-79,M,Metro Heart Institute (Urban Tertiary),146,243,0.098,ST Elevation,Moderate
+CARD-01802,70-79,M,Metro Heart Institute (Urban Tertiary),156,149,0.04,Left Bundle Branch Block,Moderate
+CARD-01803,60-69,M,Metro Heart Institute (Urban Tertiary),104,183,0.014,Normal Sinus,Moderate
+CARD-01804,60-69,M,Metro Heart Institute (Urban Tertiary),179,226,0.05,T-Wave Inversion,High
+CARD-01805,60-69,M,Metro Heart Institute (Urban Tertiary),138,235,0.059,Left Bundle Branch Block,Low
+CARD-01806,80+,F,Metro Heart Institute (Urban Tertiary),131,272,0.013,T-Wave Inversion,High
+CARD-01807,60-69,M,Metro Heart Institute (Urban Tertiary),128,218,0.013,Left Bundle Branch Block,Low
+CARD-01808,70-79,M,Metro Heart Institute (Urban Tertiary),130,220,0.133,ST Elevation,High
+CARD-01809,70-79,M,Metro Heart Institute (Urban Tertiary),177,213,0.097,ST Elevation,High
+CARD-01810,80+,M,Metro Heart Institute (Urban Tertiary),169,197,0.32,Normal Sinus,Low
+CARD-01811,60-69,M,Metro Heart Institute (Urban Tertiary),146,258,0.098,Left Bundle Branch Block,High
+CARD-01812,30-44,M,Metro Heart Institute (Urban Tertiary),140,162,0.01,Normal Sinus,Low
+CARD-01813,60-69,M,Metro Heart Institute (Urban Tertiary),164,171,0.029,T-Wave Inversion,Moderate
+CARD-01814,80+,M,Metro Heart Institute (Urban Tertiary),135,191,0.01,T-Wave Inversion,High
+CARD-01815,80+,F,Metro Heart Institute (Urban Tertiary),149,234,0.332,Left Bundle Branch Block,Moderate
+CARD-01816,80+,M,Metro Heart Institute (Urban Tertiary),112,227,0.01,Left Bundle Branch Block,Low
+CARD-01817,60-69,M,Metro Heart Institute (Urban Tertiary),175,289,0.096,Normal Sinus,High
+CARD-01818,80+,M,Metro Heart Institute (Urban Tertiary),125,239,0.01,ST Elevation,Low
+CARD-01819,60-69,F,Metro Heart Institute (Urban Tertiary),155,204,0.157,Left Bundle Branch Block,Moderate
+CARD-01820,60-69,M,Metro Heart Institute (Urban Tertiary),142,222,0.01,Left Bundle Branch Block,Low
+CARD-01821,30-44,M,Metro Heart Institute (Urban Tertiary),153,208,0.065,T-Wave Inversion,Low
+CARD-01822,30-44,M,Metro Heart Institute (Urban Tertiary),146,224,0.031,Normal Sinus,Moderate
+CARD-01823,60-69,M,Metro Heart Institute (Urban Tertiary),156,210,0.04,Normal Sinus,Low
+CARD-01824,80+,F,Metro Heart Institute (Urban Tertiary),152,187,0.035,ST Elevation,High
+CARD-01825,70-79,M,Metro Heart Institute (Urban Tertiary),123,228,0.112,Left Bundle Branch Block,High
+CARD-01826,70-79,M,Metro Heart Institute (Urban Tertiary),103,203,0.019,Normal Sinus,High
+CARD-01827,30-44,M,Metro Heart Institute (Urban Tertiary),133,211,0.01,ST Elevation,Moderate
+CARD-01828,60-69,M,Metro Heart Institute (Urban Tertiary),156,256,0.135,Left Bundle Branch Block,Low
+CARD-01829,60-69,F,Metro Heart Institute (Urban Tertiary),173,242,0.033,Left Bundle Branch Block,High
+CARD-01830,80+,M,Metro Heart Institute (Urban Tertiary),127,150,0.01,Left Bundle Branch Block,Low
+CARD-01831,80+,F,Metro Heart Institute (Urban Tertiary),137,242,0.068,ST Elevation,High
+CARD-01832,60-69,M,Metro Heart Institute (Urban Tertiary),140,208,0.028,T-Wave Inversion,Low
+CARD-01833,45-59,M,Metro Heart Institute (Urban Tertiary),137,205,0.01,ST Elevation,Low
+CARD-01834,80+,M,Metro Heart Institute (Urban Tertiary),164,259,0.202,Left Bundle Branch Block,Low
+CARD-01835,80+,M,Metro Heart Institute (Urban Tertiary),103,212,0.018,ST Elevation,Low
+CARD-01836,80+,M,Metro Heart Institute (Urban Tertiary),139,192,0.01,ST Elevation,Moderate
+CARD-01837,70-79,M,Metro Heart Institute (Urban Tertiary),123,169,0.056,Normal Sinus,High
+CARD-01838,70-79,M,Metro Heart Institute (Urban Tertiary),124,218,0.016,Normal Sinus,Low
+CARD-01839,80+,M,Metro Heart Institute (Urban Tertiary),158,248,0.154,ST Elevation,Moderate
+CARD-01840,60-69,M,Metro Heart Institute (Urban Tertiary),155,270,0.099,ST Elevation,Low
+CARD-01841,70-79,M,Metro Heart Institute (Urban Tertiary),108,197,0.011,Normal Sinus,Low
+CARD-01842,80+,M,Metro Heart Institute (Urban Tertiary),130,279,0.152,ST Elevation,High
+CARD-01843,60-69,M,Metro Heart Institute (Urban Tertiary),143,260,0.014,Normal Sinus,Moderate
+CARD-01844,70-79,M,Metro Heart Institute (Urban Tertiary),145,252,0.069,T-Wave Inversion,High
+CARD-01845,70-79,M,Metro Heart Institute (Urban Tertiary),136,249,0.01,ST Elevation,Moderate
+CARD-01846,60-69,M,Metro Heart Institute (Urban Tertiary),168,158,0.193,ST Elevation,Low
+CARD-01847,30-44,F,Metro Heart Institute (Urban Tertiary),155,250,0.076,ST Elevation,High
+CARD-01848,80+,M,Metro Heart Institute (Urban Tertiary),149,246,0.166,T-Wave Inversion,Moderate
+CARD-01849,80+,F,Metro Heart Institute (Urban Tertiary),129,225,0.049,ST Elevation,High
+CARD-01850,30-44,M,Metro Heart Institute (Urban Tertiary),121,210,0.418,ST Elevation,High
+CARD-01851,70-79,F,Metro Heart Institute (Urban Tertiary),149,217,0.059,ST Elevation,High
+CARD-01852,70-79,F,Metro Heart Institute (Urban Tertiary),164,197,0.011,Normal Sinus,Moderate
+CARD-01853,80+,M,Metro Heart Institute (Urban Tertiary),113,190,0.062,Left Bundle Branch Block,Low
+CARD-01854,80+,M,Metro Heart Institute (Urban Tertiary),147,240,0.121,Normal Sinus,Moderate
+CARD-01855,70-79,M,Metro Heart Institute (Urban Tertiary),179,189,0.353,Normal Sinus,Low
+CARD-01856,60-69,M,Metro Heart Institute (Urban Tertiary),123,191,0.023,T-Wave Inversion,Low
+CARD-01857,60-69,M,Metro Heart Institute (Urban Tertiary),143,265,0.125,Normal Sinus,Low
+CARD-01858,80+,M,Metro Heart Institute (Urban Tertiary),151,299,0.073,Normal Sinus,High
+CARD-01859,60-69,M,Metro Heart Institute (Urban Tertiary),112,258,0.071,Left Bundle Branch Block,High
+CARD-01860,80+,M,Metro Heart Institute (Urban Tertiary),128,237,0.095,T-Wave Inversion,Moderate
+CARD-01861,80+,M,Metro Heart Institute (Urban Tertiary),138,173,0.01,Normal Sinus,Low
+CARD-01862,70-79,F,Metro Heart Institute (Urban Tertiary),160,218,0.15,Normal Sinus,Moderate
+CARD-01863,60-69,F,Metro Heart Institute (Urban Tertiary),119,187,0.056,T-Wave Inversion,Moderate
+CARD-01864,80+,M,Metro Heart Institute (Urban Tertiary),148,187,0.206,Normal Sinus,High
+CARD-01865,60-69,M,Metro Heart Institute (Urban Tertiary),149,183,0.051,T-Wave Inversion,Moderate
+CARD-01866,60-69,M,Metro Heart Institute (Urban Tertiary),128,180,0.14,Normal Sinus,Moderate
+CARD-01867,60-69,M,Metro Heart Institute (Urban Tertiary),184,246,0.013,T-Wave Inversion,Low
+CARD-01868,60-69,M,Metro Heart Institute (Urban Tertiary),148,151,0.071,Normal Sinus,High
+CARD-01869,60-69,M,Metro Heart Institute (Urban Tertiary),96,283,0.221,Normal Sinus,Low
+CARD-01870,30-44,M,Metro Heart Institute (Urban Tertiary),149,223,0.122,Left Bundle Branch Block,High
+CARD-01871,80+,M,Metro Heart Institute (Urban Tertiary),138,286,0.01,Left Bundle Branch Block,Moderate
+CARD-01872,45-59,M,Metro Heart Institute (Urban Tertiary),131,151,0.034,ST Elevation,Low
+CARD-01873,70-79,M,Metro Heart Institute (Urban Tertiary),140,151,0.037,ST Elevation,Low
+CARD-01874,30-44,M,Metro Heart Institute (Urban Tertiary),119,212,0.061,ST Elevation,Moderate
+CARD-01875,60-69,M,Metro Heart Institute (Urban Tertiary),132,247,0.01,Left Bundle Branch Block,Moderate
+CARD-01876,45-59,M,Metro Heart Institute (Urban Tertiary),161,204,0.172,Left Bundle Branch Block,Moderate
+CARD-01877,60-69,M,Metro Heart Institute (Urban Tertiary),131,183,0.043,T-Wave Inversion,Low
+CARD-01878,70-79,M,Metro Heart Institute (Urban Tertiary),138,152,0.01,T-Wave Inversion,Moderate
+CARD-01879,45-59,M,Metro Heart Institute (Urban Tertiary),107,224,0.167,ST Elevation,Low
+CARD-01880,60-69,M,Metro Heart Institute (Urban Tertiary),135,240,0.1,Normal Sinus,Moderate
+CARD-01881,70-79,M,Metro Heart Institute (Urban Tertiary),122,212,0.085,Left Bundle Branch Block,Moderate
+CARD-01882,70-79,F,Metro Heart Institute (Urban Tertiary),126,190,0.01,T-Wave Inversion,Moderate
+CARD-01883,60-69,M,Metro Heart Institute (Urban Tertiary),133,303,0.161,Left Bundle Branch Block,High
+CARD-01884,80+,M,Metro Heart Institute (Urban Tertiary),123,204,0.067,Left Bundle Branch Block,Moderate
+CARD-01885,80+,M,Metro Heart Institute (Urban Tertiary),156,155,0.085,Left Bundle Branch Block,Moderate
+CARD-01886,60-69,F,Metro Heart Institute (Urban Tertiary),131,243,0.116,Left Bundle Branch Block,Moderate
+CARD-01887,45-59,M,Metro Heart Institute (Urban Tertiary),166,238,0.01,T-Wave Inversion,Low
+CARD-01888,70-79,M,Metro Heart Institute (Urban Tertiary),156,174,0.342,ST Elevation,Moderate
+CARD-01889,70-79,M,Metro Heart Institute (Urban Tertiary),149,179,0.03,T-Wave Inversion,High
+CARD-01890,70-79,M,Metro Heart Institute (Urban Tertiary),144,227,0.066,Left Bundle Branch Block,Low
+CARD-01891,80+,M,Metro Heart Institute (Urban Tertiary),156,225,0.142,T-Wave Inversion,Low
+CARD-01892,70-79,M,Metro Heart Institute (Urban Tertiary),143,195,0.082,ST Elevation,Low
+CARD-01893,80+,M,Metro Heart Institute (Urban Tertiary),189,224,0.015,Normal Sinus,Low
+CARD-01894,80+,M,Metro Heart Institute (Urban Tertiary),129,256,0.135,ST Elevation,Moderate
+CARD-01895,70-79,M,Metro Heart Institute (Urban Tertiary),155,226,0.07,ST Elevation,Low
+CARD-01896,80+,M,Metro Heart Institute (Urban Tertiary),164,228,0.094,T-Wave Inversion,High
+CARD-01897,45-59,M,Metro Heart Institute (Urban Tertiary),158,183,0.033,Left Bundle Branch Block,Low
+CARD-01898,70-79,M,Metro Heart Institute (Urban Tertiary),141,151,0.018,T-Wave Inversion,High
+CARD-01899,60-69,M,Metro Heart Institute (Urban Tertiary),124,200,0.032,T-Wave Inversion,High
+CARD-01900,80+,M,Metro Heart Institute (Urban Tertiary),142,204,0.016,ST Elevation,High
+CARD-01901,70-79,M,Metro Heart Institute (Urban Tertiary),140,201,0.172,T-Wave Inversion,High
+CARD-01902,70-79,M,Metro Heart Institute (Urban Tertiary),161,138,0.01,Left Bundle Branch Block,Moderate
+CARD-01903,80+,M,Metro Heart Institute (Urban Tertiary),133,233,0.04,ST Elevation,Low
+CARD-01904,80+,M,Metro Heart Institute (Urban Tertiary),133,214,0.051,Left Bundle Branch Block,Low
+CARD-01905,60-69,M,Metro Heart Institute (Urban Tertiary),147,173,0.297,T-Wave Inversion,Low
+CARD-01906,60-69,M,Metro Heart Institute (Urban Tertiary),157,172,0.01,Left Bundle Branch Block,Low
+CARD-01907,70-79,M,Metro Heart Institute (Urban Tertiary),141,203,0.023,Normal Sinus,Moderate
+CARD-01908,80+,M,Metro Heart Institute (Urban Tertiary),134,235,0.119,T-Wave Inversion,Low
+CARD-01909,70-79,M,Metro Heart Institute (Urban Tertiary),151,251,0.102,T-Wave Inversion,Moderate
+CARD-01910,60-69,M,Metro Heart Institute (Urban Tertiary),141,183,0.199,Normal Sinus,Low
+CARD-01911,80+,M,Metro Heart Institute (Urban Tertiary),160,196,0.064,Left Bundle Branch Block,Moderate
+CARD-01912,80+,M,Metro Heart Institute (Urban Tertiary),173,187,0.016,ST Elevation,High
+CARD-01913,80+,M,Metro Heart Institute (Urban Tertiary),171,212,0.231,T-Wave Inversion,Low
+CARD-01914,80+,M,Metro Heart Institute (Urban Tertiary),119,155,0.134,Left Bundle Branch Block,Moderate
+CARD-01915,80+,M,Metro Heart Institute (Urban Tertiary),148,229,0.029,Left Bundle Branch Block,Low
+CARD-01916,80+,M,Metro Heart Institute (Urban Tertiary),142,148,0.163,Left Bundle Branch Block,Low
+CARD-01917,60-69,M,Metro Heart Institute (Urban Tertiary),144,292,0.035,ST Elevation,Low
+CARD-01918,70-79,M,Metro Heart Institute (Urban Tertiary),125,216,0.01,ST Elevation,Moderate
+CARD-01919,60-69,M,Metro Heart Institute (Urban Tertiary),149,219,0.014,Normal Sinus,Low
+CARD-01920,70-79,M,Metro Heart Institute (Urban Tertiary),112,227,0.222,Normal Sinus,Low
+CARD-01921,70-79,M,Metro Heart Institute (Urban Tertiary),143,248,0.069,ST Elevation,High
+CARD-01922,60-69,M,Metro Heart Institute (Urban Tertiary),146,187,0.02,ST Elevation,Moderate
+CARD-01923,70-79,M,Metro Heart Institute (Urban Tertiary),163,238,0.211,ST Elevation,High
+CARD-01924,80+,M,Metro Heart Institute (Urban Tertiary),133,210,0.038,Left Bundle Branch Block,High
+CARD-01925,80+,M,Metro Heart Institute (Urban Tertiary),141,262,0.129,Left Bundle Branch Block,High
+CARD-01926,80+,M,Metro Heart Institute (Urban Tertiary),140,165,0.019,T-Wave Inversion,High
+CARD-01927,70-79,M,Metro Heart Institute (Urban Tertiary),135,288,0.03,Left Bundle Branch Block,High
+CARD-01928,80+,F,Metro Heart Institute (Urban Tertiary),152,232,0.239,Normal Sinus,High
+CARD-01929,70-79,M,Metro Heart Institute (Urban Tertiary),177,248,0.012,Normal Sinus,Moderate
+CARD-01930,45-59,M,Metro Heart Institute (Urban Tertiary),116,239,0.042,ST Elevation,Moderate
+CARD-01931,70-79,M,Metro Heart Institute (Urban Tertiary),116,234,0.01,Normal Sinus,Low
+CARD-01932,70-79,M,Metro Heart Institute (Urban Tertiary),151,234,0.056,Left Bundle Branch Block,Moderate
+CARD-01933,70-79,M,Metro Heart Institute (Urban Tertiary),153,199,0.167,ST Elevation,Low
+CARD-01934,60-69,M,Metro Heart Institute (Urban Tertiary),132,260,0.074,ST Elevation,Low
+CARD-01935,70-79,M,Metro Heart Institute (Urban Tertiary),166,285,0.067,Normal Sinus,Low
+CARD-01936,60-69,M,Metro Heart Institute (Urban Tertiary),90,257,0.382,ST Elevation,Low
+CARD-01937,60-69,M,Metro Heart Institute (Urban Tertiary),126,195,0.044,Normal Sinus,High
+CARD-01938,70-79,F,Metro Heart Institute (Urban Tertiary),165,224,0.029,Normal Sinus,Moderate
+CARD-01939,70-79,M,Metro Heart Institute (Urban Tertiary),150,206,0.035,T-Wave Inversion,Moderate
+CARD-01940,60-69,M,Metro Heart Institute (Urban Tertiary),152,249,0.108,T-Wave Inversion,High
+CARD-01941,60-69,M,Metro Heart Institute (Urban Tertiary),137,224,0.076,ST Elevation,High
+CARD-01942,70-79,M,Metro Heart Institute (Urban Tertiary),135,174,0.034,ST Elevation,Low
+CARD-01943,60-69,M,Metro Heart Institute (Urban Tertiary),137,243,0.211,Normal Sinus,Low
+CARD-01944,80+,M,Metro Heart Institute (Urban Tertiary),117,195,0.166,Normal Sinus,Low
+CARD-01945,60-69,M,Metro Heart Institute (Urban Tertiary),156,197,0.063,ST Elevation,Moderate
+CARD-01946,70-79,M,Metro Heart Institute (Urban Tertiary),116,236,0.042,Left Bundle Branch Block,Moderate
+CARD-01947,80+,M,Metro Heart Institute (Urban Tertiary),130,208,0.01,Normal Sinus,Moderate
+CARD-01948,70-79,M,Metro Heart Institute (Urban Tertiary),123,186,0.086,T-Wave Inversion,Moderate
+CARD-01949,80+,M,Metro Heart Institute (Urban Tertiary),143,243,0.01,ST Elevation,Moderate
+CARD-01950,80+,M,Metro Heart Institute (Urban Tertiary),141,204,0.017,ST Elevation,High
+CARD-01951,80+,M,Metro Heart Institute (Urban Tertiary),162,259,0.459,Left Bundle Branch Block,High
+CARD-01952,60-69,M,Metro Heart Institute (Urban Tertiary),165,204,0.029,ST Elevation,Low
+CARD-01953,80+,M,Metro Heart Institute (Urban Tertiary),138,249,0.16,T-Wave Inversion,Moderate
+CARD-01954,80+,M,Metro Heart Institute (Urban Tertiary),137,249,0.064,T-Wave Inversion,High
+CARD-01955,60-69,M,Metro Heart Institute (Urban Tertiary),131,191,0.06,Left Bundle Branch Block,Low
+CARD-01956,60-69,M,Metro Heart Institute (Urban Tertiary),140,165,0.041,ST Elevation,Low
+CARD-01957,60-69,M,Metro Heart Institute (Urban Tertiary),133,278,0.119,Normal Sinus,High
+CARD-01958,60-69,M,Metro Heart Institute (Urban Tertiary),138,191,0.01,T-Wave Inversion,High
+CARD-01959,80+,M,Metro Heart Institute (Urban Tertiary),133,285,0.092,Normal Sinus,High
+CARD-01960,30-44,F,Metro Heart Institute (Urban Tertiary),127,148,0.029,Left Bundle Branch Block,Low
+CARD-01961,80+,M,Metro Heart Institute (Urban Tertiary),132,193,0.051,Normal Sinus,High
+CARD-01962,70-79,F,Metro Heart Institute (Urban Tertiary),101,214,0.196,Normal Sinus,High
+CARD-01963,80+,F,Metro Heart Institute (Urban Tertiary),134,257,0.018,T-Wave Inversion,Low
+CARD-01964,60-69,M,Metro Heart Institute (Urban Tertiary),107,187,0.329,Left Bundle Branch Block,Low
+CARD-01965,70-79,M,Metro Heart Institute (Urban Tertiary),144,171,0.033,Left Bundle Branch Block,High
+CARD-01966,70-79,M,Metro Heart Institute (Urban Tertiary),142,213,0.095,ST Elevation,Low
+CARD-01967,60-69,M,Metro Heart Institute (Urban Tertiary),141,233,0.262,ST Elevation,Low
+CARD-01968,70-79,M,Metro Heart Institute (Urban Tertiary),117,194,0.134,T-Wave Inversion,High
+CARD-01969,60-69,M,Metro Heart Institute (Urban Tertiary),153,228,0.036,ST Elevation,High
+CARD-01970,60-69,M,Metro Heart Institute (Urban Tertiary),158,166,0.046,ST Elevation,Moderate
+CARD-01971,60-69,M,Metro Heart Institute (Urban Tertiary),131,292,0.164,T-Wave Inversion,High
+CARD-01972,80+,M,Metro Heart Institute (Urban Tertiary),133,192,0.194,T-Wave Inversion,Low
+CARD-01973,60-69,M,Metro Heart Institute (Urban Tertiary),143,224,0.011,Normal Sinus,Moderate
+CARD-01974,80+,M,Metro Heart Institute (Urban Tertiary),158,210,0.048,T-Wave Inversion,Low
+CARD-01975,60-69,M,Metro Heart Institute (Urban Tertiary),129,238,0.089,Left Bundle Branch Block,Moderate
+CARD-01976,60-69,M,Metro Heart Institute (Urban Tertiary),150,232,0.086,Left Bundle Branch Block,Moderate
+CARD-01977,80+,M,Metro Heart Institute (Urban Tertiary),156,158,0.056,T-Wave Inversion,Moderate
+CARD-01978,70-79,M,Metro Heart Institute (Urban Tertiary),137,163,0.123,Left Bundle Branch Block,Moderate
+CARD-01979,70-79,M,Metro Heart Institute (Urban Tertiary),135,267,0.032,ST Elevation,Low
+CARD-01980,70-79,M,Metro Heart Institute (Urban Tertiary),160,229,0.122,Normal Sinus,Low
+CARD-01981,80+,M,Metro Heart Institute (Urban Tertiary),144,245,0.071,T-Wave Inversion,High
+CARD-01982,80+,M,Metro Heart Institute (Urban Tertiary),139,155,0.196,T-Wave Inversion,Low
+CARD-01983,45-59,M,Metro Heart Institute (Urban Tertiary),136,129,0.059,ST Elevation,Low
+CARD-01984,80+,M,Metro Heart Institute (Urban Tertiary),152,193,0.093,Left Bundle Branch Block,Low
+CARD-01985,80+,M,Metro Heart Institute (Urban Tertiary),160,175,0.168,ST Elevation,High
+CARD-01986,80+,M,Metro Heart Institute (Urban Tertiary),128,222,0.078,T-Wave Inversion,High
+CARD-01987,70-79,M,Metro Heart Institute (Urban Tertiary),163,257,0.165,Left Bundle Branch Block,Low
+CARD-01988,80+,M,Metro Heart Institute (Urban Tertiary),160,192,0.061,Normal Sinus,High
+CARD-01989,60-69,M,Metro Heart Institute (Urban Tertiary),129,187,0.09,ST Elevation,High
+CARD-01990,60-69,M,Metro Heart Institute (Urban Tertiary),124,200,0.014,Normal Sinus,Moderate
+CARD-01991,60-69,M,Metro Heart Institute (Urban Tertiary),172,152,0.342,ST Elevation,Low
+CARD-01992,60-69,M,Metro Heart Institute (Urban Tertiary),145,187,0.05,Normal Sinus,Low
+CARD-01993,70-79,M,Metro Heart Institute (Urban Tertiary),138,190,0.01,Normal Sinus,High
+CARD-01994,70-79,M,Metro Heart Institute (Urban Tertiary),159,217,0.266,Left Bundle Branch Block,High
+CARD-01995,60-69,M,Metro Heart Institute (Urban Tertiary),146,209,0.028,Normal Sinus,High
+CARD-01996,80+,M,Metro Heart Institute (Urban Tertiary),132,253,0.043,Normal Sinus,Moderate
+CARD-01997,60-69,M,Metro Heart Institute (Urban Tertiary),160,268,0.182,Normal Sinus,Low
+CARD-01998,80+,M,Metro Heart Institute (Urban Tertiary),132,257,0.061,Left Bundle Branch Block,Moderate
+CARD-01999,70-79,M,Metro Heart Institute (Urban Tertiary),188,229,0.01,T-Wave Inversion,High
+CARD-02000,70-79,F,Metro Heart Institute (Urban Tertiary),147,214,0.052,Left Bundle Branch Block,High

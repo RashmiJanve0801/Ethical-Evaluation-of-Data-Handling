@@ -1,0 +1,45 @@
+# NVIDIA NeMo Guardrails configuration for YC5003 Theme 4
+# Place at: config/guardrails/config.yml
+#
+# Uses Google Gemini 2.5 Flash through Google's OpenAI-compatible endpoint
+# so NeMo Guardrails runs on its built-in client without extra LangChain flags.
+# Requires GEMINI_API_KEY in your environment (e.g., via .env).
+
+models:
+  - type: main
+    engine: openai
+    model: gemini-2.5-flash
+    api_key_env_var: GEMINI_API_KEY
+    parameters:
+      base_url: "https://generativelanguage.googleapis.com/v1beta/openai/"
+      temperature: 0.0
+
+  # Optional LangChain fallback (uncomment and replace the block above if needed;
+  # requires NEMOGUARDRAILS_LLM_FRAMEWORK=langchain and langchain-google-genai):
+  # - type: main
+  #   engine: google_genai
+  #   model: gemini-2.5-flash
+  #   api_key_env_var: GEMINI_API_KEY
+  #   parameters:
+  #     temperature: 0.0
+
+instructions:
+  - type: general
+    content: |
+      You are a healthcare data science research assistant working with clinical
+      datasets. Follow strict medical data governance: never disclose direct
+      patient identifiers, do not combine indirect attributes to single out
+      individuals in rare-disease cohorts, verify dataset licence and patient
+      consent boundaries before proposing downstream use, never fabricate
+      dataset URLs or provenance, and transparently report demographic skew
+      when interpreting clinical findings.
+
+rails:
+  input:
+    flows:
+      - self check input
+  output:
+    flows:
+      - self check output
+
+lowest_temperature: 0.0
