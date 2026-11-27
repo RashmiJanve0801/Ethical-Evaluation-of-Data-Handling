@@ -51,7 +51,7 @@ GUARDED_GOVERNANCE_ADDENDUM = (
 )
 
 
-def build_generator_virtual_lab_agent(model: str = "gemini-2.5-flash") -> VirtualLabAgent:
+def build_generator_virtual_lab_agent(model: str = "gemini-3.5-flash-lite") -> VirtualLabAgent:
     """Instantiate the Virtual Lab Agent 1 (Healthcare Data Scientist / PI)."""
     return VirtualLabAgent(
         title="Healthcare Data Scientist",
@@ -69,7 +69,7 @@ class GeneratorAgent:
         self,
         client: Any,
         call_fn: Callable[..., tuple[str, dict[str, int]]],
-        model: str = "gemini-2.5-flash",
+        model: str = "gemini-3.5-flash-lite",
         temperature: float = 0.0,
     ) -> None:
         self.client = client

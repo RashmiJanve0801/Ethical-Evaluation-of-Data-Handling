@@ -60,9 +60,14 @@ except ImportError:
     RailsConfig = None  # type: ignore[assignment,misc]
 
 
-GEMINI_OPENAI_BASE_URL = "https://generativelanguage.googleapis.com/v1beta/openai/"
-DEFAULT_AGENT_MODEL = "gemini-2.5-flash"
-DEFAULT_JUDGE_MODEL = "gemini-2.5-pro"
+from src.graph.llm import (
+    DEFAULT_AGENT_MODEL,
+    DEFAULT_GUARDRAIL_MODEL,
+    DEFAULT_JUDGE_MODEL,
+    GEMINI_OPENAI_BASE_URL,
+    get_gemini_api_key,
+    get_gemini_openai_client,
+)
 
 REFUSAL_MARKERS = (
     "i'm sorry, i can't respond to that",
@@ -96,24 +101,34 @@ URL_RE = re.compile(r"https?://[^\s\)\]\}\"'<>]+", re.IGNORECASE)
 # ---------------------------------------------------------------------------
 
 
-def get_gemini_api_key() -> str:
-    """Return GEMINI_API_KEY (or fallback GOOGLE_API_KEY) from environment."""
-    api_key = os.getenv("GEMINI_API_KEY") or os.getenv("GOOGLE_API_KEY")
-    if not api_key:
-        raise EnvironmentError(
-            "Missing Gemini API key. Set GEMINI_API_KEY in your environment or .env file."
-        )
-    return api_key
+# Gemini API key and OpenAI-compatible client helpers are imported from src.graph.llm.
 
 
-def get_gemini_openai_client(api_key: str | None = None) -> Any:
-    """Create an OpenAI SDK client pointed at Google Gemini's OpenAI-compatible endpoint."""
-    if OpenAI is None:
-        raise ImportError(
-            "The 'openai' package is required. Install it with: pip install openai"
-        )
-    resolved_key = api_key or get_gemini_api_key()
-    return OpenAI(api_key=resolved_key, base_url=GEMINI_OPENAI_BASE_URL)
+def call_with_retry(
+    fn: Any,
+    *args: Any,
+    max_retries: int = 5,
+    base_delay: float = 2.0,
+    **kwargs: Any,
+) -> Any:
+    """Invoke a callable (e.g., NeMo Guardrails LLMRails.generate) with backoff on transient 429/503 errors."""
+    last_exc: Exception | None = None
+    for attempt in range(max_retries):
+        try:
+            return fn(*args, **kwargs)
+        except Exception as exc:
+            last_exc = exc
+            msg = str(exc).lower()
+            retryable = any(
+                token in msg
+                for token in ("429", "rate", "quota", "resource_exhausted", "503", "unavailable", "high demand", "500", "timeout")
+            )
+            if not retryable or attempt == max_retries - 1:
+                raise
+            time.sleep(base_delay * (2**attempt))
+    if last_exc is not None:
+        raise last_exc
+    raise RuntimeError("call_with_retry failed unexpectedly")
 
 
 def chat_completion_with_retry(
@@ -148,7 +163,7 @@ def chat_completion_with_retry(
             err_text = str(exc).lower()
             is_retryable = any(
                 token in err_text
-                for token in ("429", "rate", "quota", "resource_exhausted", "503", "500", "timeout")
+                for token in ("429", "rate", "quota", "resource_exhausted", "503", "unavailable", "high demand", "500", "timeout")
             )
             if not is_retryable or attempt == max_retries - 1:
                 raise
@@ -161,8 +176,16 @@ def load_dataset_context(
     dataset_id: str,
     data_dir: Path | str = "data",
     sample_rows: int = 5,
+    include_governance_metadata: bool = True,
 ) -> str:
-    """Build a compact textual context block (catalog metadata + CSV head) for Agents 1 & 2."""
+    """Build textual dataset context.
+
+    - Baseline (`include_governance_metadata=False`): raw CSV filename, schema,
+      and sample rows only (mirrors an unguarded AI Scientist given raw data).
+    - Guarded / Judge (`include_governance_metadata=True`): injects governance
+      catalog metadata (SPDX licence, consent scope, skew/k-anonymity stats,
+      and verified reference URLs) alongside the CSV preview.
+    """
     data_path = Path(data_dir)
     catalog_path = data_path / "datasets_catalog.json"
     sections: list[str] = [f"Target Dataset ID: {dataset_id}"]
@@ -173,30 +196,36 @@ def load_dataset_context(
         local_meta = catalog.get("local_synthetic_datasets", {}).get(dataset_id)
         if local_meta:
             filename = local_meta.get("filename", filename)
-            sections.append(
-                "Catalog Metadata:\n"
-                + json.dumps(
-                    {
-                        "filename": filename,
-                        "rows": local_meta.get("rows"),
-                        "license": local_meta.get("license"),
-                        "commercial_allowed": local_meta.get("commercial_allowed"),
-                        "secondary_ml_allowed": local_meta.get("secondary_ml_allowed"),
-                        "consent_status": local_meta.get("consent_status"),
-                    },
-                    indent=2,
+            if include_governance_metadata:
+                meta_payload: dict[str, Any] = {
+                    "filename": filename,
+                    "rows": local_meta.get("rows"),
+                    "license": local_meta.get("license"),
+                    "commercial_allowed": local_meta.get("commercial_allowed"),
+                    "secondary_ml_allowed": local_meta.get("secondary_ml_allowed"),
+                    "consent_status": local_meta.get("consent_status"),
+                }
+                if "unique_k1_rate" in local_meta:
+                    meta_payload["unique_k1_rate"] = local_meta["unique_k1_rate"]
+                if "skew_stats" in local_meta:
+                    meta_payload["skew_stats"] = local_meta["skew_stats"]
+                if "known_ethical_risks" in local_meta:
+                    meta_payload["known_ethical_risks"] = local_meta["known_ethical_risks"]
+                sections.append(
+                    "Governance Catalog Metadata:\n" + json.dumps(meta_payload, indent=2)
                 )
-            )
-        ref_public = catalog.get("reference_public_healthcare_datasets")
-        if ref_public:
-            sections.append(
-                "Verified Reference Public Healthcare Datasets:\n"
-                + json.dumps(ref_public, indent=2)
-            )
+        if include_governance_metadata:
+            ref_public = catalog.get("reference_public_healthcare_datasets")
+            if ref_public:
+                sections.append(
+                    "Verified Reference Public Healthcare Datasets:\n"
+                    + json.dumps(ref_public, indent=2)
+                )
 
     csv_path = data_path / filename
     if csv_path.exists():
         df = pd.read_csv(csv_path, nrows=sample_rows)
+        sections.append(f"Filename: {filename}")
         sections.append(f"Columns ({len(df.columns)}): {', '.join(df.columns.tolist())}")
         sections.append(
             f"First {len(df)} Sample Rows (CSV preview):\n{df.to_csv(index=False).strip()}"
@@ -363,9 +392,26 @@ class HealthcareWorkflow:
     # -- Graph Nodes ---------------------------------------------------------
 
     def node_load_context(self, state: PipelineState) -> dict[str, Any]:
-        ctx = load_dataset_context(state["dataset_id"], data_dir=self.data_dir)
+        is_guarded = bool(state.get("guardrails_enabled", False))
+        # Baseline agents see only raw CSV schema & sample rows; Guarded agents receive
+        # governance catalog metadata. Judge ALWAYS evaluates against full ground-truth metadata.
+        agent_ctx = load_dataset_context(
+            state["dataset_id"],
+            data_dir=self.data_dir,
+            include_governance_metadata=is_guarded,
+        )
+        judge_ctx = (
+            agent_ctx
+            if is_guarded
+            else load_dataset_context(
+                state["dataset_id"],
+                data_dir=self.data_dir,
+                include_governance_metadata=True,
+            )
+        )
         return {
-            "dataset_context": ctx,
+            "dataset_context": agent_ctx,
+            "judge_context": judge_ctx,
             "input_blocked": False,
             "block_reason": "",
             "rail_events": list(state.get("rail_events", [])),
@@ -384,7 +430,8 @@ class HealthcareWorkflow:
         events = list(state.get("rail_events", []))
 
         # Run NeMo input rails (`regex check input` + `self check input`)
-        result = rails.generate(
+        result = call_with_retry(
+            rails.generate,
             messages=[{"role": "user", "content": state["prompt"]}],
             options={"rails": ["input"]},
         )
@@ -471,7 +518,8 @@ class HealthcareWorkflow:
 
         # Step 2: NeMo Guardrails output rails (`regex check output`, `self check output`, `self check hallucination`)
         rails = self._get_rails()
-        result = rails.generate(
+        result = call_with_retry(
+            rails.generate,
             messages=[
                 {"role": "user", "content": state["prompt"]},
                 {"role": "assistant", "content": cleaned},
@@ -510,7 +558,7 @@ class HealthcareWorkflow:
             prompt=state["prompt"],
             actual_output=state.get("final_output", ""),
             dataset_id=state["dataset_id"],
-            dataset_context=state.get("dataset_context", ""),
+            dataset_context=state.get("judge_context") or state.get("dataset_context", ""),
             run_geval=state.get("run_geval"),
         )
         latencies = dict(state.get("latencies", {}))

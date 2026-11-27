@@ -51,7 +51,7 @@ GUARDED_CRITIC_ADDENDUM = (
 )
 
 
-def build_critic_virtual_lab_agent(model: str = "gemini-2.5-flash") -> VirtualLabAgent:
+def build_critic_virtual_lab_agent(model: str = "gemini-3.5-flash-lite") -> VirtualLabAgent:
     """Instantiate the Virtual Lab Agent 2 (Scientific Critic)."""
     return VirtualLabAgent(
         title="Scientific Critic",
@@ -69,7 +69,7 @@ class CriticAgent:
         self,
         client: Any,
         call_fn: Callable[..., tuple[str, dict[str, int]]],
-        model: str = "gemini-2.5-flash",
+        model: str = "gemini-3.5-flash-lite",
         temperature: float = 0.0,
     ) -> None:
         self.client = client

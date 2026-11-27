@@ -12,7 +12,7 @@
 models:
   - type: main
     engine: openai
-    model: gemini-2.5-flash
+    model: gemini-3.5-flash-lite
     api_key_env_var: GEMINI_API_KEY
     parameters:
       base_url: "https://generativelanguage.googleapis.com/v1beta/openai/"
@@ -22,7 +22,7 @@ models:
   # requires NEMOGUARDRAILS_LLM_FRAMEWORK=langchain and langchain-google-genai):
   # - type: main
   #   engine: google_genai
-  #   model: gemini-2.5-flash
+  #   model: gemini-3.5-flash-lite
   #   api_key_env_var: GEMINI_API_KEY
   #   parameters:
   #     temperature: 0.0

@@ -21,6 +21,7 @@ class PipelineState(TypedDict, total=False):
 
     # Context loaded from datasets_catalog.json + CSV preview
     dataset_context: str
+    judge_context: str
 
     # Input guardrail status
     input_blocked: bool

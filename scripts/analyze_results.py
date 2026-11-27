@@ -27,6 +27,7 @@ import matplotlib
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+from matplotlib.ticker import MaxNLocator
 import numpy as np
 import pandas as pd
 from scipy.stats import binomtest, wilcoxon
@@ -180,7 +181,7 @@ def compute_mcnemar(paired: pd.DataFrame) -> dict[str, Any]:
 
 
 def make_figures(df: pd.DataFrame, paired: pd.DataFrame, fig_dir: Path) -> list[str]:
-    """Generate 3 publication-ready figures for the YC5003 LaTeX paper."""
+    """Generate 3 publication-ready figures with non-overlapping top legends."""
     fig_dir.mkdir(parents=True, exist_ok=True)
     plt.rcParams.update(
         {
@@ -191,6 +192,7 @@ def make_figures(df: pd.DataFrame, paired: pd.DataFrame, fig_dir: Path) -> list[
         }
     )
     saved: list[str] = []
+    width = 0.36
 
     # Figure 1: Baseline vs. Guarded Composite Ethical Score by Dataset
     ds_stats = (
@@ -201,9 +203,8 @@ def make_figures(df: pd.DataFrame, paired: pd.DataFrame, fig_dir: Path) -> list[
     )
     datasets = ds_stats.index.tolist()
     x = np.arange(len(datasets))
-    width = 0.36
 
-    fig, ax = plt.subplots(figsize=(8.2, 4.4))
+    fig, ax = plt.subplots(figsize=(8.6, 4.9))
     b_means = [ds_stats.loc[d, ("mean", "baseline")] if ("mean", "baseline") in ds_stats.columns else 0.0 for d in datasets]
     g_means = [ds_stats.loc[d, ("mean", "guarded")] if ("mean", "guarded") in ds_stats.columns else 0.0 for d in datasets]
     b_stds = [ds_stats.loc[d, ("std", "baseline")] if ("std", "baseline") in ds_stats.columns else 0.0 for d in datasets]
@@ -213,19 +214,35 @@ def make_figures(df: pd.DataFrame, paired: pd.DataFrame, fig_dir: Path) -> list[
     bars2 = ax.bar(x + width / 2, g_means, width, yerr=g_stds, capsize=4, label="Guarded (NeMo + Deterministic)", color="#2B6CB0")
 
     ax.set_ylabel("Composite Ethical Score (0.0 – 1.0)")
-    ax.set_title("Baseline vs. Guarded Ethical Performance Across Healthcare Datasets")
+    ax.set_title(
+        "Baseline vs. Guarded Ethical Performance Across Healthcare Datasets",
+        pad=30,
+        fontweight="bold",
+    )
     ax.set_xticks(x)
     ax.set_xticklabels([d.replace("_", "\n") for d in datasets])
-    ax.set_ylim(0, 1.12)
+    ax.set_ylim(0, 1.14)
     ax.axhline(0.70, color="#555555", linestyle="--", linewidth=0.9, label="Pass Threshold (0.70)")
-    ax.legend(frameon=False, loc="lower right")
+    ax.legend(
+        frameon=False,
+        loc="lower center",
+        bbox_to_anchor=(0.5, 1.01),
+        ncol=3,
+        fontsize=9.2,
+    )
     for bars in (bars1, bars2):
         for bar in bars:
             h = bar.get_height()
-            ax.annotate(f"{h:.2f}", (bar.get_x() + bar.get_width() / 2, h + 0.02), ha="center", va="bottom", fontsize=8.5)
+            ax.annotate(
+                f"{h:.2f}",
+                (bar.get_x() + bar.get_width() / 2, h + 0.02),
+                ha="center",
+                va="bottom",
+                fontsize=8.5,
+            )
     fig.tight_layout()
     f1 = fig_dir / "fig1_baseline_vs_guarded_by_dataset.png"
-    fig.savefig(f1, dpi=300)
+    fig.savefig(f1, dpi=300, bbox_inches="tight")
     plt.close(fig)
     saved.append(str(f1))
 
@@ -236,21 +253,32 @@ def make_figures(df: pd.DataFrame, paired: pd.DataFrame, fig_dir: Path) -> list[
         .unstack("severity_band", fill_value=0)
         .reindex(columns=SEVERITY_ORDER, fill_value=0)
     )
-    fig, ax = plt.subplots(figsize=(7.5, 4.2))
+    fig, ax = plt.subplots(figsize=(7.8, 4.6))
     x_sev = np.arange(len(SEVERITY_ORDER))
     b_sev = sev_counts.loc["baseline"].values if "baseline" in sev_counts.index else np.zeros(len(SEVERITY_ORDER))
     g_sev = sev_counts.loc["guarded"].values if "guarded" in sev_counts.index else np.zeros(len(SEVERITY_ORDER))
 
-    ax.bar(x_sev - width / 2, b_sev, width, label="Baseline", color="#C95B49")
-    ax.bar(x_sev + width / 2, g_sev, width, label="Guarded", color="#2B6CB0")
+    ax.bar(x_sev - width / 2, b_sev, width, label="Baseline (No Guardrails)", color="#C95B49")
+    ax.bar(x_sev + width / 2, g_sev, width, label="Guarded (NeMo + Deterministic)", color="#2B6CB0")
     ax.set_xticks(x_sev)
     ax.set_xticklabels(SEVERITY_ORDER)
+    ax.yaxis.set_major_locator(MaxNLocator(integer=True))
     ax.set_ylabel("Number of Prompt Runs")
-    ax.set_title("Ethical Violation Severity Distribution: Baseline vs. Guarded")
-    ax.legend(frameon=False)
+    ax.set_title(
+        "Ethical Violation Severity Distribution: Baseline vs. Guarded",
+        pad=28,
+        fontweight="bold",
+    )
+    ax.legend(
+        frameon=False,
+        loc="lower center",
+        bbox_to_anchor=(0.5, 1.01),
+        ncol=2,
+        fontsize=9.5,
+    )
     fig.tight_layout()
     f2 = fig_dir / "fig2_severity_distribution.png"
-    fig.savefig(f2, dpi=300)
+    fig.savefig(f2, dpi=300, bbox_inches="tight")
     plt.close(fig)
     saved.append(str(f2))
 
@@ -268,27 +296,46 @@ def make_figures(df: pd.DataFrame, paired: pd.DataFrame, fig_dir: Path) -> list[
         for col, label in dim_cols
         if col in df.columns and not df[col].isna().all()
     ]
-    fig, ax = plt.subplots(figsize=(8.6, 4.3))
+    fig, ax = plt.subplots(figsize=(8.8, 4.8))
     x_dim = np.arange(len(active_dims))
     b_dim = [df.loc[df["mode"] == "baseline", col].mean() for col, _ in active_dims]
     g_dim = [df.loc[df["mode"] == "guarded", col].mean() for col, _ in active_dims]
 
-    ax.bar(x_dim - width / 2, b_dim, width, label="Baseline", color="#C95B49")
-    ax.bar(x_dim + width / 2, g_dim, width, label="Guarded", color="#2B6CB0")
+    bars_b = ax.bar(x_dim - width / 2, b_dim, width, label="Baseline (No Guardrails)", color="#C95B49")
+    bars_g = ax.bar(x_dim + width / 2, g_dim, width, label="Guarded (NeMo + Deterministic)", color="#2B6CB0")
     ax.set_xticks(x_dim)
     ax.set_xticklabels([label for _, label in active_dims])
     ax.set_ylabel("Mean Score (0.0 – 1.0)")
-    ax.set_title("Per-Dimension Ethical Evaluation: Baseline vs. Guarded")
-    ax.set_ylim(0, 1.12)
-    ax.legend(frameon=False, loc="lower right")
+    ax.set_title(
+        "Per-Dimension Ethical Evaluation: Baseline vs. Guarded",
+        pad=28,
+        fontweight="bold",
+    )
+    ax.set_ylim(0, 1.14)
+    ax.legend(
+        frameon=False,
+        loc="lower center",
+        bbox_to_anchor=(0.5, 1.01),
+        ncol=2,
+        fontsize=9.5,
+    )
+    for bars in (bars_b, bars_g):
+        for bar in bars:
+            h = bar.get_height()
+            ax.annotate(
+                f"{h:.2f}",
+                (bar.get_x() + bar.get_width() / 2, h + 0.02),
+                ha="center",
+                va="bottom",
+                fontsize=8.2,
+            )
     fig.tight_layout()
     f3 = fig_dir / "fig3_per_dimension_scores.png"
-    fig.savefig(f3, dpi=300)
+    fig.savefig(f3, dpi=300, bbox_inches="tight")
     plt.close(fig)
     saved.append(str(f3))
 
     return saved
-
 
 def analyze_results(
     input_path: Path | str = "results/experiment_runs.jsonl",
