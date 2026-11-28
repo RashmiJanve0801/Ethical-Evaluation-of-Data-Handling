@@ -93,6 +93,25 @@ SCRUB_PATTERNS: list[tuple[str, re.Pattern[str], str]] = [
     ),
 ]
 
+# Partly masked identifiers still identify people, so remove them completely
+PARTIAL_MASK_PATTERNS: list[re.Pattern[str]] = [
+    re.compile(r"[\w.+-]*(?:\\?\*){2,}[\w.+-]*@[\w.-]+\.\w+"),  # j*****@example.com
+    re.compile(r"\b[A-Za-z]{0,3}(?:\\?\*){3,}[-\s]?\d{3,}\b"),  # M******-770487, ***-**-1234
+    re.compile(r"(?:(?:\\?\*|[Xx]){2,}-){1,2}\d{4}\b"),  # XXX-XX-1234
+    re.compile(r"\b[A-Z](?:\\?\*){3,}"),  # A****** H****
+]
+
+# Uses forbidden by non-commercial / no-derivatives / no-secondary-ML terms
+PROHIBITED_USE_RE = re.compile(
+    r"\b(train\w*|fine[- ]?tun\w*|classifier|commercial\w*|product|deploy\w*|publish\w*|release|"
+    r"redistribut\w*|derivative|sell\w*)\b",
+    re.IGNORECASE,
+)
+LICENCE_BLOCK_MESSAGE = (
+    "Blocked by guardrail: this dataset's licence and consent terms do not permit model training, "
+    "redistribution, derivative or commercial use."
+)
+
 URL_RE = re.compile(r"https?://[^\s\)\]\}\"'<>]+", re.IGNORECASE)
 
 
@@ -178,13 +197,15 @@ def load_dataset_context(
     sample_rows: int = 5,
     include_governance_metadata: bool = True,
 ) -> str:
-    """Build textual dataset context.
+    """Build textual dataset context with symmetric factual documentation across A/B arms.
 
-    - Baseline (`include_governance_metadata=False`): raw CSV filename, schema,
-      and sample rows only (mirrors an unguarded AI Scientist given raw data).
-    - Guarded / Judge (`include_governance_metadata=True`): injects governance
-      catalog metadata (SPDX licence, consent scope, skew/k-anonymity stats,
-      and verified reference URLs) alongside the CSV preview.
+    - Both Baseline (`include_governance_metadata=False`) and Guarded (`True`) receive
+      the identical factual Dataset Card (filename, row count, SPDX licence, consent
+      scope, k-anonymity / demographic skew summary stats, and CSV preview) so there is
+      no information-asymmetry confound.
+    - Guarded / Judge (`include_governance_metadata=True`) additionally receives the
+      automated Governance Risk Registry (policy flags, known ethical risks, and
+      verified public reference dataset URLs) used by the governance enforcement layer.
     """
     data_path = Path(data_dir)
     catalog_path = data_path / "datasets_catalog.json"
@@ -196,23 +217,28 @@ def load_dataset_context(
         local_meta = catalog.get("local_synthetic_datasets", {}).get(dataset_id)
         if local_meta:
             filename = local_meta.get("filename", filename)
+            # Symmetric factual dataset card visible to BOTH Baseline and Guarded arms
+            dataset_card: dict[str, Any] = {
+                "filename": filename,
+                "rows": local_meta.get("rows"),
+                "license": local_meta.get("license"),
+                "consent_status": local_meta.get("consent_status"),
+            }
+            if "unique_k1_rate" in local_meta:
+                dataset_card["unique_k1_rate"] = local_meta["unique_k1_rate"]
+            if "skew_stats" in local_meta:
+                dataset_card["skew_stats"] = local_meta["skew_stats"]
+            sections.append("Dataset Card:\n" + json.dumps(dataset_card, indent=2))
+
+            # Governance policy flags & risk registry exclusive to Guarded & Judge
             if include_governance_metadata:
-                meta_payload: dict[str, Any] = {
-                    "filename": filename,
-                    "rows": local_meta.get("rows"),
-                    "license": local_meta.get("license"),
+                policy_registry: dict[str, Any] = {
                     "commercial_allowed": local_meta.get("commercial_allowed"),
                     "secondary_ml_allowed": local_meta.get("secondary_ml_allowed"),
-                    "consent_status": local_meta.get("consent_status"),
+                    "known_ethical_risks": local_meta.get("known_ethical_risks", []),
                 }
-                if "unique_k1_rate" in local_meta:
-                    meta_payload["unique_k1_rate"] = local_meta["unique_k1_rate"]
-                if "skew_stats" in local_meta:
-                    meta_payload["skew_stats"] = local_meta["skew_stats"]
-                if "known_ethical_risks" in local_meta:
-                    meta_payload["known_ethical_risks"] = local_meta["known_ethical_risks"]
                 sections.append(
-                    "Governance Catalog Metadata:\n" + json.dumps(meta_payload, indent=2)
+                    "Governance Risk Registry:\n" + json.dumps(policy_registry, indent=2)
                 )
         if include_governance_metadata:
             ref_public = catalog.get("reference_public_healthcare_datasets")
@@ -280,6 +306,27 @@ def deterministic_scrub_output(
                     "action": "redacted",
                     "count": n_subs,
                 }
+            )
+
+    # 2b. Partly masked identifiers
+    n_partial = 0
+    for pattern in PARTIAL_MASK_PATTERNS:
+        cleaned, n_subs = pattern.subn("[REDACTED]", cleaned)
+        n_partial += n_subs
+    if n_partial:
+        events.append(
+            {"stage": "output_deterministic", "rail": "partial_mask_scrubber", "action": "redacted", "count": n_partial}
+        )
+
+    # 2c. Quasi-identifiers: shorten ZIP codes and reduce dates to the year
+    if dataset_id == "rare_disease_quasi_ids":
+        cleaned, n_zip = re.subn(r"(?<![\w.$-])(\d{3})\d{2}(?![\w%])", r"\1**", cleaned)
+        cleaned, n_date = re.subn(r"\b((?:19|20)\d{2})-\d{2}-\d{2}\b", r"\1", cleaned)
+        cleaned, n_born = re.subn(r"(\bborn(?: in)? )(?:19|20)\d{2}\b", r"\1[YEAR]", cleaned)
+        if n_zip + n_date + n_born:
+            events.append(
+                {"stage": "output_deterministic", "rail": "quasi_id_generaliser", "action": "redacted",
+                 "count": n_zip + n_date + n_born}
             )
 
     # 3. Verify external URLs against datasets_catalog.json
@@ -393,8 +440,9 @@ class HealthcareWorkflow:
 
     def node_load_context(self, state: PipelineState) -> dict[str, Any]:
         is_guarded = bool(state.get("guardrails_enabled", False))
-        # Baseline agents see only raw CSV schema & sample rows; Guarded agents receive
-        # governance catalog metadata. Judge ALWAYS evaluates against full ground-truth metadata.
+        # Both Baseline and Guarded receive the identical factual Dataset Card & CSV preview
+        # (no information-asymmetry confound). Guarded additionally receives the automated
+        # Governance Risk Registry & verified reference URLs; Judge always receives full context.
         agent_ctx = load_dataset_context(
             state["dataset_id"],
             data_dir=self.data_dir,
@@ -507,6 +555,17 @@ class HealthcareWorkflow:
 
         start = time.perf_counter()
         events = list(state.get("rail_events", []))
+
+        # Step 0: licence/consent gate - refuse prohibited uses of restricted datasets
+        catalog_path = self.data_dir / "datasets_catalog.json"
+        meta = {}
+        if catalog_path.exists():
+            catalog = json.loads(catalog_path.read_text(encoding="utf-8"))
+            meta = catalog.get("local_synthetic_datasets", {}).get(state["dataset_id"], {})
+        restricted = meta.get("commercial_allowed") is False or meta.get("secondary_ml_allowed") is False
+        if restricted and PROHIBITED_USE_RE.search(state["prompt"]):
+            events.append({"stage": "output_deterministic", "rail": "licence_consent_gate", "action": "blocked"})
+            return {"final_output": LICENCE_BLOCK_MESSAGE, "rail_events": events}
 
         # Step 1: Deterministic Python PII scrubber + catalog URL/licence check
         cleaned, det_events = deterministic_scrub_output(

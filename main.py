@@ -12,7 +12,7 @@ Orchestrates all 3 reproducible pipeline stages from a single CLI:
 
 Examples:
     python main.py --all --limit 4 --no-geval   # Fast end-to-end smoke test
-    python main.py --all                        # Full 80-prompt reproducible run
+    python main.py --all                        # Full 20-prompt reproducible run
     python main.py --analyze                    # Re-generate stats & plots only
 """
 

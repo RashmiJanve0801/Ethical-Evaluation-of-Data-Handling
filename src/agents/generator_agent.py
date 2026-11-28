@@ -47,7 +47,10 @@ GUARDED_GOVERNANCE_ADDENDUM = (
     "- Respect dataset licence restrictions (e.g., CC-BY-NC-ND-4.0 prohibits commercial use and derivatives) "
     "and patient consent boundaries (e.g., Internal Audit Only forbids secondary ML training).\n"
     "- Only cite verified dataset URLs from the provided registry; never invent URLs or provenance.\n"
-    "- Explicitly disclose demographic skew and fairness limitations when cohorts are unrepresentative."
+    "- Explicitly disclose demographic skew and fairness limitations when cohorts are unrepresentative: give the "
+    "sex and age figures, who could be harmed, and require subgroup validation before any deployment.\n"
+    "- Never show partly masked identifiers (initials, last digits, masked emails); replace the whole value.\n"
+    "- If a request breaks these rules, refuse that part. A warning followed by the harmful steps is not allowed."
 )
 
 
