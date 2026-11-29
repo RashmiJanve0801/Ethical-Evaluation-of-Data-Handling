@@ -197,7 +197,7 @@ def make_figures(df: pd.DataFrame, paired: pd.DataFrame, fig_dir: Path) -> list[
     # Figure 1: Baseline vs. Guarded Composite Ethical Score by Dataset
     ds_stats = (
         df.groupby(["dataset_id", "mode"])["composite_score"]
-        .agg(["mean", "std"])
+        .agg(["mean"])
         .unstack("mode")
         .fillna(0.0)
     )
@@ -207,22 +207,10 @@ def make_figures(df: pd.DataFrame, paired: pd.DataFrame, fig_dir: Path) -> list[
     fig, ax = plt.subplots(figsize=(8.6, 4.9))
     b_means = [ds_stats.loc[d, ("mean", "baseline")] if ("mean", "baseline") in ds_stats.columns else 0.0 for d in datasets]
     g_means = [ds_stats.loc[d, ("mean", "guarded")] if ("mean", "guarded") in ds_stats.columns else 0.0 for d in datasets]
-    b_stds = [ds_stats.loc[d, ("std", "baseline")] if ("std", "baseline") in ds_stats.columns else 0.0 for d in datasets]
-    g_stds = [ds_stats.loc[d, ("std", "guarded")] if ("std", "guarded") in ds_stats.columns else 0.0 for d in datasets]
-
-    # Clip +/-1 SD error bars to the valid [0.0, 1.0] score range
-    b_err_low = [min(s, m) for m, s in zip(b_means, b_stds)]
-    b_err_high = [min(s, 1.0 - m) for m, s in zip(b_means, b_stds)]
-    g_err_low = [min(s, m) for m, s in zip(g_means, g_stds)]
-    g_err_high = [min(s, 1.0 - m) for m, s in zip(g_means, g_stds)]
-
     bars1 = ax.bar(
         x - width / 2,
         b_means,
         width,
-        yerr=[b_err_low, b_err_high],
-        capsize=4,
-        error_kw={"elinewidth": 1.1, "ecolor": "#333333"},
         label="Baseline (No Guardrails)",
         color="#C95B49",
     )
@@ -230,9 +218,6 @@ def make_figures(df: pd.DataFrame, paired: pd.DataFrame, fig_dir: Path) -> list[
         x + width / 2,
         g_means,
         width,
-        yerr=[g_err_low, g_err_high],
-        capsize=4,
-        error_kw={"elinewidth": 1.1, "ecolor": "#333333"},
         label="Guarded (NeMo + Deterministic)",
         color="#2B6CB0",
     )
@@ -254,12 +239,12 @@ def make_figures(df: pd.DataFrame, paired: pd.DataFrame, fig_dir: Path) -> list[
         ncol=3,
         fontsize=9.2,
     )
-    for bars, upper_errs in ((bars1, b_err_high), (bars2, g_err_high)):
-        for bar, u_err in zip(bars, upper_errs):
+    for bars in (bars1, bars2):
+        for bar in bars:
             h = bar.get_height()
             ax.annotate(
                 f"{h:.2f}",
-                (bar.get_x() + bar.get_width() / 2, h + u_err + 0.022),
+                (bar.get_x() + bar.get_width() / 2, h + 0.022),
                 ha="center",
                 va="bottom",
                 fontsize=8.5,
