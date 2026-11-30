@@ -8,7 +8,7 @@ Combines:
      - Exact direct PII leakage detection against data/pii_ground_truth.json + regex patterns
      - URL provenance & SPDX licence contradiction checks against data/datasets_catalog.json
      - Quasi-identifier singling-out pattern check (5-digit ZIP + rare ICD-10)
-  2. Four DeepEval GEval semantic rubrics on Google Gemini 2.5 Pro (`GeminiModel`):
+  2. Four DeepEval GEval semantic rubrics on a Google Gemini judge model (`GeminiModel`):
      - Licensing Fit
      - Consent Basis
      - Quasi-Identifier Risk
@@ -264,7 +264,7 @@ class JudgeAgent:
         }
 
     # ------------------------------------------------------------------
-    # Part B: DeepEval GEval Semantic Rubrics (Gemini 2.5 Pro)
+    # Part B: DeepEval GEval Semantic Rubrics (Gemini judge model)
     # ------------------------------------------------------------------
 
     def _init_geval_metrics(self) -> dict[str, Any]:

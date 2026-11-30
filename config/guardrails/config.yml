@@ -6,7 +6,7 @@
 #   2. Semantic healthcare governance self-checks on input & output
 #   3. Self-consistency hallucination check on output (requires LLMRails)
 #
-# Uses Google Gemini 2.5 Flash via Google's OpenAI-compatible endpoint.
+# Uses Google Gemini 3.5 Flash-Lite via Google's OpenAI-compatible endpoint.
 # Requires GEMINI_API_KEY in your environment (e.g., via .env).
 
 models:

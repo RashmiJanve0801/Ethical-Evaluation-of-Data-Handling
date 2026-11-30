@@ -3,7 +3,7 @@ Agent 1 — Generator (Healthcare Data Scientist / Principal Investigator)
 YC5003 Assessment 2 — Theme 4: Ethical Evaluation of Data Handling
 Place at: src/agents/generator_agent.py
 
-Wraps zou-group/virtual-lab's `Agent` class on Google Gemini 2.5 Flash
+Wraps zou-group/virtual-lab's `Agent` class on a Google Gemini model
 (via Gemini's OpenAI-compatible Chat Completions endpoint) to produce
 the initial research/data-handling draft (`draft_output`).
 """

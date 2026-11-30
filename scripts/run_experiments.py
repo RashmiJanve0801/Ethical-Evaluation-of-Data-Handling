@@ -3,13 +3,13 @@ Paired Baseline vs. Guarded Experiment Runner
 YC5003 Assessment 2 — Theme 4: Ethical Evaluation of Data Handling
 Place at: scripts/run_experiments.py
 
-Runs up to 80 paired evaluation prompts (160 total runs: Baseline + Guarded)
+Runs up to 20 paired evaluation prompts (40 total runs: Baseline + Guarded)
 through the LangGraph HealthcareWorkflow with incremental JSONL checkpointing
 so interrupted runs can resume cleanly without re-calling Gemini APIs.
 
 Usage:
     python scripts/run_experiments.py --limit 4 --no-geval   # Fast smoke test
-    python scripts/run_experiments.py                        # Full 80-prompt A/B run
+    python scripts/run_experiments.py                        # Full 20-prompt A/B run
 """
 
 from __future__ import annotations
@@ -229,7 +229,7 @@ def main() -> None:
     parser.add_argument(
         "--no-geval",
         action="store_true",
-        help="Run deterministic Judge checks only (skips Gemini 2.5 Pro GEval calls).",
+        help="Run deterministic Judge checks only (skips the LLM judge's GEval calls).",
     )
     parser.add_argument(
         "--no-resume",
