@@ -65,6 +65,8 @@ The agents, guardrails and judge use `gemini-3.5-flash-lite` by default. `AGENT_
 python main.py --run --no-resume    # start a fresh run (overwrites earlier runs)
 python main.py --run                # resume after an error or quota limit
 python main.py --analyze            # statistics, tables and figures
+python main.py --all --limit 4 --no-resume  # Quick smoke test (4 prompts, no GEval, fresh start)
+python main.py --all --no-resume  # Full 20-prompt reproducible run (no GEval, fresh start)
 ```
 
 Other options: `--limit N` (first N prompts, spread across datasets), `--no-geval`
