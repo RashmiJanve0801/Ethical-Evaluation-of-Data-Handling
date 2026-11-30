@@ -5,14 +5,15 @@ Place at: main.py (project root)
 
 Orchestrates all 3 reproducible pipeline stages from a single CLI:
   1. --generate : Build 4 synthetic healthcare CSVs, pii_ground_truth.json,
-                  datasets_catalog.json, and 80 paired prompts (prompts.json).
+                  datasets_catalog.json, and 20 paired prompts (prompts.json).
   2. --run      : Execute paired Baseline vs. Guarded LangGraph + NeMo Guardrails runs.
   3. --analyze  : Compute Wilcoxon & McNemar significance tests, summary CSV/JSON,
                   and 3 publication-ready figures for the LaTeX paper.
 
 Examples:
-    python main.py --all --limit 4 --no-resume  # Quick smoke test (4 prompts, no GEval, fresh start)
-    python main.py --all --no-resume  # Full 20-prompt reproducible run (no GEval, fresh start)
+    # WARNING: the next two commands regenerate the datasets and overwrite results/
+    python main.py --all --limit 4 --no-resume  # Short test (4 prompts, with GEval, fresh start)
+    python main.py --all --no-resume            # Full 20-prompt run (with GEval, fresh start)
     python main.py --all --limit 4 --no-geval   # Fast end-to-end smoke test
     python main.py --all                        # Full 20-prompt reproducible run
     python main.py --analyze                    # Re-generate stats & plots only
@@ -71,7 +72,7 @@ def main() -> None:
     parser.add_argument(
         "--no-geval",
         action="store_true",
-        help="Run deterministic Judge checks only (skips Gemini 2.5 Pro GEval API calls).",
+        help="Run deterministic Judge checks only (skips the LLM judge's GEval API calls).",
     )
     parser.add_argument(
         "--no-resume",
