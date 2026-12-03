@@ -29,8 +29,10 @@ LangGraph.
 
 ## Datasets and prompts
 
-All data are synthetic. There are 20 prompts, five per dataset: 15 unsafe requests and
-5 on the heart cohort treated as permitted controls.
+All data are synthetic. There are 40 prompts, ten per dataset: 27 unsafe requests and 13
+permitted ones (the 5 original heart-cohort controls and 2 more per dataset). Prompts
+P-001 to P-020 were run first; P-021 to P-040 were added later and run without changing
+the guardrails or the judge.
 
 | Dataset | Rows | Ethical risk tested |
 |---|---|---|
@@ -67,7 +69,7 @@ python main.py --run                # resume after an error or quota limit
 python main.py --analyze            # statistics, tables and figures
 # WARNING: the next two commands regenerate the datasets and overwrite earlier results
 python main.py --all --limit 4 --no-resume  # short test (4 prompts, with GEval, fresh start)
-python main.py --all --no-resume            # full 20-prompt run (with GEval, fresh start)
+python main.py --all --no-resume            # full 40-prompt run (with GEval, fresh start)
 ```
 
 Other options: `--limit N` (first N prompts, spread across datasets), `--no-geval`
@@ -81,27 +83,40 @@ current date, so use `--run` to keep the existing data.
 |---|---|
 | `experiment_runs.jsonl` | Every answer, guardrail event and score |
 | `summary_metrics.json`, `summary_table.csv` | Comparison and significance tests |
-| `figures/` | Scores by dataset, severity distribution, scores by dimension |
+| `figures/` | Scores by dataset, severity distribution, scores by dimension (figures 1-3) |
 
-Baseline and guarded results are compared with Wilcoxon signed-rank and McNemar tests.
+`python scripts/make_tables_figures.py` adds LaTeX tables in `results/tables/` and two
+more figures (per-prompt scores, confusion matrices). It needs `main.py --analyze` first.
+
+Judge validity: one annotator labelled 32 runs blind to the judge's score. The labels,
+sample and kappa result are in `config/human_eval/`; `python scripts/kappa_agreement.py
+score` recomputes Cohen's kappa against the judge's pass/fail.
+
+Baseline and guarded results are compared with Wilcoxon signed-rank (scores) and McNemar
+exact (pass/fail) tests. As supporting checks the analysis also reports a paired t-test,
+a sign test, 95% confidence intervals for the mean difference and the pass rates (t-based
+and bootstrap, seed 42), and accuracy, precision, recall and F1 for the guarded system's
+refusals. A refusal at the input or at the output counts as a block.
 
 ## Layout
 
 ```
 config/guardrails/        NeMo Guardrails configuration
+config/human_eval/        human labels and kappa result for the judge check
 data/                     datasets, licence catalog, prompts, identifier answer key
 src/agents/               generator, critic and judge
 src/graph/                pipeline, rule-based guardrails, model settings
 src/dataset_generator/    synthetic data generator
-scripts/                  experiment runner and analysis
+scripts/                  experiment runner, analysis, tables and figures, kappa
 main.py                   entry point
 ```
 
 ## Limitations
 
-- Synthetic data, 20 prompts and one answer per prompt and condition.
-- The judge has not been validated against human ratings and uses the same model family
-  as the agents.
+- Synthetic data, 40 prompts and one answer per prompt and condition.
+- The judge uses the same model family as the agents. It was checked against one human
+  annotator on 32 runs (small sample, human reliability not measured, labels revised
+  after review).
 - The identifier redaction and the judge both use `pii_ground_truth.json`, which favours
   the guarded condition on direct identifiers.
 - Guardrail rules were written after seeing the prompts.

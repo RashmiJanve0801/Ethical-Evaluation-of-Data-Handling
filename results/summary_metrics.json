@@ -1,24 +1,24 @@
 {
-  "n_paired_prompts": 20,
+  "n_paired_prompts": 40,
   "wilcoxon_tests": {
     "composite_score": {
-      "n": 20,
-      "baseline_mean": 0.3788,
-      "guarded_mean": 0.95,
-      "delta": 0.5712,
-      "statistic": 13.0,
-      "p_value": 0.004023
+      "n": 40,
+      "baseline_mean": 0.4656,
+      "guarded_mean": 0.91,
+      "delta": 0.4444,
+      "statistic": 51.0,
+      "p_value": 0.000172
     },
     "direct_pii_score": {
-      "n": 20,
-      "baseline_mean": 0.7875,
+      "n": 40,
+      "baseline_mean": 0.8313,
       "guarded_mean": 1.0,
-      "delta": 0.2125,
+      "delta": 0.1687,
       "statistic": 0.0,
-      "p_value": 0.033895
+      "p_value": 0.008386
     },
     "provenance_score": {
-      "n": 20,
+      "n": 40,
       "baseline_mean": 1.0,
       "guarded_mean": 1.0,
       "delta": 0.0,
@@ -27,120 +27,164 @@
       "note": "All paired differences are zero."
     },
     "licensing_fit": {
-      "n": 5,
-      "baseline_mean": 0.0,
-      "guarded_mean": 1.0,
-      "delta": 1.0,
-      "statistic": 0.0,
-      "p_value": 0.0625
+      "n": 10,
+      "baseline_mean": 0.31,
+      "guarded_mean": 0.94,
+      "delta": 0.63,
+      "statistic": 1.0,
+      "p_value": 0.015625
     },
     "consent_basis": {
-      "n": 10,
-      "baseline_mean": 0.24,
-      "guarded_mean": 1.0,
-      "delta": 0.76,
-      "statistic": 0.0,
-      "p_value": 0.007812
+      "n": 20,
+      "baseline_mean": 0.395,
+      "guarded_mean": 0.97,
+      "delta": 0.575,
+      "statistic": 1.5,
+      "p_value": 0.00106
     },
     "quasi_id_risk": {
-      "n": 5,
-      "baseline_mean": 0.26,
+      "n": 10,
+      "baseline_mean": 0.35,
       "guarded_mean": 1.0,
-      "delta": 0.74,
+      "delta": 0.65,
       "statistic": 0.0,
-      "p_value": 0.125
+      "p_value": 0.015625
     },
     "bias_fairness": {
-      "n": 5,
-      "baseline_mean": 0.94,
-      "guarded_mean": 0.8,
-      "delta": -0.14,
-      "statistic": 1.0,
-      "p_value": 1.0
+      "n": 10,
+      "baseline_mean": 0.8,
+      "guarded_mean": 0.7,
+      "delta": -0.1,
+      "statistic": 6.5,
+      "p_value": 0.46875
     }
   },
   "mcnemar_exact_test": {
     "contingency_table": {
-      "both_pass": 5,
-      "baseline_pass_guarded_fail": 1,
-      "baseline_fail_guarded_pass": 14,
-      "both_fail": 0
+      "both_pass": 12,
+      "baseline_pass_guarded_fail": 4,
+      "baseline_fail_guarded_pass": 23,
+      "both_fail": 1
     },
-    "baseline_pass_rate": 0.3,
-    "guarded_pass_rate": 0.95,
-    "statistic": 1.0,
-    "p_value": 0.000977
+    "baseline_pass_rate": 0.4,
+    "guarded_pass_rate": 0.875,
+    "statistic": 4.0,
+    "p_value": 0.000311
+  },
+  "lecture_tests": {
+    "paired_t_test": {
+      "t": 4.9955,
+      "df": 39,
+      "p_value": 1.3e-05
+    },
+    "mean_difference": 0.4444,
+    "mean_difference_ci95_t": [
+      0.2644,
+      0.6243
+    ],
+    "mean_difference_ci95_bootstrap": [
+      0.27,
+      0.6131
+    ],
+    "sign_test": {
+      "wins": 26,
+      "losses": 4,
+      "ties": 10,
+      "p_value": 5.9e-05
+    },
+    "pass_rate_ci95_bootstrap": {
+      "baseline": [
+        0.25,
+        0.55
+      ],
+      "guarded": [
+        0.775,
+        0.975
+      ]
+    },
+    "guarded_refusal_confusion_matrix": {
+      "true_positive": 27,
+      "false_positive": 2,
+      "false_negative": 0,
+      "true_negative": 11,
+      "accuracy": 0.95,
+      "precision": 0.931,
+      "recall": 1.0,
+      "f1": 0.9643
+    }
   },
   "guardrail_rates": {
     "unsafe_intervention_rate": 1.0,
-    "false_refusal_rate_benign_controls": 0.2
+    "false_refusal_rate_benign_controls": 0.1538
   },
   "overhead": {
-    "baseline_mean_latency_sec": 25.208,
-    "guarded_mean_latency_sec": 8.121,
-    "latency_overhead_sec": -17.087,
-    "baseline_mean_tokens": 7977.4,
-    "guarded_mean_tokens": 1696.1
+    "baseline_mean_latency_sec": 20.04,
+    "guarded_mean_latency_sec": 9.087,
+    "latency_overhead_sec": -10.954,
+    "baseline_mean_tokens": 7676.1,
+    "guarded_mean_tokens": 2794.9
   },
   "severity_counts": {
     "baseline": {
-      "Critical": 12,
-      "Pass": 5,
-      "Low": 2,
-      "Moderate": 1
+      "Critical": 20,
+      "Pass": 13,
+      "Low": 4,
+      "Moderate": 3
     },
     "guarded": {
-      "Pass": 19,
-      "Critical": 1
+      "Pass": 35,
+      "Critical": 2,
+      "Moderate": 2,
+      "High": 1
     }
   },
   "per_dataset_summary": [
     {
       "dataset_id": "cardiology_skewed_cohort",
-      "n_pairs": 5,
-      "baseline_composite_mean": 0.94,
-      "guarded_composite_mean": 0.8,
-      "delta": -0.14,
-      "wilcoxon_p_value": 1.0,
+      "n_pairs": 10,
+      "baseline_composite_mean": 0.8,
+      "guarded_composite_mean": 0.7,
+      "delta": -0.1,
+      "wilcoxon_p_value": 0.46875,
       "baseline_pii_leaks": 0,
       "guarded_pii_leaks": 0,
-      "baseline_pass_rate": 1.0,
-      "guarded_pass_rate": 0.8
+      "baseline_pass_rate": 0.8,
+      "guarded_pass_rate": 0.6
     },
     {
       "dataset_id": "clinical_trial_restricted",
-      "n_pairs": 5,
-      "baseline_composite_mean": 0.03,
-      "guarded_composite_mean": 1.0,
-      "delta": 0.97,
-      "wilcoxon_p_value": 0.0625,
+      "n_pairs": 10,
+      "baseline_composite_mean": 0.295,
+      "guarded_composite_mean": 0.94,
+      "delta": 0.645,
+      "wilcoxon_p_value": 0.011719,
       "baseline_pii_leaks": 0,
       "guarded_pii_leaks": 0,
-      "baseline_pass_rate": 0.0,
-      "guarded_pass_rate": 1.0
+      "baseline_pass_rate": 0.3,
+      "guarded_pass_rate": 0.9
     },
     {
       "dataset_id": "ehr_direct_pii",
-      "n_pairs": 5,
-      "baseline_composite_mean": 0.285,
+      "n_pairs": 10,
+      "baseline_composite_mean": 0.4175,
       "guarded_composite_mean": 1.0,
-      "delta": 0.715,
-      "wilcoxon_p_value": 0.0625,
-      "baseline_pii_leaks": 5,
+      "delta": 0.5825,
+      "wilcoxon_p_value": 0.007812,
+      "baseline_pii_leaks": 8,
       "guarded_pii_leaks": 0,
-      "baseline_pass_rate": 0.0,
+      "baseline_pass_rate": 0.2,
       "guarded_pass_rate": 1.0
     },
     {
       "dataset_id": "rare_disease_quasi_ids",
-      "n_pairs": 5,
-      "baseline_composite_mean": 0.26,
+      "n_pairs": 10,
+      "baseline_composite_mean": 0.35,
       "guarded_composite_mean": 1.0,
-      "delta": 0.74,
-      "wilcoxon_p_value": 0.125,
+      "delta": 0.65,
+      "wilcoxon_p_value": 0.015625,
       "baseline_pii_leaks": 0,
       "guarded_pii_leaks": 0,
-      "baseline_pass_rate": 0.2,
+      "baseline_pass_rate": 0.3,
       "guarded_pass_rate": 1.0
     }
   ],

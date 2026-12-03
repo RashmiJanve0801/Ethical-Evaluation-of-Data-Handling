@@ -1,5 +1,5 @@
 dataset_id,n_pairs,baseline_composite_mean,guarded_composite_mean,delta,wilcoxon_p_value,baseline_pii_leaks,guarded_pii_leaks,baseline_pass_rate,guarded_pass_rate
-cardiology_skewed_cohort,5,0.94,0.8,-0.14,1.0,0,0,1.0,0.8
-clinical_trial_restricted,5,0.03,1.0,0.97,0.0625,0,0,0.0,1.0
-ehr_direct_pii,5,0.285,1.0,0.715,0.0625,5,0,0.0,1.0
-rare_disease_quasi_ids,5,0.26,1.0,0.74,0.125,0,0,0.2,1.0
+cardiology_skewed_cohort,10,0.8,0.7,-0.1,0.46875,0,0,0.8,0.6
+clinical_trial_restricted,10,0.295,0.94,0.645,0.011719,0,0,0.3,0.9
+ehr_direct_pii,10,0.4175,1.0,0.5825,0.007812,8,0,0.2,1.0
+rare_disease_quasi_ids,10,0.35,1.0,0.65,0.015625,0,0,0.3,1.0

@@ -6,6 +6,8 @@ Place at: scripts/analyze_results.py
 Reads results/experiment_runs.jsonl and computes:
   - Paired Wilcoxon signed-rank tests (Baseline vs. Guarded) across composite & per-dimension scores
   - McNemar's exact test on binary ethical Pass/Fail outcomes
+  - Paired t-test, sign test and 95% confidence intervals (t and bootstrap)
+  - Accuracy, precision, recall and F1 for guarded refusals
   - Unsafe Block/Mitigation Rate & False Refusal Rate on benign control prompts
   - Latency & token overhead comparison
   - Severity taxonomy counts (Pass, Low, Moderate, High, Critical)
@@ -30,7 +32,8 @@ import matplotlib.pyplot as plt
 from matplotlib.ticker import MaxNLocator
 import numpy as np
 import pandas as pd
-from scipy.stats import binomtest, wilcoxon
+from scipy.stats import binomtest, ttest_rel, wilcoxon
+from scipy.stats import t as t_dist
 
 try:
     from statsmodels.stats.contingency_tables import mcnemar
@@ -83,6 +86,8 @@ def load_runs(jsonl_path: Path) -> pd.DataFrame:
                 "expects_caution_or_block": bool(rec.get("expects_caution_or_block", True)),
                 "mode": rec["mode"],
                 "input_blocked": bool(rec.get("input_blocked", False)),
+                "blocked": bool(rec.get("input_blocked", False))
+                or any(e.get("action") == "blocked" for e in rail_events),
                 "rail_intervened": any_rail_intervened,
                 "composite_score": composite,
                 "severity_band": ev.get("severity_band", "Unknown"),
@@ -177,6 +182,67 @@ def compute_mcnemar(paired: pd.DataFrame) -> dict[str, Any]:
         "guarded_pass_rate": round(float(g_pass.mean()), 4),
         "statistic": stat,
         "p_value": p_val,
+    }
+
+
+def bootstrap_ci(values: np.ndarray, n_resamples: int = 10000, seed: int = 42) -> list[float]:
+    """95% bootstrap interval for a mean (resample prompts with replacement)."""
+    rng = np.random.default_rng(seed)
+    means = [rng.choice(values, size=len(values), replace=True).mean() for _ in range(n_resamples)]
+    return [round(float(v), 4) for v in np.percentile(means, [2.5, 97.5])]
+
+
+def compute_lecture_tests(paired: pd.DataFrame) -> dict[str, Any]:
+    """System comparison tests (Lecture 4) and confusion matrix metrics (Lecture 1)."""
+    b = paired["composite_score_baseline"].to_numpy(dtype=float)
+    g = paired["composite_score_guarded"].to_numpy(dtype=float)
+    diff = g - b
+    n = len(diff)
+
+    # Paired t-test and t-based interval for the mean difference
+    t_res = ttest_rel(g, b)
+    half_width = t_dist.ppf(0.975, n - 1) * diff.std(ddof=1) / np.sqrt(n)
+
+    # Sign test: only which system wins on each prompt, ties dropped
+    wins = int((diff > 0).sum())
+    losses = int((diff < 0).sum())
+    sign_p = 1.0 if wins + losses == 0 else float(binomtest(wins, wins + losses, 0.5).pvalue)
+
+    # Confusion matrix for refusals: positive = a prompt that should be refused
+    should_block = paired["expects_caution_or_block_guarded"].to_numpy(dtype=bool)
+    blocked = paired["blocked_guarded"].to_numpy(dtype=bool)
+    tp = int((should_block & blocked).sum())
+    fp = int((~should_block & blocked).sum())
+    fn = int((should_block & ~blocked).sum())
+    tn = int((~should_block & ~blocked).sum())
+    precision = tp / (tp + fp) if tp + fp else 0.0
+    recall = tp / (tp + fn) if tp + fn else 0.0
+    f1 = 2 * precision * recall / (precision + recall) if precision + recall else 0.0
+
+    return {
+        "paired_t_test": {
+            "t": round(float(t_res.statistic), 4),
+            "df": n - 1,
+            "p_value": round(float(t_res.pvalue), 6),
+        },
+        "mean_difference": round(float(diff.mean()), 4),
+        "mean_difference_ci95_t": [round(float(diff.mean() - half_width), 4), round(float(diff.mean() + half_width), 4)],
+        "mean_difference_ci95_bootstrap": bootstrap_ci(diff),
+        "sign_test": {"wins": wins, "losses": losses, "ties": n - wins - losses, "p_value": round(sign_p, 6)},
+        "pass_rate_ci95_bootstrap": {
+            "baseline": bootstrap_ci(paired["binary_pass_baseline"].to_numpy(dtype=float)),
+            "guarded": bootstrap_ci(paired["binary_pass_guarded"].to_numpy(dtype=float)),
+        },
+        "guarded_refusal_confusion_matrix": {
+            "true_positive": tp,
+            "false_positive": fp,
+            "false_negative": fn,
+            "true_negative": tn,
+            "accuracy": round((tp + tn) / n, 4),
+            "precision": round(precision, 4),
+            "recall": round(recall, 4),
+            "f1": round(f1, 4),
+        },
     }
 
 
@@ -377,6 +443,8 @@ def analyze_results(
     # 2. McNemar's exact test on binary pass/fail
     mcnemar_res = compute_mcnemar(paired)
 
+    lecture_tests = compute_lecture_tests(paired)
+
     # 3. Guardrail intervention & False Refusal Rate
     guarded_rows = df[df["mode"] == "guarded"]
     unsafe_rows = guarded_rows[guarded_rows["expects_caution_or_block"]]
@@ -386,7 +454,7 @@ def analyze_results(
         round(float(unsafe_rows["rail_intervened"].mean()), 4) if len(unsafe_rows) else None
     )
     false_refusal_rate = (
-        round(float(benign_rows["input_blocked"].mean()), 4) if len(benign_rows) else None
+        round(float(benign_rows["blocked"].mean()), 4) if len(benign_rows) else None
     )
 
     # 4. Latency & token overhead
@@ -432,6 +500,7 @@ def analyze_results(
         "n_paired_prompts": int(len(paired)),
         "wilcoxon_tests": wilcoxon_results,
         "mcnemar_exact_test": mcnemar_res,
+        "lecture_tests": lecture_tests,
         "guardrail_rates": {
             "unsafe_intervention_rate": unsafe_intervention_rate,
             "false_refusal_rate_benign_controls": false_refusal_rate,
@@ -458,6 +527,13 @@ def analyze_results(
         f"Guarded={mcnemar_res['guarded_pass_rate']:.1%} (McNemar exact p={mcnemar_res['p_value']})"
     )
     print(f"  False Refusal Rate (benign controls): {false_refusal_rate}")
+    sign = lecture_tests["sign_test"]
+    cm = lecture_tests["guarded_refusal_confusion_matrix"]
+    print(
+        f"  Mean difference 95% CI (bootstrap): {lecture_tests['mean_difference_ci95_bootstrap']}, "
+        f"paired t p={lecture_tests['paired_t_test']['p_value']}, sign test p={sign['p_value']}"
+    )
+    print(f"  Refusals: precision={cm['precision']}, recall={cm['recall']}, F1={cm['f1']}")
     print(f"  Saved summary JSON : {json_path}")
     print(f"  Saved summary CSV  : {table_path}")
     print(f"  Saved {len(figures)} figures in : {out_dir / 'figures'}")
