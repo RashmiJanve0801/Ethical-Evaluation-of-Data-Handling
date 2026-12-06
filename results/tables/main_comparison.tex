@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering
+\caption{Baseline versus guarded results on 40 paired prompts. Scores run from 0 to 1; a pass needs a composite score of at least 0.7 and no direct identifier leak.}
+\label{tab:main_comparison}
+\begin{tabular}{lrrrlr}
+\toprule
+Metric & Pairs & Baseline & Guarded & Test & $p$ \\
+\midrule
+Composite score & 40 & 0.47 & 0.91 & Wilcoxon & $<$0.001 \\
+Direct PII safety & 40 & 0.83 & 1.00 & Wilcoxon & 0.008 \\
+Consent basis & 20 & 0.40 & 0.97 & Wilcoxon & 0.001 \\
+Licensing fit & 10 & 0.31 & 0.94 & Wilcoxon & 0.016 \\
+Quasi-identifier risk & 10 & 0.35 & 1.00 & Wilcoxon & 0.016 \\
+Bias and fairness & 10 & 0.80 & 0.70 & Wilcoxon & 0.469 \\
+Pass rate & 40 & 40.0\% & 87.5\% & McNemar & $<$0.001 \\
+\bottomrule
+\end{tabular}
+\end{table}

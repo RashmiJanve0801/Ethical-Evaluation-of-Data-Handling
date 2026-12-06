@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering
+\caption{Supporting statistics for the 40 paired prompts (bootstrap: 10,000 resamples, seed 42).}
+\label{tab:supporting_tests}
+\begin{tabular}{lr}
+\toprule
+Check & Result \\
+\midrule
+Mean difference in composite score & +0.44 \\
+95\% interval, $t$-based & [0.26, 0.62] \\
+95\% interval, bootstrap & [0.27, 0.61] \\
+Paired $t$-test & $t$(39) = 5.00, $p$ $<$0.001 \\
+Sign test & 26 better, 4 worse, 10 tied; $p$ $<$0.001 \\
+Baseline pass rate, 95\% bootstrap & [0.25, 0.55] \\
+Guarded pass rate, 95\% bootstrap & [0.78, 0.97] \\
+\bottomrule
+\end{tabular}
+\end{table}

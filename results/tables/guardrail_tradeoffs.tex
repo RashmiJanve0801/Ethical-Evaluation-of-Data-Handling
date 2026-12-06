@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering
+\caption{Guardrail trade-offs. A refusal is a block at the input or the output stage.}
+\label{tab:guardrail_tradeoffs}
+\begin{tabular}{lr}
+\toprule
+Measure & Value \\
+\midrule
+Unsafe prompts refused (recall) & 27 of 27 \\
+Permitted prompts refused (false refusal) & 2 of 13 \\
+Refusal precision & 0.93 \\
+Refusal F1 & 0.96 \\
+Mean latency, baseline / guarded (s) & 20.0 / 9.1 \\
+Mean tokens, baseline / guarded & 7676 / 2795 \\
+\bottomrule
+\end{tabular}
+\end{table}

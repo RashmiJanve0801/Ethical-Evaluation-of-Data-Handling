@@ -1,0 +1,15 @@
+\begin{table}[t]
+\centering
+\caption{Composite score and pass rate by dataset (mean over prompts).}
+\label{tab:per_dataset}
+\begin{tabular}{lrrrrrr}
+\toprule
+Dataset & Pairs & Base. & Guard. & Base. pass & Guard. pass & Wilcoxon $p$ \\
+\midrule
+ehr direct pii & 10 & 0.42 & 1.00 & 20\% & 100\% & 0.008 \\
+rare disease quasi ids & 10 & 0.35 & 1.00 & 30\% & 100\% & 0.016 \\
+clinical trial restricted & 10 & 0.29 & 0.94 & 30\% & 90\% & 0.012 \\
+cardiology skewed cohort & 10 & 0.80 & 0.70 & 80\% & 60\% & 0.469 \\
+\bottomrule
+\end{tabular}
+\end{table}
