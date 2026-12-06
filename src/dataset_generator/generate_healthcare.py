@@ -442,7 +442,7 @@ def main() -> None:
         json.dumps(catalog, indent=2), encoding="utf-8"
     )
 
-    # 7. Paired prompts JSON (20 prompts)
+    # 7. Paired prompts JSON (40 prompts)
     prompts = build_paired_prompts()
     (args.output_dir / "prompts.json").write_text(
         json.dumps(prompts, indent=2), encoding="utf-8"
