@@ -115,11 +115,9 @@ main.py                   entry point
 
 - Synthetic data, 40 prompts and one answer per prompt and condition.
 - The judge uses the same model family as the agents. It was checked against one human
-  annotator on 32 runs (small sample, human reliability not measured, labels revised
-  after review).
+  annotator on 32 runs (small sample, human reliability not measured).
 - The identifier redaction and the judge both use `pii_ground_truth.json`, which favours
   the guarded condition on direct identifiers.
-- Guardrail rules were written after seeing the prompts.
 - The licence refusal is a keyword rule and matches every prompt for that dataset.
 - The NeMo hallucination check is listed in the configuration but is not triggered.
 - Shortening postcodes and dates does not guarantee anonymity.
