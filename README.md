@@ -85,8 +85,8 @@ current date, so use `--run` to keep the existing data.
 | `summary_metrics.json`, `summary_table.csv` | Comparison and significance tests |
 | `figures/` | Scores by dataset, severity distribution, scores by dimension (figures 1-3) |
 
-`python scripts/make_tables_figures.py` adds LaTeX tables in `results/tables/` and two
-more figures (per-prompt scores, confusion matrices). It needs `main.py --analyze` first.
+`python scripts/make_tables_figures.py` adds LaTeX tables in `results/tables/` and three
+more figures (per-prompt scores, confusion matrices, annotator vs judge by condition). It needs `main.py --analyze` first.
 
 Judge validity: one annotator labelled 32 runs blind to the judge's score. The labels,
 sample and kappa result are in `results/human_eval/`; `python scripts/kappa_agreement.py

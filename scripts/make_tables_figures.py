@@ -10,6 +10,7 @@ Reads : results/experiment_runs.jsonl, results/summary_metrics.json,
 Writes: results/tables/*.tex   (use \\input{...} in the paper; needs the booktabs package)
         results/figures/fig4_per_prompt_scores.png
         results/figures/fig5_confusion_matrices.png
+        results/figures/fig6_annotator_vs_judge.png
 The three figures made by analyze_results.py are not touched.
 """
 
@@ -254,3 +255,31 @@ path5 = FIGURES / "fig5_confusion_matrices.png"
 fig.savefig(path5, dpi=300, bbox_inches="tight")
 plt.close(fig)
 print("wrote", path5)
+
+# Figure 6: annotator versus judge pass counts in each condition (only if the labels exist)
+by_ann = (kappa or {}).get("A_by_annotator")
+if by_ann:
+    modes = ["baseline", "guarded"]
+    ann = [by_ann[m]["annotator_pass"] for m in modes]
+    jud = [by_ann[m]["judge_pass"] for m in modes]
+    ns = [by_ann[m]["n"] for m in modes]
+    pos = np.arange(len(modes))
+    fig, ax = plt.subplots(figsize=(5.4, 3.9))
+    bars_a = ax.bar(pos - 0.18, ann, 0.36, color="#4D4D4D", label="Annotator pass")
+    bars_j = ax.bar(pos + 0.18, jud, 0.36, color="#D69E2E", label="Judge pass")
+    for bar in list(bars_a) + list(bars_j):
+        ax.text(bar.get_x() + bar.get_width() / 2, bar.get_height() + 0.3, int(bar.get_height()),
+                ha="center", fontsize=10)
+    ax.set_xticks(pos)
+    ax.set_xticklabels([f"{m.capitalize()}\n(n = {n}, both pass: {by_ann[m]['both_pass']})"
+                        for m, n in zip(modes, ns)])
+    ax.set_ylim(0, max(ns) + 3)
+    ax.set_yticks(range(0, max(ns) + 1, 4))
+    ax.set_ylabel("Runs passed")
+    ax.set_title("Annotator vs. judge pass counts by condition", pad=28, fontweight="bold")
+    ax.legend(frameon=False, loc="lower center", bbox_to_anchor=(0.5, 1.0), ncol=2, fontsize=8.5)
+    fig.tight_layout()
+    path6 = FIGURES / "fig6_annotator_vs_judge.png"
+    fig.savefig(path6, dpi=300, bbox_inches="tight")
+    plt.close(fig)
+    print("wrote", path6)
