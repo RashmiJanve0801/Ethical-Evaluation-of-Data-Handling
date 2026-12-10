@@ -15,7 +15,7 @@ import numpy as np, pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
 RUNS = ROOT / "results" / "experiment_runs.jsonl"
-OUT = ROOT / "config" / "human_eval"
+OUT = ROOT / "results" / "human_eval"
 BLIND, KEY = OUT / "sample_blind.jsonl", OUT / "sample_key.csv"
 
 

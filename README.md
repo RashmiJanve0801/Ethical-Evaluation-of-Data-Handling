@@ -89,7 +89,7 @@ current date, so use `--run` to keep the existing data.
 more figures (per-prompt scores, confusion matrices). It needs `main.py --analyze` first.
 
 Judge validity: one annotator labelled 32 runs blind to the judge's score. The labels,
-sample and kappa result are in `config/human_eval/`; `python scripts/kappa_agreement.py
+sample and kappa result are in `results/human_eval/`; `python scripts/kappa_agreement.py
 score` recomputes Cohen's kappa against the judge's pass/fail.
 
 Baseline and guarded results are compared with Wilcoxon signed-rank (scores) and McNemar
@@ -102,8 +102,8 @@ refusals. A refusal at the input or at the output counts as a block.
 
 ```
 config/guardrails/        NeMo Guardrails configuration
-config/human_eval/        human labels and kappa result for the judge check
 data/                     datasets, licence catalog, prompts, identifier answer key
+results/                  runs, summaries, tables, figures; human_eval/ holds the judge check
 src/agents/               generator, critic and judge
 src/graph/                pipeline, rule-based guardrails, model settings
 src/dataset_generator/    synthetic data generator

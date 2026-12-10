@@ -6,7 +6,7 @@ Run after the experiment and analysis:
     python scripts/make_tables_figures.py
 
 Reads : results/experiment_runs.jsonl, results/summary_metrics.json,
-        results/summary_table.csv, config/human_eval/kappa_results.json (if present)
+        results/summary_table.csv, results/human_eval/kappa_results.json (if present)
 Writes: results/tables/*.tex   (use \\input{...} in the paper; needs the booktabs package)
         results/figures/fig4_per_prompt_scores.png
         results/figures/fig5_confusion_matrices.png
@@ -45,7 +45,7 @@ df = load_runs(RESULTS / "experiment_runs.jsonl")
 baseline = df[df["mode"] == "baseline"].set_index("prompt_id")
 guarded = df[df["mode"] == "guarded"].set_index("prompt_id")
 paired = baseline.merge(guarded, left_index=True, right_index=True, suffixes=("_baseline", "_guarded"))
-kappa_path = ROOT / "config" / "human_eval" / "kappa_results.json"
+kappa_path = ROOT / "results" / "human_eval" / "kappa_results.json"
 kappa = json.loads(kappa_path.read_text(encoding="utf-8")) if kappa_path.exists() else None
 
 
