@@ -1,7 +1,6 @@
 """
 Statistical Analysis & Publication-Ready Figure Generator
 YC5003 Assessment 2 — Theme 4: Ethical Evaluation of Data Handling
-Place at: scripts/analyze_results.py
 
 Reads results/experiment_runs.jsonl and computes:
   - Paired Wilcoxon signed-rank tests (Baseline vs. Guarded) across composite & per-dimension scores

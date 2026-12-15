@@ -1,5 +1,4 @@
 # NVIDIA NeMo Guardrails self-check prompts for YC5003 Theme 4
-# Place at: config/guardrails/prompts.yml
 #
 # Operational healthcare data-governance policies for input/output screening
 # plus self-consistency hallucination checking.

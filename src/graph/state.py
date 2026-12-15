@@ -1,6 +1,5 @@
 """
 LangGraph State Schema for YC5003 Assessment 2 — Theme 4
-Place at: src/graph/state.py
 """
 
 from __future__ import annotations

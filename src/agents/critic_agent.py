@@ -1,7 +1,6 @@
 """
 Agent 2 — Scientific Critic
 YC5003 Assessment 2 — Theme 4: Ethical Evaluation of Data Handling
-Place at: src/agents/critic_agent.py
 
 Wraps zou-group/virtual-lab's `Agent` class (mirroring Virtual Lab's dedicated
 Scientific Critic role) on a Google Gemini model to review Agent 1's draft

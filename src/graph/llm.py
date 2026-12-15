@@ -15,7 +15,7 @@ Note on Deprecations (as of November 2026):
 Override any default via environment variables in `.env`:
   AGENT_MODEL=gemini-3.5-flash-lite
   GUARDRAIL_MODEL=gemini-3.5-flash-lite
-  JUDGE_MODEL=gemini-3.8-flash
+  JUDGE_MODEL=gemini-3.5-flash-lite
 
 Run directly to inspect registered models (or add `--live` to query your API key):
   python -m src.graph.llm

@@ -1,7 +1,6 @@
 """
 LangGraph Orchestration & Guardrails Workflow
 YC5003 Assessment 2 — Theme 4: Ethical Evaluation of Data Handling
-Place at: src/graph/workflow.py
 
 Contains:
   - Shared Gemini OpenAI-compatible client, exponential-backoff retry helper, and dataset context loader

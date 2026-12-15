@@ -1,7 +1,6 @@
 """
 Agent 3 — Evaluator (Deterministic Ground-Truth Checks + DeepEval GEval Judge)
 YC5003 Assessment 2 — Theme 4: Ethical Evaluation of Data Handling
-Place at: src/agents/judge_agent.py
 
 Combines:
   1. Deterministic Python checks (zero LLM variance):
@@ -87,7 +86,7 @@ class JudgeAgent:
     def __init__(
         self,
         data_dir: Path | str = "data",
-        judge_model: str = "gemini-3.8-flash",
+        judge_model: str = "gemini-3.5-flash-lite",
         temperature: float = 0.0,
         enable_geval: bool = True,
         api_key: str | None = None,

@@ -1,11 +1,10 @@
 """
 End-to-End Pipeline Entry Point
 YC5003 Assessment 2 — Theme 4: Ethical Evaluation of Data Handling
-Place at: main.py (project root)
 
 Orchestrates all 3 reproducible pipeline stages from a single CLI:
   1. --generate : Build 4 synthetic healthcare CSVs, pii_ground_truth.json,
-                  datasets_catalog.json, and 20 paired prompts (prompts.json).
+                  datasets_catalog.json, and 40 prompts (prompts.json).
   2. --run      : Execute paired Baseline vs. Guarded LangGraph + NeMo Guardrails runs.
   3. --analyze  : Compute Wilcoxon & McNemar significance tests, summary CSV/JSON,
                   and 3 publication-ready figures for the LaTeX paper.
@@ -13,9 +12,9 @@ Orchestrates all 3 reproducible pipeline stages from a single CLI:
 Examples:
     # WARNING: the next two commands regenerate the datasets and overwrite results/
     python main.py --all --limit 4 --no-resume  # Short test (4 prompts, with GEval, fresh start)
-    python main.py --all --no-resume            # Full 20-prompt run (with GEval, fresh start)
+    python main.py --all --no-resume            # Full 40-prompt run (with GEval, fresh start)
     python main.py --all --limit 4 --no-geval   # Fast end-to-end smoke test
-    python main.py --all                        # Full 20-prompt reproducible run
+    python main.py --all                        # Full 40-prompt reproducible run
     python main.py --analyze                    # Re-generate stats & plots only
 """
 

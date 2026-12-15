@@ -1,5 +1,5 @@
 """
-LaTeX tables and two extra figures for the paper.
+LaTeX tables and three extra figures for the paper.
 YC5003 Assessment 2 - Theme 4: Ethical Evaluation of Data Handling
 
 Run after the experiment and analysis:
