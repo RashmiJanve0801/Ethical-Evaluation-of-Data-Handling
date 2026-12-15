@@ -1,3 +1,23 @@
-Karan :
+INDIVIDUAL CONTRIBUTIONS
+========================
 
-Rashmi : 
+Joint work
+----------
+- Brainstorming: we chose the project theme and agreed the overall approach
+  together, including the experimental design (baseline vs guarded
+  conditions) and the evaluation method.
+- Regular meetings: we met 3-4 times a week to discuss the code, review
+  progress, and decide next steps.
+- Decisions on the design, the guardrails and the results were made jointly
+  in these discussions.
+
+Rashmi
+------
+- Generated the code files and reviewed them before pushing.
+- Pushed the code to the repository.
+- Brought the code to our meetings and walked through it for discussion.
+
+Karan
+-----
+- Reviewed the code after each push.
+- Gave feedback on the code during our meetings.
