@@ -1,0 +1,71 @@
+REFERENCES AND BORROWED CODE
+============================
+
+A. Code and frameworks we built on
+----------------------------------
+[1] Swanson, K., Wu, W., Bulaong, N. L., Pak, J. E., Zou, J. (2024).
+    The Virtual Lab: AI Agents Design New SARS-CoV-2 Nanobodies with
+    Experimental Validation. bioRxiv.
+    Code: https://github.com/zou-group/virtual-lab
+    Used in: src/agents/generator_agent.py, src/agents/critic_agent.py
+    What we took: the `Agent` role definition (title, expertise, goal, role)
+    and the idea of a dedicated Scientific Critic agent. We only use the
+    generator and critic roles, not the full multi-agent meeting. A small
+    fallback class is used when `virtual-lab` is not installed.
+
+[2] Lu, C., Lu, C., Lange, R. T., Foerster, J., Clune, J., Ha, D. (2024).
+    The AI Scientist: Towards Fully Automated Open-Ended Scientific
+    Discovery. arXiv:2408.06292.
+    Code: https://github.com/SakanaAI/AI-Scientist
+    Used in: overall design (src/graph/workflow.py).
+    What we took: the idea of an AI Scientist system that drafts, reviews
+    and refines its own research output. This is the kind of system whose
+    data handling we evaluate. We did not copy its code.
+
+[3] LangChain. LangGraph (StateGraph workflow library).
+    https://github.com/langchain-ai/langgraph
+    Used in: src/graph/workflow.py, src/graph/state.py
+
+[4] Rebedea, T., Dinu, R., Sreedhar, M., Parisien, C., Cohen, J. (2023).
+    NeMo Guardrails: A Toolkit for Controllable and Safe LLM Applications
+    with Programmable Rails. EMNLP 2023 (System Demonstrations).
+    arXiv:2310.10501. https://github.com/NVIDIA/NeMo-Guardrails
+    Used in: config/guardrails/config.yml, config/guardrails/prompts.yml
+    (input and output checks in the guarded condition).
+
+[5] Liu, Y., Iter, D., Xu, Y., Wang, S., Xu, R., Zhu, C. (2023).
+    G-Eval: NLG Evaluation using GPT-4 with Better Human Alignment.
+    EMNLP 2023. arXiv:2303.16634.
+    DeepEval (Confident AI): https://github.com/confident-ai/deepeval
+    Used in: src/agents/judge_agent.py (LLM-as-judge rubrics: licensing
+    fit, consent basis, quasi-identifier risk, bias and fairness).
+
+[6] Faker (synthetic data library). https://github.com/joke2k/faker
+    Used in: src/dataset_generator/generate_healthcare.py
+    (synthetic patient records; no real patient data is used).
+
+B. Statistical methods
+----------------------
+[7] Cohen, J. (1960). A coefficient of agreement for nominal scales.
+    Educational and Psychological Measurement, 20(1), 37-46.
+    Used in: scripts/kappa_agreement.py (human vs judge agreement).
+
+[8] Wilcoxon, F. (1945). Individual comparisons by ranking methods.
+    Biometrics Bulletin, 1(6), 80-83.
+    Used in: scripts/analyze_results.py (paired baseline vs guarded scores).
+
+[9] McNemar, Q. (1947). Note on the sampling error of the difference
+    between correlated proportions or percentages. Psychometrika, 12(2),
+    153-157.
+    Used in: scripts/analyze_results.py (paired pass/fail comparison).
+
+C. Libraries (see requirements.txt)
+-----------------------------------
+pandas, numpy, scipy, statsmodels, matplotlib, seaborn, pydantic,
+python-dotenv, PyYAML, tqdm, requests, langchain-core,
+langchain-google-genai, google-genai, openai.
+
+D. AI assistance
+----------------
+Claude Code (Anthropic) was used to help write and refactor code. This AI assistance will be
+declared in the declaration form.
